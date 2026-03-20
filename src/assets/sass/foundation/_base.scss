@@ -6,6 +6,16 @@ html {
 }
 
 body {
+  padding-top: 100px;
+  color: $main-color;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: $font-family-main;
+
+  @include mq("sp") {
+    padding-top: 80px;
+  }
+
   &.is-open {
     overflow: hidden;
   }

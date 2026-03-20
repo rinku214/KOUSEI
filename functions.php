@@ -11,7 +11,7 @@ add_action("after_setup_theme", "my_setup");
 function my_theme_scripts()
 {
     // Google Fonts の読み込み
-    // wp_enqueue_style('google-fonts-tinos', 'https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap', array(), null);
+    wp_enqueue_style('google-fonts-tinos', 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Shippori+Mincho&display=swap, https://fonts.gstatic.com, https://fonts.googleapis.com', array(), null);
 
     // style.css の読み込み
     wp_enqueue_style(
@@ -24,9 +24,9 @@ function my_theme_scripts()
     // script.js の読み込み
     wp_enqueue_script(
         'main-js',
-        get_template_directory_uri() . 'src/js/script.js',
+        get_template_directory_uri() . '/src/js/script.js',
         array('jquery'),
-        filemtime(get_theme_file_path('src/js/script.js')),
+        filemtime(get_theme_file_path('/src/js/script.js')),
         true
     );
 }
