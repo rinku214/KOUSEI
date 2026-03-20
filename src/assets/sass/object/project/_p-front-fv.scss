@@ -42,6 +42,11 @@
     z-index: 1;
     position: relative;
 
+    @include mq("tb") {
+      padding-top: 84px;
+      padding-bottom: 162px;
+    }
+
     @include mq("sp") {
       padding-top: 84px;
       padding-bottom: 162px;
@@ -55,16 +60,22 @@
     letter-spacing: 9.6px;
     position: relative;
 
-    @media (max-width: 374px) {
-      font-size: 30px;
-      line-height: 55px;
-      letter-spacing: 4px;
+    @include mq("tb") {
+      font-size: 69px;
+      letter-spacing: 6.8px;
+      line-height: 85px;
     }
 
     @include mq("sp") {
       font-size: 37px;
       line-height: 60px;
       letter-spacing: 4.8px;
+    }
+
+    @media (max-width: 374px) {
+      font-size: 30px;
+      line-height: 55px;
+      letter-spacing: 4px;
     }
 
     &::before {
@@ -82,6 +93,10 @@
         #b0b0b0 50%,
         rgba(0, 0, 0, 0) 100%
       );
+
+      @include mq("tb") {
+        bottom: -27px;
+      }
 
       @include mq("sp") {
         bottom: -27px;
@@ -107,14 +122,19 @@
     font-weight: 400;
     line-height: 39px;
 
-    @media (max-width: 374px) {
-      font-size: 13.5px;
-      line-height: 27px;
+    @include mq("tb") {
+      font-size: 22.5px;
+      line-height: 45px;
     }
 
     @include mq("sp") {
       font-size: 16.5px;
       line-height: 30px;
+    }
+
+    @media (max-width: 374px) {
+      font-size: 13.5px;
+      line-height: 27px;
     }
 
     &-text {
@@ -134,13 +154,13 @@
     letter-spacing: 0.9px;
     text-align: center;
 
-    @media (max-width: 374px) {
-      font-size: 15px;
-    }
-
     @include mq("sp") {
       flex-direction: column;
       margin-top: 50px;
+    }
+
+    @media (max-width: 374px) {
+      font-size: 15px;
     }
   }
 
