@@ -195,17 +195,18 @@
   }
 
   &__overlay {
-    opacity: 0;
     position: absolute;
     transition: all 0.5s ease;
     width: 100%;
     height: 100vh;
     background: rgba(0, 0, 0, 0.7);
+    display: none;
+    z-index: 80;
 
     &.is-open {
-      opacity: 1;
       top: 0;
       left: 0;
+      display: block;
     }
   }
 
