@@ -10,6 +10,7 @@
 
     <?php wp_head() ?>
 </head>
+<div class="l-header__overlay" id="js-overlay"></div>
 <header class="l-header">
     <div class="l-header__inner">
         <a class="l-header__logo" href=" <?php echo home_url(); ?>">鋼誠</a>
@@ -70,6 +71,5 @@
 
     </div>
 </header>
-<div class="l-header__overlay" id="js-overlay"></div>
 
 <body>

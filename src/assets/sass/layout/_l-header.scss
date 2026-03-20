@@ -31,6 +31,12 @@
     line-height: 48px;
     letter-spacing: 9.6px;
 
+    @include mq("tb") {
+      font-size: 36px;
+      line-height: 40px;
+      letter-spacing: 7.2px;
+    }
+
     @include mq("sp") {
       font-size: 36px;
       line-height: 40px;
@@ -59,6 +65,19 @@
       visibility: visible;
     }
 
+    @include mq("tb") {
+      position: fixed;
+      max-width: 447px;
+      width: 80%;
+      height: calc(100vh - 60px);
+      background: $bleak-color;
+      flex-direction: column;
+      padding: 40px 20px;
+      transform: translateX(100%);
+      visibility: hidden;
+      gap: 0;
+    }
+
     @include mq("sp") {
       position: fixed;
       max-width: 447px;
@@ -80,6 +99,11 @@
     gap: 40px;
     width: auto;
     margin-bottom: 0;
+
+    @include mq("tb") {
+      flex-direction: column;
+      width: 100%;
+    }
 
     @include mq("sp") {
       flex-direction: column;
@@ -112,6 +136,12 @@
   &__buttons {
     display: none;
 
+    @include mq("tb") {
+      gap: 16px;
+      display: flex;
+      align-items: center;
+    }
+
     @include mq("sp") {
       gap: 16px;
       display: flex;
@@ -127,6 +157,10 @@
       &:hover {
         stroke: $accent-color;
 
+        @include mq("tb") {
+          stroke: $main-color;
+        }
+
         @include mq("sp") {
           stroke: $main-color;
         }
@@ -134,6 +168,10 @@
     }
 
     &-pc {
+      @include mq("tb") {
+        display: none;
+      }
+
       @include mq("sp") {
         display: none;
       }
@@ -142,6 +180,16 @@
 
   &__drawer-icon {
     display: none;
+
+    @include mq("tb") {
+      display: block;
+      width: 20px;
+      height: 14px;
+      position: relative;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
 
     @include mq("sp") {
       display: block;
@@ -195,18 +243,18 @@
   }
 
   &__overlay {
-    position: absolute;
+    opacity: 0;
     transition: all 0.5s ease;
-    width: 100%;
-    height: 100vh;
-    background: rgba(0, 0, 0, 0.7);
-    display: none;
-    z-index: 80;
 
     &.is-open {
+      position: fixed;
+      width: 100%;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.7);
+      opacity: 1;
       top: 0;
-      left: 0;
-      display: block;
+      right: 0;
+      z-index: 80;
     }
   }
 
@@ -227,6 +275,10 @@
     flex-direction: column;
     transform: translateX(100%);
     visibility: hidden;
+
+    @include mq("tb") {
+      top: 80px;
+    }
 
     @include mq("sp") {
       top: 80px;

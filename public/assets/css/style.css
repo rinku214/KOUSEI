@@ -236,19 +236,19 @@ body.is-open {
 }
 
 .l-header__overlay {
-	background: rgba(0, 0, 0, 0.7);
-	display: none;
-	height: 100vh;
-	position: absolute;
+	opacity: 0;
 	transition: all 0.5s ease;
-	width: 100%;
-	z-index: 80;
 }
 
 .l-header__overlay.is-open {
-	display: block;
-	left: 0;
+	background: rgba(0, 0, 0, 0.7);
+	height: 100vh;
+	opacity: 1;
+	position: fixed;
+	right: 0;
 	top: 0;
+	width: 100%;
+	z-index: 80;
 }
 
 .l-header__cart-drawer {
@@ -487,6 +487,256 @@ body.is-open {
 	width: 100%;
 }
 
+.p-front-recommendation {
+	background: #1A1A1A;
+}
+
+.p-front-recommendation__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-front-recommendation__title {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	text-align: center;
+}
+
+.p-front-recommendation__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-front-recommendation__title-sub {
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.p-front-recommendation__cards {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(3, 1fr);
+	margin-bottom: 64px;
+	margin-top: 64px;
+}
+
+.p-front-recommendation__card {
+	background: #121212;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	margin-inline: auto;
+	max-width: 340px;
+	width: 100%;
+}
+
+.p-front-recommendation__image {
+	position: relative;
+}
+
+.p-front-recommendation__image img {
+	height: 359px;
+	width: 100%;
+}
+
+.p-front-recommendation__price {
+	background: rgba(93, 64, 55, 0.95);
+	border: 1px solid #a68e86;
+	border-radius: 16px;
+	font-family: "Noto Sans JP";
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 32px;
+	padding: 12px 23px;
+	position: absolute;
+	right: 24px;
+	top: 24px;
+}
+
+.p-front-recommendation__textbox {
+	padding: 32px 32px 76px;
+}
+
+.p-front-recommendation__textbox-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-front-recommendation__textbox-title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+	margin-top: 5px;
+}
+
+.p-front-recommendation__text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+	margin-top: 14px;
+}
+
+.p-front-recommendation__bottoms {
+	border-top: 0.528px solid rgba(176, 176, 176, 0.2);
+	display: flex;
+	gap: 16px;
+	justify-content: center;
+	margin-top: 25px;
+	padding-top: 24.5px;
+}
+
+.p-front-recommendation__bottoms-title {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 16px;
+}
+
+.p-front-recommendation__bottoms-text {
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 20px;
+	margin-top: 3.5px;
+}
+
+.p-front-recommendation__swordLength {
+	max-width: 55px;
+	width: 100%;
+}
+
+.p-front-recommendation__weight {
+	max-width: 35px;
+	width: 100%;
+}
+
+.p-front-recommendation__copperMaterial {
+	width: 100%;
+}
+
+.p-front-recommendation__allProducts-button {
+	align-items: center;
+	border: 1.585px solid #b0b0b0;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	gap: 7px;
+	line-height: 28.8px;
+	margin-inline: auto;
+	padding: 16px 50px;
+	text-align: center;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+@media (max-width: 1024px) {
+
+.l-header__logo {
+	font-size: 36px;
+	letter-spacing: 7.2px;
+	line-height: 40px;
+}
+
+.l-header__nav {
+	background: #121212;
+	flex-direction: column;
+	gap: 0;
+	height: calc(100vh - 60px);
+	max-width: 447px;
+	padding: 40px 20px;
+	position: fixed;
+	transform: translateX(100%);
+	visibility: hidden;
+	width: 80%;
+}
+
+.l-header__list {
+	flex-direction: column;
+	width: 100%;
+}
+
+.l-header__buttons {
+	align-items: center;
+	display: flex;
+	gap: 16px;
+}
+
+.l-header__cart svg:hover {
+	stroke: #f5f5f5;
+}
+
+.l-header__cart-pc {
+	display: none;
+}
+
+.l-header__drawer-icon {
+	background: none;
+	border: none;
+	cursor: pointer;
+	display: block;
+	height: 14px;
+	position: relative;
+	width: 20px;
+}
+
+.l-header__cart-drawer {
+	top: 80px;
+}
+
+.p-front-fv__inner {
+	padding-bottom: 162px;
+	padding-top: 84px;
+}
+
+.p-front-fv__title {
+	font-size: 69px;
+	letter-spacing: 6.8px;
+	line-height: 85px;
+}
+
+.p-front-fv__title::before {
+	bottom: -27px;
+}
+
+.p-front-fv__sub-title {
+	font-size: 22.5px;
+	line-height: 45px;
+}
+
+.p-front-about__inner {
+	gap: 50px;
+}
+
+.p-front-about__title {
+	font-size: 43px;
+	line-height: 35px;
+}
+
+.p-front-about__text {
+	font-size: 16px;
+	line-height: 28.5px;
+}
+
+.p-front-recommendation__cards {
+	grid-template-columns: repeat(1, 1fr);
+}
+
+.p-front-recommendation__image img {
+	height: 350px;
+}
+
+}
+
 @media (max-width: 768px) {
 
 body {
@@ -595,6 +845,24 @@ body {
 
 .p-front-about__img {
 	width: 100%;
+}
+
+.p-front-recommendation__title {
+	gap: 21px;
+}
+
+.p-front-recommendation__title-main {
+	font-size: 36px;
+	letter-spacing: 3.6px;
+	line-height: 40px;
+}
+
+.p-front-recommendation__cards {
+	grid-template-columns: repeat(1, 1fr);
+}
+
+.p-front-recommendation__image img {
+	height: 350px;
 }
 
 }
