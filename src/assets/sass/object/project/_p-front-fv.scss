@@ -6,6 +6,7 @@
   background-position: center center;
   background-size: cover;
   position: relative;
+  width: 100%;
 
   &::before {
     content: "";
@@ -38,8 +39,13 @@
   &__inner {
     padding-top: 156px;
     padding-bottom: 156px;
-    z-index:1;
+    z-index: 1;
     position: relative;
+
+    @include mq("sp") {
+      padding-top: 84px;
+      padding-bottom: 162px;
+    }
   }
 
   &__title {
@@ -48,6 +54,18 @@
     line-height: 120px;
     letter-spacing: 9.6px;
     position: relative;
+
+    @media (max-width: 374px) {
+      font-size: 30px;
+      line-height: 55px;
+      letter-spacing: 4px;
+    }
+
+    @include mq("sp") {
+      font-size: 37px;
+      line-height: 60px;
+      letter-spacing: 4.8px;
+    }
 
     &::before {
       content: "";
@@ -64,6 +82,10 @@
         #b0b0b0 50%,
         rgba(0, 0, 0, 0) 100%
       );
+
+      @include mq("sp") {
+        bottom: -27px;
+      }
     }
 
     &-main {
@@ -82,9 +104,18 @@
     color: $gley-color;
     font-family: $font-family-sub;
     font-size: 24px;
-    font-style: normal;
     font-weight: 400;
     line-height: 39px;
+
+    @media (max-width: 374px) {
+      font-size: 13.5px;
+      line-height: 27px;
+    }
+
+    @include mq("sp") {
+      font-size: 16.5px;
+      line-height: 30px;
+    }
 
     &-text {
     }
@@ -101,18 +132,32 @@
     font-weight: 400;
     line-height: 28px;
     letter-spacing: 0.9px;
+    text-align: center;
+
+    @media (max-width: 374px) {
+      font-size: 15px;
+    }
+
+    @include mq("sp") {
+      flex-direction: column;
+      margin-top: 50px;
+    }
   }
 
   &__made-to-order-button {
     background: #5d4037;
     flex-shrink: 0;
     padding: 20px 48px;
+    width: 100%;
+    max-width: 304px;
   }
 
   &__products-button {
     border: 1.585px solid rgba(176, 176, 176, 0.3);
     flex-shrink: 0;
     padding: 20px 48px;
+    width: 100%;
+    max-width: 304px;
   }
 
   &__scroll {
