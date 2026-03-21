@@ -36,3 +36,37 @@ jQuery("#js-cart-close-icon").on("click", function (e) {
   jQuery("body").removeClass("is-open");
 });
 // -----------
+
+// 名入れシュミレーションFrontPage
+jQuery(function ($) {
+  $(".js-engraving-input").on("input", function () {
+    let val = $(this).val();
+    const maxLen = 5; // 最大文字数
+
+    // 5文字を超えていたらカット（念のためのバリデーション）
+    if (val.length > maxLen) {
+      val = val.substring(0, maxLen);
+      $(this).val(val);
+    }
+
+    const $targetContainer = $(".p-front-service__image");
+    let $preview = $targetContainer.find(".js-engraving-preview");
+
+    // 文字が入力されたとき
+    if (val.length > 0) {
+      // 要素がなければ生成
+      if ($preview.length === 0) {
+        $preview = $(
+          '<span class="p-front-service__image-text js-engraving-preview"></span>',
+        );
+        $targetContainer.append($preview);
+      }
+      // 文字を反映
+      $preview.text(val);
+    } else {
+      // 空になったら要素を削除
+      $preview.remove();
+    }
+  });
+});
+// -----------

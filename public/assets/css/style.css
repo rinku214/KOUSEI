@@ -639,6 +639,179 @@ body.is-open {
 	width: fit-content;
 }
 
+.p-front-service {
+	background: #121212;
+}
+
+.p-front-service__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-front-service__contents {
+	display: grid;
+	gap: 74px;
+	grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+	justify-content: center;
+}
+
+.p-front-service__images {
+	display: flex;
+	flex-direction: column;
+	gap: 82px;
+	width: 100%;
+}
+
+.p-front-service__knife-image {
+	align-items: center;
+	aspect-ratio: 1/1;
+	background: #d0d0d0;
+	border: 8px solid rgba(93, 64, 55, 0.8);
+	display: flex;
+	height: 100%;
+	justify-content: center;
+	margin-top: 48px;
+	max-height: 500px;
+	text-align: center;
+	width: 100%;
+}
+
+.p-front-service__image {
+	position: relative;
+}
+
+.p-front-service__image img {
+	height: -moz-fit-content;
+	height: fit-content;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.p-front-service__image-engraving {
+	background: #1A1A1A;
+	border: 1px solid #b0b0b0;
+	border-radius: 15px;
+	height: 70px;
+	padding: 16px 20px;
+	width: 100%;
+}
+
+.p-front-service__image-engraving ::-moz-placeholder {
+	color: #d7d7d7;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 400;
+	letter-spacing: 0.4px;
+	line-height: 22.8px;
+}
+
+.p-front-service__image-engraving ::placeholder {
+	color: #d7d7d7;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 400;
+	letter-spacing: 0.4px;
+	line-height: 22.8px;
+}
+
+.p-front-service__image-text {
+	color: rgba(44, 44, 44, 0.8);
+	font-family: "Sawarabi Mincho";
+	font-size: 16px;
+	font-weight: 400;
+	left: 20%;
+	letter-spacing: 0.1em;
+	line-height: 27px;
+	position: absolute;
+	text-align: center;
+	text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.2), -2px -2px 1px rgba(255, 255, 255, 0.3);
+	top: 5%;
+}
+
+.p-front-service__content {
+	width: 100%;
+}
+
+.p-front-service__content-title {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+	margin-bottom: 21px;
+}
+
+.p-front-service__content-title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 29.25px;
+}
+
+.p-front-service__content-cards {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	justify-content: center;
+	margin-bottom: 40px;
+	margin-top: 32px;
+}
+
+.p-front-service__content-card {
+	align-items: center;
+	background: #1A1A1A;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	display: flex;
+	gap: 16px;
+	padding: 24px;
+}
+
+.p-front-service__content-card svg {
+	flex-shrink: 0;
+	height: 28px;
+	width: 28px;
+}
+
+.p-front-service__content-text-title {
+	font-size: 18px;
+	font-weight: 600;
+	letter-spacing: 1.8px;
+	line-height: 28px;
+}
+
+.p-front-service__content-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+	margin-top: 6.5px;
+}
+
+.p-front-service__precautions-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-front-service__made-to-order-button {
+	align-items: center;
+	background: #5d4037;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	gap: 12px;
+	justify-content: center;
+	line-height: 28px;
+	margin-top: 16px;
+	max-width: 400px;
+	padding: 18px 40px;
+	width: 100%;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -733,6 +906,18 @@ body.is-open {
 
 .p-front-recommendation__image img {
 	height: 350px;
+}
+
+.p-front-service__images {
+	gap: 60px;
+}
+
+.p-front-service__knife-image {
+	margin-top: 0;
+}
+
+.p-front-service__made-to-order-button {
+	margin-inline: auto;
 }
 
 }
@@ -865,6 +1050,49 @@ body {
 	height: 350px;
 }
 
+.p-front-service__contents {
+	display: flex;
+	flex-direction: column;
+}
+
+.p-front-service__image-text {
+	font-size: 14px;
+	line-height: 24px;
+	top: 0;
+}
+
+.p-front-service__content-title {
+	font-size: 32px;
+	letter-spacing: 3.6px;
+	line-height: 35px;
+}
+
+.p-front-service__content-title-sub {
+	font-size: 13.5px;
+	line-height: 25.25px;
+}
+
+.p-front-service__content-text-title {
+	font-size: 17px;
+	letter-spacing: 1.5px;
+	line-height: 25px;
+}
+
+.p-front-service__content-text {
+	font-size: 11px;
+	line-height: 17px;
+}
+
+.p-front-service__precautions-text {
+	font-size: 11px;
+	line-height: 18px;
+}
+
+.p-front-service__made-to-order-button {
+	font-size: 12px;
+	line-height: 25.5px;
+}
+
 }
 
 @media (max-width: 374px) {
@@ -882,6 +1110,37 @@ body {
 
 .p-front-fv__buttons {
 	font-size: 15px;
+}
+
+.p-front-service__content-title {
+	font-size: 27px;
+	letter-spacing: 2.6px;
+	line-height: 32px;
+}
+
+.p-front-service__content-title-sub {
+	font-size: 11.5px;
+	line-height: 22px;
+}
+
+.p-front-service__content-text-title {
+	font-size: 16px;
+	line-height: 22px;
+}
+
+.p-front-service__content-text {
+	font-size: 10px;
+}
+
+.p-front-service__precautions-text {
+	font-size: 10px;
+	line-height: 17px;
+}
+
+.p-front-service__made-to-order-button {
+	font-size: 11px;
+	line-height: 23px;
+	padding: 15px 30px;
 }
 
 }
