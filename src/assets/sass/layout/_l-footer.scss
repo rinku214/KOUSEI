@@ -1,1 +1,106 @@
 @use "../foundation/" as *;
+
+.p-front-footer {
+  border-top: 0.5px solid #000;
+  background: $bleak-color;
+
+  &__inner {
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  &__contents {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+
+    @include mq("tb") {
+      gap: 4px;
+    }
+
+    @include mq("sp") {
+      grid-template-columns: repeat(1, 1fr);
+      gap: 48px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__title {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 36px;
+    letter-spacing: 3px;
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22.75px;
+    }
+  }
+
+  &__siteMap {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: 1.8px;
+  }
+
+  &__siteList {
+    color: $gley-color;
+    font-family: $font-family-sub;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__site {
+  }
+
+  &__contact {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: 1.8px;
+
+    &-address {
+      &-content {
+        color: $gley-color;
+        font-family: $font-family-sub;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+    &-tel {
+      margin-top: 16px;
+    }
+  }
+
+  &__copyright {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: $gley-color;
+    font-family: $font-family-sub;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    border-top: 0.528px solid rgba(176, 176, 176, 0.2);
+    padding-top: 32.5px;
+  }
+}
