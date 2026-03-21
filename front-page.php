@@ -257,6 +257,61 @@
             </a>
         </div>
     </section>
+
+    <section class="p-front-store-info">
+        <div class="p-front-store-info__inner inner">
+            <div class="p-front-store-info__contents">
+
+                <div class="p-front-store-info__image">
+                    <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/kose-image.png" alt="鋼誠店舗画像">
+                </div>
+
+                <div class="p-front-store-info__content">
+                    <h1 class="p-front-store-info__content-title">店舗情報</h1>
+
+                    <div class="p-front-store-info__content-texts">
+                        <div class="p-front-store-info__content-location">
+                            <div class="p-front-store-info__content-text-title">所在地</div>
+                            <div class="p-front-store-info__content-text">〒100-0001</div>
+                            <div class="p-front-store-info__content-text">東京都千代田区千代田1-1</div>
+                            <div class="p-front-store-info__content-text">鋼誠ビル 1F</div>
+                        </div>
+
+                        <div class="p-front-store-info__content-openingTime">
+                            <div class="p-front-store-info__content-text-title">営業時間</div>
+                            <div class="p-front-store-info__content-text">平日・土曜: 10:00 - 18:00</div>
+                            <div class="p-front-store-info__content-text">日曜・祝日: 11:00 - 17:00</div>
+                            <div class="p-front-store-info__content-text">定休日: 水曜日</div>
+                        </div>
+
+                        <div class="p-front-store-info__content-access">
+                            <div class="p-front-store-info__content-text-title">アクセス</div>
+                            <div class="p-front-store-info__content-text">JR東京駅 徒歩5分</div>
+                            <div class="p-front-store-info__content-text">地下鉄千代田線 二重橋前駅 徒歩3分</div>
+                            <div class="p-front-store-info__content-text">駐車場: 提携パーキングあり（1時間無料）</div>
+                        </div>
+
+                        <div class="p-front-store-info__content-contact">
+                            <div class="p-front-store-info__content-text-title">お問い合わせ</div>
+                            <div class="p-front-store-info__content-text">TEL: 03-1234-5678</div>
+                            <div class="p-front-store-info__content-text">Email: info@kosei-knives.jp</div>
+                            <div class="p-front-store-info__content-text">※ 工房見学は事前予約制です</div>
+                        </div>
+
+                    </div>
+
+                    <a href="#" class="p-front-store-info__accessBtn">
+                        詳しいアクセス情報を見る
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.99817 4.16602L15.8305 9.99831L9.99817 15.8306" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
 </main>
 
 
