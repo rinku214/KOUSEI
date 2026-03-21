@@ -1,0 +1,118 @@
+@use "../../foundation/" as *;
+
+.p-front-news {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 48px;
+    letter-spacing: 4.8px;
+  }
+
+  &__contents {
+    margin-top: 64px;
+    margin-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__content {
+    border-left: 3.7px solid #00000000;
+    background: $bleak-color;
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    position: relative;
+
+    @include mq("sp") {
+      flex-direction: column;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 24px;
+      transform: translateY(-50%);
+      background-image: url("#{$img-path}/arrow-icon.svg");
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: cover;
+      width: 20px;
+      height: 20px;
+
+      @include mq("sp") {
+        top: 24px;
+        right: 24px;
+        transform: none;
+      }
+    }
+
+    &-head {
+      display: flex;
+      gap: 16px;
+      width: 251px;
+      align-items: center;
+    }
+
+    &-tag {
+      font-family: $font-family-sub;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 16px;
+      letter-spacing: 0.6px;
+      padding: 7px 16px;
+      background: $accent-color;
+
+      &.is-event {
+        background: $event-color;
+      }
+
+      &.is-campaign {
+        background: $campaign-color;
+      }
+
+      &.is-service {
+        background: $service-color;
+      }
+    }
+
+    &-data {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    &-title {
+      width: 75.76%;
+      font-family: $font-family-sub;
+      font-weight: 400;
+      line-height: 28.8px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      padding-right: 25px;
+    }
+  }
+
+  &__allBtn {
+    border: 0.5px solid $gley-color;
+    padding: 15px 32px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-inline: auto;
+    width: fit-content;
+  }
+}

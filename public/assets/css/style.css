@@ -812,6 +812,113 @@ body.is-open {
 	width: 100%;
 }
 
+.p-front-news {
+	background: #1A1A1A;
+}
+
+.p-front-news__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-front-news__title {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-front-news__contents {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-bottom: 48px;
+	margin-top: 64px;
+}
+
+.p-front-news__content {
+	background: #121212;
+	border-left: 3.7px solid rgba(0, 0, 0, 0);
+	display: flex;
+	gap: 16px;
+	padding: 24px;
+	position: relative;
+}
+
+.p-front-news__content::before {
+	background-image: url("../img/arrow-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	height: 20px;
+	position: absolute;
+	right: 24px;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 20px;
+}
+
+.p-front-news__content-head {
+	align-items: center;
+	display: flex;
+	gap: 16px;
+	width: 251px;
+}
+
+.p-front-news__content-tag {
+	background: #5d4037;
+	font-family: "Noto Sans JP";
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+	line-height: 16px;
+	padding: 7px 16px;
+}
+
+.p-front-news__content-tag.is-event {
+	background: #4a90e2;
+}
+
+.p-front-news__content-tag.is-campaign {
+	background: #e91e63;
+}
+
+.p-front-news__content-tag.is-service {
+	background: #7cb342;
+}
+
+.p-front-news__content-data {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-front-news__content-title {
+	display: -webkit-box;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 28.8px;
+	width: 75.76%;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	padding-right: 25px;
+}
+
+.p-front-news__allBtn {
+	align-items: center;
+	border: 0.5px solid #b0b0b0;
+	display: flex;
+	gap: 8px;
+	margin-inline: auto;
+	padding: 15px 32px;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -1091,6 +1198,16 @@ body {
 .p-front-service__made-to-order-button {
 	font-size: 12px;
 	line-height: 25.5px;
+}
+
+.p-front-news__content {
+	flex-direction: column;
+}
+
+.p-front-news__content::before {
+	right: 24px;
+	top: 24px;
+	transform: none;
 }
 
 }
