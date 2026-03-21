@@ -201,6 +201,62 @@
 
         </div>
     </section>
+
+    <section class="p-front-news">
+        <div class="p-front-news__inner inner">
+            <h1 class="p-front-news__title">お知らせ</h1>
+
+            <div class="p-front-news__contents">
+                <?php
+                $args = array(
+                    'post_type'      => 'news',
+                    'posts_per_page' => 4,
+                );
+                $news_query = new WP_Query($args);
+                ?>
+
+                <?php if ($news_query->have_posts()) : ?>
+                    <?php while ($news_query->have_posts()) : $news_query->the_post(); ?>
+
+                        <?php
+                        $terms = get_the_terms(get_the_ID(), 'News_category');
+
+                        $term_name = '未分類';
+                        $term_slug = 'default';
+
+                        if ($terms && !is_wp_error($terms)) {
+                            $term_name = $terms[0]->name;
+                            $term_slug = $terms[0]->slug;
+                        }
+                        ?>
+
+                        <a href="<?php the_permalink(); ?>" class="p-front-news__content">
+                            <div class="p-front-news__content-head">
+                                <div class="p-front-news__content-tag is-<?php echo esc_attr($term_slug); ?>">
+                                    <?php echo esc_html($term_name); ?>
+                                </div>
+                                <div class="p-front-news__content-data"><?php echo get_the_date('Y.m.d'); ?></div>
+                            </div>
+
+                            <div class="p-front-news__content-title"><?php the_title(); ?></div>
+                        </a>
+
+                    <?php endwhile;
+                    wp_reset_postdata(); ?>
+                <?php else : ?>
+                    <p>現在お知らせはありません。</p>
+                <?php endif; ?>
+            </div>
+
+            <a href="<?php echo esc_url(get_post_type_archive_link('news')); ?>" class="p-front-news__allBtn">
+                過去のお知らせを見る
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M9.99817 4.16602L15.8305 9.99831L9.99817 15.8306" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+    </section>
 </main>
 
 
