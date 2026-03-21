@@ -9,11 +9,11 @@
 }
 
 @mixin inner {
-  padding-inline: 16px;
+  padding-inline: 80px;
   max-width: calc(1280px + 90px * 2);
   margin-inline: auto;
 
-  @include mq("pc") {
-    padding-inline: 90px;
+  @include mq("sp") {
+    padding-inline: 20px;
   }
 }
