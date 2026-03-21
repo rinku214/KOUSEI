@@ -286,38 +286,38 @@ body.is-open {
 	width: 100%;
 }
 
-.p-front-footer {
+.l-front-footer {
 	background: #121212;
 	border-top: 0.5px solid #000;
 }
 
-.p-front-footer__inner {
+.l-front-footer__inner {
 	display: flex;
 	flex-direction: column;
 	gap: 48px;
 	padding: 64px 24px;
 }
 
-.p-front-footer__contents {
+.l-front-footer__contents {
 	display: grid;
 	gap: 48px;
 	grid-template-columns: repeat(3, 1fr);
 }
 
-.p-front-footer__content {
+.l-front-footer__content {
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
 }
 
-.p-front-footer__title {
+.l-front-footer__title {
 	font-size: 30px;
 	font-weight: 600;
 	letter-spacing: 3px;
 	line-height: 36px;
 }
 
-.p-front-footer__title-sub {
+.l-front-footer__title-sub {
 	color: #b0b0b0;
 	font-family: "Noto Sans JP";
 	font-size: 14px;
@@ -325,14 +325,14 @@ body.is-open {
 	line-height: 22.75px;
 }
 
-.p-front-footer__siteMap {
+.l-front-footer__siteMap {
 	font-size: 18px;
 	font-weight: 600;
 	letter-spacing: 1.8px;
 	line-height: 28px;
 }
 
-.p-front-footer__siteList {
+.l-front-footer__siteList {
 	color: #b0b0b0;
 	display: flex;
 	flex-direction: column;
@@ -343,14 +343,14 @@ body.is-open {
 	line-height: 20px;
 }
 
-.p-front-footer__contact {
+.l-front-footer__contact {
 	font-size: 18px;
 	font-weight: 600;
 	letter-spacing: 1.8px;
 	line-height: 28px;
 }
 
-.p-front-footer__contact-address-content {
+.l-front-footer__contact-address-content {
 	color: #b0b0b0;
 	display: flex;
 	flex-direction: column;
@@ -361,11 +361,11 @@ body.is-open {
 	line-height: 20px;
 }
 
-.p-front-footer__contact-tel {
+.l-front-footer__contact-tel {
 	margin-top: 16px;
 }
 
-.p-front-footer__copyright {
+.l-front-footer__copyright {
 	align-items: center;
 	border-top: 0.528px solid rgba(176, 176, 176, 0.2);
 	color: #b0b0b0;
@@ -1137,7 +1137,7 @@ body.is-open {
 	top: 80px;
 }
 
-.p-front-footer__contents {
+.l-front-footer__contents {
 	gap: 4px;
 }
 
@@ -1274,7 +1274,7 @@ body {
 	top: 80px;
 }
 
-.p-front-footer__contents {
+.l-front-footer__contents {
 	gap: 48px;
 	grid-template-columns: repeat(1, 1fr);
 }
