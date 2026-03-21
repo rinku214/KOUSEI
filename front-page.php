@@ -123,6 +123,84 @@
             </a>
         </div>
     </section>
+
+    <section class="p-front-service">
+        <div class="p-front-service__inner inner">
+
+            <div class="p-front-service__contents">
+
+                <div class="p-front-service__content">
+                    <h1 class="p-front-service__content-title">名入れ刻印サービス</h1>
+                    <h2 class="p-front-service__content-title-sub">大切な方への贈り物や、自分だけの特別な一本に。</h2>
+                    <h2 class="p-front-service__content-title-sub">職人が一文字一文字、心を込めて刻印いたします。</h2>
+
+                    <div class="p-front-service__content-cards">
+
+                        <div class="p-front-service__content-card">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18.0523 15.0348L19.8194 24.9794C19.8392 25.0965 19.8227 25.2169 19.7723 25.3244C19.7218 25.4319 19.6397 25.5214 19.537 25.581C19.4343 25.6406 19.3158 25.6674 19.1974 25.6579C19.0791 25.6484 18.9664 25.6029 18.8746 25.5276L14.6989 22.3935C14.4973 22.2429 14.2524 22.1615 14.0008 22.1615C13.7492 22.1615 13.5043 22.2429 13.3027 22.3935L9.12006 25.5264C9.02829 25.6016 8.91579 25.647 8.79755 25.6565C8.67932 25.6661 8.56098 25.6394 8.45833 25.5799C8.35567 25.5205 8.27359 25.4312 8.22302 25.3239C8.17244 25.2166 8.15579 25.0964 8.17529 24.9794L9.9412 15.0348" stroke="#5D4037" stroke-width="2.33278" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M13.9966 16.3295C17.8617 16.3295 20.995 13.1962 20.995 9.33114C20.995 5.46606 17.8617 2.33279 13.9966 2.33279C10.1316 2.33279 6.99829 5.46606 6.99829 9.33114C6.99829 13.1962 10.1316 16.3295 13.9966 16.3295Z" stroke="#5D4037" stroke-width="2.33278" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <div class="p-front-service__content-texts">
+                                <div class="p-front-service__content-text-title">職人による手彫り</div>
+                                <div class="p-front-service__content-text">熟練職人が一文字一文字丁寧に刻印します</div>
+                            </div>
+                        </div>
+
+                        <div class="p-front-service__content-card">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.21447 23.3278C11.4406 24.4698 14.0014 24.7791 16.4355 24.2C18.8695 23.6209 21.0167 22.1915 22.49 20.1694C23.9634 18.1473 24.6661 15.6655 24.4715 13.1711C24.2769 10.6767 23.1978 8.33383 21.4287 6.56467C19.6595 4.79552 17.3167 3.71641 14.8223 3.52182C12.3279 3.32722 9.84603 4.02993 7.82392 5.50332C5.8018 6.9767 4.37242 9.12387 3.79334 11.5579C3.21427 13.9919 3.52358 16.5527 4.66554 18.7789L2.33276 25.6606L9.21447 23.3278Z" stroke="#5D4037" stroke-width="2.33278" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <div class="p-front-service__content-texts">
+                                <div class="p-front-service__content-text-title">自由なメッセージ</div>
+                                <div class="p-front-service__content-text">お名前やメッセージを最大5文字まで刻印可能</div>
+                            </div>
+                        </div>
+
+                        <div class="p-front-service__content-card">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.9967 25.6606C20.4385 25.6606 25.6606 20.4385 25.6606 13.9967C25.6606 7.55489 20.4385 2.33278 13.9967 2.33278C7.55487 2.33278 2.33276 7.55489 2.33276 13.9967C2.33276 20.4385 7.55487 25.6606 13.9967 25.6606Z" stroke="#5D4037" stroke-width="2.33278" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M13.9967 6.99834V13.9967L18.6623 16.3295" stroke="#5D4037" stroke-width="2.33278" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <div class="p-front-service__content-texts">
+                                <div class="p-front-service__content-text-title">永久保証</div>
+                                <div class="p-front-service__content-text">刻印部分の品質を永久保証いたします</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="p-front-service__precautions-text">
+                        <p>※ 刻印位置（刀身・柄）、フォント、色をお選びいただけます</p>
+                        <p>※ 追加料金なしで承ります</p>
+                    </div>
+
+                    <a href="#" class="p-front-service__made-to-order-button">
+                        オーダーメイドページで詳しく見る
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.99817 4.16602L15.8305 9.99831L9.99817 15.8306" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+
+                </div>
+
+                <div class="p-front-service__images">
+                    <div class="p-front-service__knife-image">
+                        <div class="p-front-service__image">
+                            <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/knife-image.png" alt="サンプル包丁">
+                            <span class="p-front-service__image-text js-engraving-preview"></span>
+                        </div>
+                    </div>
+                    <form>
+                        <input placeholder="刻印する名前を入力 (5文字まで)" type="text" class="p-front-service__image-engraving js-engraving-input">
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
 </main>
 
 
