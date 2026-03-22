@@ -1,0 +1,5 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-fv {
+  background-image: url("#{$img-path}/front-fv-image.png");
+}

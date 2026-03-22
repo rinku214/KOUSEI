@@ -384,6 +384,69 @@ body.is-open {
 	padding-inline: 80px;
 }
 
+.c-image-fv {
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative;
+	width: 100%;
+}
+
+.c-image-fv::before {
+	background: linear-gradient(180deg, rgba(18, 18, 18, 0.9) 0%, rgba(18, 18, 18, 0.7) 50%, #121212 100%);
+	content: "";
+	height: 100%;
+	inset: 0;
+	position: absolute;
+	width: 100%;
+}
+
+.c-image-fv__inner {
+	padding-bottom: 156px;
+	padding-top: 156px;
+	position: relative;
+	z-index: 1;
+}
+
+.c-image-fv__title {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	justify-content: center;
+	text-align: center;
+}
+
+.c-image-fv__title-tagEn {
+	background: rgba(93, 64, 55, 0.5);
+	border: 1.5px solid rgba(93, 92, 55, 0.5);
+	color: #f5f5f5;
+	font-family: "Noto Sans JP";
+	font-size: 12px;
+	font-weight: 400;
+	letter-spacing: 3.6px;
+	line-height: 16px;
+	margin-inline: auto;
+	padding: 8.5px 24.5px;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.c-image-fv__title-main {
+	font-size: 72px;
+	font-weight: 600;
+	letter-spacing: 7.2px;
+	line-height: 72px;
+}
+
+.c-image-fv__sub-title {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 28px;
+	text-align: center;
+}
+
 .p-front-fv {
 	background-image: url("../img/front-fv-image.png");
 	background-position: center center;
@@ -1083,6 +1146,10 @@ body.is-open {
 	width: fit-content;
 }
 
+.p-craftsmanship-fv {
+	background-image: url("../img/front-fv-image.png");
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -1139,6 +1206,28 @@ body.is-open {
 
 .l-front-footer__contents {
 	gap: 4px;
+}
+
+.c-image-fv__inner {
+	padding-bottom: 162px;
+	padding-top: 84px;
+}
+
+.c-image-fv__title-tagEn {
+	font-size: 11px;
+	letter-spacing: 3.3px;
+	line-height: 15.5px;
+}
+
+.c-image-fv__title-main {
+	font-size: 65px;
+	letter-spacing: 7px;
+	line-height: 68.5px;
+}
+
+.c-image-fv__sub-title {
+	font-size: 22.5px;
+	line-height: 45px;
 }
 
 .p-front-fv__inner {
@@ -1283,6 +1372,22 @@ body {
 	padding-inline: 20px;
 }
 
+.c-image-fv__inner {
+	padding-bottom: 162px;
+	padding-top: 84px;
+}
+
+.c-image-fv__title-main {
+	font-size: 60px;
+	letter-spacing: 6px;
+	line-height: 60px;
+}
+
+.c-image-fv__sub-title {
+	font-size: 16.5px;
+	line-height: 30px;
+}
+
 .p-front-fv__inner {
 	padding-bottom: 162px;
 	padding-top: 84px;
@@ -1416,6 +1521,11 @@ body {
 }
 
 @media (max-width: 374px) {
+
+.c-image-fv__sub-title {
+	font-size: 13.5px;
+	line-height: 27px;
+}
 
 .p-front-fv__title {
 	font-size: 30px;
