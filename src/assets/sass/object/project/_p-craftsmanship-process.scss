@@ -1,0 +1,95 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-process {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    &-main {
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("sp") {
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: 3.6px;
+      }
+    }
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(252px, 1fr));
+    gap: 32px;
+    margin-top: 64px;
+  }
+
+  &__card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    &-image {
+      display: flex;
+      border: 1.6px solid rgba(176, 176, 176, 0.3);
+      background: $bleak-color;
+      width: 128px;
+      height: 128px;
+      align-items: center;
+      margin-inline: auto;
+      justify-content: center;
+
+      svg {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+      }
+    }
+
+    &-number {
+      font-family: $font-family-sub;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 28px;
+      background: $accent-color;
+      padding: 10px 18px;
+      width: fit-content;
+      margin-inline: auto;
+    }
+
+    &-title {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+    }
+
+    &-text {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22.75px;
+    }
+  }
+}

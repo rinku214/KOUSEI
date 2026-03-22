@@ -1233,6 +1233,95 @@ body.is-open {
 	font-weight: 400;
 }
 
+.p-craftsmanship-process {
+	background: #1a1a1a;
+}
+
+.p-craftsmanship-process__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-craftsmanship-process__title {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	text-align: center;
+}
+
+.p-craftsmanship-process__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-craftsmanship-process__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.p-craftsmanship-process__cards {
+	display: grid;
+	gap: 32px;
+	grid-template-columns: repeat(auto-fit, minmax(252px, 1fr));
+	margin-top: 64px;
+}
+
+.p-craftsmanship-process__card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	text-align: center;
+}
+
+.p-craftsmanship-process__card-image {
+	align-items: center;
+	background: #121212;
+	border: 1.6px solid rgba(176, 176, 176, 0.3);
+	display: flex;
+	height: 128px;
+	justify-content: center;
+	margin-inline: auto;
+	width: 128px;
+}
+
+.p-craftsmanship-process__card-image svg {
+	flex-shrink: 0;
+	height: 40px;
+	width: 40px;
+}
+
+.p-craftsmanship-process__card-number {
+	background: #5d4037;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+	margin-inline: auto;
+	padding: 10px 18px;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.p-craftsmanship-process__card-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-craftsmanship-process__card-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -1614,6 +1703,12 @@ body {
 
 .p-craftsmanship-about__career {
 	margin-top: 40px;
+}
+
+.p-craftsmanship-process__title-main {
+	font-size: 36px;
+	letter-spacing: 3.6px;
+	line-height: 40px;
 }
 
 }
