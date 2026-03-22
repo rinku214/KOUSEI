@@ -74,3 +74,47 @@ function create_News_post_type()
     ));
 }
 add_action('init', 'create_News_post_type');
+
+
+/**
+ * カスタム投稿タイプ「銅材の特徴」を追加
+ */
+function create_Copper_post_type()
+{
+    register_post_type(
+        'copper',
+        array(
+            'labels' => array(
+                'name'          => '銅材',
+                'singular_name' => '銅材',
+                'add_new'       => '新規追加',
+                'add_new_item'  => '新しい銅材の特徴を追加',
+                'edit_item'     => '銅材の特徴を編集',
+                'all_items'     => '銅材の特徴一覧',
+                'search_items'  => '銅材を検索',
+            ),
+            'public'        => true,
+            'has_archive'   => true,
+            'menu_position' => 5,
+            'hierarchical'  => false,
+            'supports'      => array(
+                'title',
+                'editor',
+                'thumbnail',
+                'excerpt',
+                'custom-fields'
+            ),
+            'show_in_rest'  => true,
+        )
+    );
+
+    // 銅材の特徴専用のカテゴリー（タクソノミー)
+    register_taxonomy('copper_category', 'copper', array(
+        'labels' => array(
+            'name' => '銅材カテゴリー',
+        ),
+        'hierarchical' => true,
+        'show_in_rest' => true,
+    ));
+}
+add_action('init', 'create_Copper_post_type');
