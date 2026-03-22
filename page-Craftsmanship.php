@@ -121,6 +121,118 @@
 
         </div>
     </section>
+
+    <section class="p-craftsmanship-features">
+        <div class="p-craftsmanship-features__inner inner">
+
+            <div class="p-craftsmanship-features__title">
+                <div class="p-craftsmanship-features__title-main">鋼材の特徴</div>
+                <div class="p-craftsmanship-features__title-sub">用途やお手入れのしやすさに応じて、最適な鋼材をお選びください。<br>それぞれに個性があり、使い込むほどに愛着が湧きます。</div>
+            </div>
+
+            <div class="p-craftsmanship-features__cards">
+                <?php
+                $args = array(
+                    'post_type'      => 'copper',
+                    'posts_per_page' => -1,
+                );
+                $all_posts_query = new WP_Query($args);
+
+                if ($all_posts_query->have_posts()) :
+                    $all_posts = $all_posts_query->posts;
+
+                    // ソート処理（既存のロジックを維持）
+                    usort($all_posts, function ($a, $b) {
+                        $a_featured = has_category('featured', $a->ID);
+                        $b_featured = has_category('featured', $b->ID);
+                        if ($a_featured && !$b_featured) return -1;
+                        if (!$a_featured && $b_featured) return 1;
+                        return strtotime($b->post_date) - strtotime($a->post_date);
+                    });
+
+                    global $post;
+                    foreach ($all_posts as $post) : setup_postdata($post);
+
+                        // 画像の取得
+                        $img_url = get_the_post_thumbnail_url(get_the_ID(), 'full') ?: get_template_directory_uri() . '/public/assets/img/no-image.png';
+
+                        // 画像に基づいたフィールドの取得
+                        $explanation = get_field('explanation');
+                        $sharpness   = get_field('sharpness-number');
+                        $durability  = get_field('durability-number');
+                        $rustResist  = get_field('rust-resistance-number');
+                        $recPeople   = get_field('recommended_people');
+
+                        // 主な特徴を配列にまとめる
+                        $features = array();
+                        for ($i = 1; $i <= 4; $i++) {
+                            $f = get_field('main-features-list_' . $i);
+                            if ($f) {
+                                $features[] = $f;
+                            }
+                        }
+                ?>
+
+                        <div class="p-craftsmanship-features__card">
+
+                            <div class="p-craftsmanship-features__card-left">
+                                <div class="p-craftsmanship-features__card-copper">鋼材</div>
+
+                                <h1 class="p-craftsmanship-features__card-title"><?php the_title(); ?></h1>
+                                <h2 class="p-craftsmanship-features__card-text"><?php echo esc_html($explanation); ?></h2>
+
+                                <div class="p-craftsmanship-features__card-lineContent">
+                                    <?php
+                                    // メーター表示用の設定
+                                    $status_items = array(
+                                        '切れ味' => $sharpness,
+                                        '耐久性' => $durability,
+                                        '錆びにくさ' => $rustResist
+                                    );
+                                    foreach ($status_items as $label => $value) :
+                                        $val = $value ? $value : 0; // 空の場合は0
+                                    ?>
+                                        <div class="p-craftsmanship-features__card-lines">
+                                            <div class="p-craftsmanship-features__card-texts">
+                                                <h2 class="p-craftsmanship-features__card-text"><?php echo $label; ?></h2>
+                                                <div class="p-craftsmanship-features__card-number"><?php echo esc_html($val); ?>%</div>
+                                            </div>
+                                            <div class="p-craftsmanship-features__card-line" style="--progress: <?php echo esc_attr($val); ?>%;">
+                                            </div>
+                                        </div>
+                                    <?php endforeach; ?>
+                                </div>
+                            </div>
+
+                            <div class="p-craftsmanship-features__card-right">
+                                <?php if (!empty($features)) : ?>
+                                    <h2 class="p-craftsmanship-features__card-features">主な特徴</h2>
+                                    <ul class="p-craftsmanship-features__card-lists">
+                                        <?php foreach ($features as $feature) : ?>
+                                            <li class="p-craftsmanship-features__card-list"><?php echo esc_html($feature); ?></li>
+                                        <?php endforeach; ?>
+                                    </ul>
+                                <?php endif; ?>
+
+                                <?php if ($recPeople) : ?>
+                                    <div class="p-craftsmanship-features__card-recommendation">
+                                        <div class="p-craftsmanship-features__card-recommendation-title">おすすめの方</div>
+                                        <div class="p-craftsmanship-features__card-recommendation-text"><?php echo esc_html($recPeople); ?></div>
+                                    </div>
+                                <?php endif; ?>
+                            </div>
+
+                        </div>
+
+                    <?php endforeach;
+                    wp_reset_postdata(); ?>
+                <?php else : ?>
+                    <p>商品が登録されていません</p>
+                <?php endif; ?>
+            </div>
+
+        </div>
+    </section>
 </main>
 
 <?php get_footer(); ?>
