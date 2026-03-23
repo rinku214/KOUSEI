@@ -1518,6 +1518,121 @@ body.is-open {
 	line-height: 28.8px;
 }
 
+.p-craftsmanship-QC {
+	background: #1a1a1a;
+}
+
+.p-craftsmanship-QC__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-craftsmanship-QC__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	text-align: center;
+}
+
+.p-craftsmanship-QC__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-craftsmanship-QC__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.p-craftsmanship-QC__cards {
+	display: grid;
+	gap: 32px;
+	grid-template-columns: repeat(2, 1fr);
+	margin-bottom: 64px;
+	margin-top: 64px;
+}
+
+.p-craftsmanship-QC__card {
+	background: #121212;
+	border: 0.5px solid rgba(176, 176, 176, 0.2);
+	display: flex;
+	gap: 16px;
+	padding: 32px;
+}
+
+.p-craftsmanship-QC__card-number {
+	align-items: center;
+	border: 1.5px solid #5d4037;
+	color: #5d4037;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 700;
+	height: 100%;
+	justify-content: center;
+	line-height: 28px;
+	max-height: 48px;
+	max-width: 48px;
+	min-height: 48px;
+	min-width: 48px;
+	text-align: center;
+	width: 100%;
+}
+
+.p-craftsmanship-QC__card-texts {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.p-craftsmanship-QC__card-title {
+	font-size: 20px;
+	font-weight: 600;
+	letter-spacing: 2px;
+	line-height: 28px;
+}
+
+.p-craftsmanship-QC__card-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+}
+
+.p-craftsmanship-QA__card {
+	background: #121212;
+	border-left: 3.7px solid #5d4037;
+	color: #b0b0b0;
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	gap: 16px;
+	line-height: 26px;
+	padding: 32px 32px 32px 35.7px;
+}
+
+.p-craftsmanship-QA__card-title {
+	color: #5d4037;
+	font-family: "Shippori Mincho";
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-craftsmanship-QA__card-text {
+	font-size: 14px;
+	line-height: 20px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -1923,6 +2038,21 @@ body {
 
 .p-craftsmanship-features__card-right {
 	width: 100%;
+}
+
+.p-craftsmanship-QC__title {
+	gap: 21.5px;
+}
+
+.p-craftsmanship-QC__title-main {
+	font-size: 36px;
+	letter-spacing: 3.6px;
+	line-height: 40px;
+}
+
+.p-craftsmanship-QC__cards {
+	grid-template-columns: repeat(1, 1fr);
+	margin-top: 66px;
 }
 
 }
