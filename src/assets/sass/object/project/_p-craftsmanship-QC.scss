@@ -1,0 +1,131 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-QC {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include mq("sp") {
+      gap: 21.5px;
+    }
+
+    &-main {
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("sp") {
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: 3.6px;
+      }
+    }
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+    margin-bottom: 64px;
+
+    @include mq("sp") {
+      grid-template-columns: repeat(1, 1fr);
+      margin-top: 66px;
+    }
+  }
+
+  &__card {
+    display: flex;
+    gap: 16px;
+    border: 0.5px solid rgba(176, 176, 176, 0.2);
+    background: $bleak-color;
+    padding: 32px;
+
+    &-number {
+      color: $accent-color;
+      font-family: $font-family-sub;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 28px;
+      border: 1.5px solid $accent-color;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      min-width: 48px;
+      max-width: 48px;
+      width: 100%;
+      min-height: 48px;
+      max-height: 48px;
+      height: 100%;
+    }
+
+    &-texts {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &-title {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 28px;
+      letter-spacing: 2px;
+    }
+
+    &-text {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22.75px;
+    }
+  }
+}
+
+.p-craftsmanship-QA__card {
+  border-left: 3.7px solid $accent-color;
+  background: $bleak-color;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 32px 32px 35.7px;
+  color: $gley-color;
+  font-family: $font-family-sub;
+  font-weight: 400;
+  line-height: 26px;
+
+  &-title {
+    color: $accent-color;
+    font-family: $font-family-main;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    letter-spacing: 2.4px;
+  }
+
+  &-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

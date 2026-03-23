@@ -233,6 +233,63 @@
 
         </div>
     </section>
+
+    <section class="p-craftsmanship-QC">
+        <div class="p-craftsmanship-QC__inner inner">
+
+            <div class="p-craftsmanship-QC__title">
+                <h1 class="p-craftsmanship-QC__title-main">品質管理</h1>
+                <h2 class="p-craftsmanship-QC__title-sub">すべての包丁は厳格な検査をクリアしたもののみをお届けします。<br>妥協のない品質管理が、鋼誠の信頼を支えています。</h2>
+            </div>
+
+            <div class="p-craftsmanship-QC__cards">
+
+                <div class="p-craftsmanship-QC__card">
+                    <div class="p-craftsmanship-QC__card-number">1</div>
+
+                    <div class="p-craftsmanship-QC__card-texts">
+                        <div class="p-craftsmanship-QC__card-title">硬度検査</div>
+                        <div class="p-craftsmanship-QC__card-text">HRC（ロックウェル硬度）60-62の範囲で厳格に管理。最適な硬度により切れ味と耐久性を両立します。</div>
+                    </div>
+                </div>
+
+                <div class="p-craftsmanship-QC__card">
+                    <div class="p-craftsmanship-QC__card-number">2</div>
+
+                    <div class="p-craftsmanship-QC__card-texts">
+                        <div class="p-craftsmanship-QC__card-title">切れ味試験</div>
+                        <div class="p-craftsmanship-QC__card-text">紙や野菜を使った切れ味試験を実施。全ての包丁が基準をクリアしたもののみ出荷されます。</div>
+                    </div>
+                </div>
+
+                <div class="p-craftsmanship-QC__card">
+                    <div class="p-craftsmanship-QC__card-number">3</div>
+
+                    <div class="p-craftsmanship-QC__card-texts">
+                        <div class="p-craftsmanship-QC__card-title">外観検査</div>
+                        <div class="p-craftsmanship-QC__card-text">刃こぼれ、歪み、傷などを目視と触診で確認。美しい仕上がりにもこだわります。</div>
+                    </div>
+                </div>
+
+                <div class="p-craftsmanship-QC__card">
+                    <div class="p-craftsmanship-QC__card-number">4</div>
+
+                    <div class="p-craftsmanship-QC__card-texts">
+                        <div class="p-craftsmanship-QC__card-title">柄の検査</div>
+                        <div class="p-craftsmanship-QC__card-text">柄と刀身の接合部の強度、バランス、握り心地を確認。使いやすさを追求します。</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="p-craftsmanship-QA__card">
+                <div class="p-craftsmanship-QA__card-title">品質保証</div>
+                <div class="p-craftsmanship-QA__card-text">万が一、製造上の欠陥が見つかった場合は、無償で修理または交換いたします。<br>購入後のアフターサポートも万全です。お気軽にご相談ください。</div>
+                <div class="p-craftsmanship-QA__card-text">※ 通常使用による摩耗、お客様の過失による破損は保証対象外となります。</div>
+            </div>
+
+        </div>
+    </section>
 </main>
 
 <?php get_footer(); ?>
