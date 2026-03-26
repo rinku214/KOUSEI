@@ -290,6 +290,104 @@
 
         </div>
     </section>
+
+    <section class="p-craftsmanship-HowToCare">
+        <div class="p-craftsmanship-HowToCare__inner inner">
+
+            <div class="p-craftsmanship-HowToCare__title">
+                <h1 class="p-craftsmanship-HowToCare__title-main">お手入れ方法</h1>
+                <h2 class="p-craftsmanship-HowToCare__title-sub">適切なお手入れで、包丁は何十年も使い続けることができます。<br>日々のケアから本格的な研ぎまで、基本をご紹介します。</h2>
+            </div>
+
+            <div class="p-craftsmanship-HowToCare__cards">
+
+                <div class="p-craftsmanship-HowToCare__card">
+                    <div class="p-craftsmanship-HowToCare__card-image">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.9979 29.3296C18.473 29.3296 20.8466 28.3464 22.5968 26.5963C24.3469 24.8462 25.3301 22.4725 25.3301 19.9975C25.3301 17.3312 23.9969 14.7981 21.3306 12.6651C18.6643 10.532 16.6645 7.33242 15.9979 3.99951C15.3313 7.33242 13.3316 10.532 10.6653 12.6651C7.99894 14.7981 6.66577 17.3312 6.66577 19.9975C6.66577 22.4725 7.64898 24.8462 9.3991 26.5963C11.1492 28.3464 13.5229 29.3296 15.9979 29.3296Z" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="p-craftsmanship-HowToCare__card-title">使用後の手入れ</div>
+
+                    <div class="p-craftsmanship-HowToCare__card-textbox">
+                        <ul class="p-craftsmanship-HowToCare__card-list">
+                            <li class="p-craftsmanship-HowToCare__card-item">使用後はすぐに水で洗う</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">柔らかい布で水分を完全に拭き取る</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">風通しの良い場所で保管</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="p-craftsmanship-HowToCare__card">
+                    <div class="p-craftsmanship-HowToCare__card-image">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M26.6634 17.3312C26.6634 23.997 21.9973 27.3299 16.4514 29.263C16.1609 29.3614 15.8455 29.3567 15.5581 29.2497C9.99884 27.3299 5.33276 23.997 5.33276 17.3312V7.99903C5.33276 7.64545 5.47322 7.30636 5.72324 7.05634C5.97326 6.80632 6.31235 6.66587 6.66593 6.66587C9.33226 6.66587 12.6652 5.06607 14.9849 3.03966C15.2673 2.79835 15.6266 2.66577 15.9981 2.66577C16.3696 2.66577 16.7289 2.79835 17.0113 3.03966C19.3443 5.0794 22.6639 6.66587 25.3302 6.66587C25.6838 6.66587 26.0229 6.80632 26.2729 7.05634C26.5229 7.30636 26.6634 7.64545 26.6634 7.99903V17.3312Z" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="p-craftsmanship-HowToCare__card-title">錆び防止</div>
+
+                    <div class="p-craftsmanship-HowToCare__card-textbox">
+                        <ul class="p-craftsmanship-HowToCare__card-list">
+                            <li class="p-craftsmanship-HowToCare__card-item">炭素鋼は特に錆びやすいため注意</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">長期保管時は薄く油を塗る</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">食器洗い機は絶対に使用しない</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="p-craftsmanship-HowToCare__card">
+                    <div class="p-craftsmanship-HowToCare__card-image">
+                        <svg version="1.1" id="_x32_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="32px" height="32px" viewBox="0 0 512 512" style="opacity: 1;" xml:space="preserve">
+                            <style type="text/css">
+                                .st0 {
+                                    fill: #4B4B4B;
+                                }
+                            </style>
+                            <g>
+                                <path class="st0" d="M471.87,4.123c-2.078-2.078-3.953-3.25-5.344-3.609c-4.906-1.266-8.453-0.313-12.953,4.172l-35.296,35.313
+		L181.792,276.482l-16.734,16.719L35.214,423.061c-19.25,19.234-18.016,51.703,2.781,72.5c20.797,20.781,53.25,22.031,72.5,2.781
+		c24.422-24.438,14.25-34.609,38.688-59.047c24.438-24.422,34.609-14.25,59.047-38.704c24.422-24.406,14.234-34.594,38.656-59
+		l-1.563-1.563l8.078-8.094l66.891,66.875C448.417,270.685,484.308,163.451,489.729,90.935
+		C493.636,38.81,480.792,13.029,471.87,4.123z M466.151,89.169c-4.594,61.359-34.063,158.016-146.078,276l-49.953-49.953
+		l-16.719-16.719l-16.719,16.719l-8.078,8.078l-30.094-30.094L434.995,56.716l25.719-25.703
+		C464.636,41.576,468.308,60.294,466.151,89.169z" style="fill: rgb(93, 64, 55);"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-craftsmanship-HowToCare__card-title">研ぎ方</div>
+
+                    <div class="p-craftsmanship-HowToCare__card-textbox">
+                        <ul class="p-craftsmanship-HowToCare__card-list">
+                            <li class="p-craftsmanship-HowToCare__card-item">砥石を十分に水に浸す（15分以上）</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">刃の角度を一定に保って研ぐ</li>
+                            <li class="p-craftsmanship-HowToCare__card-item">定期的な研ぎで切れ味が持続</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="p-craftsmanship-HowToCare__service">
+                <div class="p-craftsmanship-HowToCare__service-title">研ぎ直しサービス</div>
+                <div class="p-craftsmanship-HowToCare__service-text">当店でお買い上げいただいた包丁は、職人による研ぎ直しサービスをご利用いただけます。<br>新品同様の切れ味を取り戻します。</div>
+
+                <div class="p-craftsmanship-HowToCare__service-bottom">
+                    <div class="p-craftsmanship-HowToCare__service-price">
+                        <div class="p-craftsmanship-HowToCare__service-price-title">料金</div>
+                        <div class="p-craftsmanship-HowToCare__service-price-money">¥3,000〜</div>
+                    </div>
+
+                    <div class="p-craftsmanship-HowToCare__service-time">
+                        <div class="p-craftsmanship-HowToCare__service-time-title">所要時間</div>
+                        <div class="p-craftsmanship-HowToCare__service-time-day">約5日</div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
 </main>
 
 <?php get_footer(); ?>
