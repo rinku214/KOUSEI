@@ -1633,6 +1633,196 @@ body.is-open {
 	line-height: 20px;
 }
 
+.p-craftsmanship-HowToCare {
+	background: #121212;
+}
+
+.p-craftsmanship-HowToCare__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-craftsmanship-HowToCare__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	justify-content: center;
+	text-align: center;
+}
+
+.p-craftsmanship-HowToCare__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-craftsmanship-HowToCare__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.p-craftsmanship-HowToCare__cards {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(3, 1fr);
+	margin-bottom: 64px;
+	margin-top: 64px;
+}
+
+.p-craftsmanship-HowToCare__card {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.p-craftsmanship-HowToCare__card-image {
+	align-items: center;
+	border: 1.6px solid #5d4037;
+	display: flex;
+	height: 80px;
+	justify-content: center;
+	margin-inline: auto;
+	text-align: center;
+	width: 80px;
+}
+
+.p-craftsmanship-HowToCare__card-image img {
+	height: 32px;
+	width: 32px;
+}
+
+.p-craftsmanship-HowToCare__card-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+	text-align: center;
+}
+
+.p-craftsmanship-HowToCare__card-textbox {
+	background: #1a1a1a;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	margin-inline: auto;
+	max-width: 431px;
+	padding: 24px;
+	width: 100%;
+}
+
+.p-craftsmanship-HowToCare__card-list {
+	color: #b0b0b0;
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	gap: 12px;
+	line-height: 20px;
+}
+
+.p-craftsmanship-HowToCare__card-item {
+	align-items: center;
+	display: flex;
+	gap: 12px;
+}
+
+.p-craftsmanship-HowToCare__card-item::before {
+	color: #5d4037;
+	content: "●";
+	font-family: "Noto Sans JP";
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 28.8px;
+}
+
+.p-craftsmanship-HowToCare__service {
+	background: #1a1a1a;
+	border: 0.5px solid rgba(176, 176, 176, 0.2);
+	padding: 40px;
+}
+
+.p-craftsmanship-HowToCare__service-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+	margin-bottom: 15px;
+	text-align: center;
+}
+
+.p-craftsmanship-HowToCare__service-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 28.8px;
+	text-align: center;
+}
+
+.p-craftsmanship-HowToCare__service-bottom {
+	display: flex;
+	gap: 65px;
+	justify-content: center;
+	margin-top: 24px;
+	position: relative;
+}
+
+.p-craftsmanship-HowToCare__service-bottom::before {
+	background: rgba(176, 176, 176, 0.3);
+	content: "";
+	height: 48px;
+	left: 50%;
+	position: absolute;
+	top: 0;
+	transform: translateX(-50%);
+	width: 1px;
+}
+
+.p-craftsmanship-HowToCare__service-price {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	gap: 0.5px;
+	justify-content: center;
+}
+
+.p-craftsmanship-HowToCare__service-price-title {
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 20px;
+}
+
+.p-craftsmanship-HowToCare__service-price-money {
+	color: #5d4037;
+	font-size: 24px;
+	font-weight: 400;
+	line-height: 32px;
+}
+
+.p-craftsmanship-HowToCare__service-time {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	gap: 4px;
+	justify-content: center;
+	line-height: 20px;
+}
+
+.p-craftsmanship-HowToCare__service-time-title {
+	font-weight: 700;
+}
+
+.p-craftsmanship-HowToCare__service-time-day {
+	color: #b0b0b0;
+	font-weight: 400;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -1779,6 +1969,26 @@ body.is-open {
 .p-front-store-info__content-texts {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(297px, 1fr));
+}
+
+.p-craftsmanship-HowToCare__title-main {
+	font-size: 45px;
+	letter-spacing: 4.5px;
+	line-height: 46px;
+}
+
+.p-craftsmanship-HowToCare__title-sub {
+	font-size: 17px;
+}
+
+.p-craftsmanship-HowToCare__cards {
+	grid-template-columns: repeat(1, 1fr);
+}
+
+.p-craftsmanship-HowToCare__card-title {
+	font-size: 22px;
+	letter-spacing: 2.2px;
+	line-height: 30px;
 }
 
 }
@@ -2055,6 +2265,12 @@ body {
 	margin-top: 66px;
 }
 
+.p-craftsmanship-HowToCare__title-main {
+	font-size: 36px;
+	letter-spacing: 3.6px;
+	line-height: 40px;
+}
+
 }
 
 @media (max-width: 374px) {
@@ -2123,6 +2339,26 @@ body {
 .p-craftsmanship-about__content-text {
 	font-size: 16px;
 	line-height: 26px;
+}
+
+.p-craftsmanship-HowToCare__service-title {
+	font-size: 22px;
+	line-height: 30px;
+}
+
+.p-craftsmanship-HowToCare__service-text {
+	font-size: 14px;
+	line-height: 25px;
+}
+
+.p-craftsmanship-HowToCare__service-bottom {
+	gap: 40px;
+	justify-content: start;
+}
+
+.p-craftsmanship-HowToCare__service-price-money {
+	font-size: 20px;
+	line-height: 30px;
 }
 
 }
