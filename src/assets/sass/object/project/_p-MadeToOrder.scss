@@ -20,6 +20,17 @@
       font-weight: 600;
       line-height: 72px;
       letter-spacing: 7.2px;
+
+      @include mq("sp") {
+        font-size: 40px;
+        line-height: 30px;
+        letter-spacing: 5.2px;
+      }
+
+      @media (max-width: 374px) {
+        font-size: 34px;
+        line-height: 27px;
+      }
     }
 
     &-sub {
@@ -28,18 +39,35 @@
       font-size: 18px;
       font-weight: 400;
       line-height: 28px;
+
+      @include mq("sp") {
+        font-size: 16px;
+        line-height: 23px;
+      }
     }
   }
 
   &__contents {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(515px, 1fr));
     gap: 64px;
     margin-top: 80px;
+
+    @include mq("tb") {
+      display: flex;
+      flex-direction: column;
+      gap: 179px;
+    }
+
+    @include mq("sp") {
+      display: flex;
+      flex-direction: column;
+      gap: 179px;
+    }
   }
 
   &__preview {
-    width: 50%;
-    position: relative;
+    width: 100%;
 
     &-title {
       font-size: 30px;
@@ -50,21 +78,67 @@
 
     &-contents {
       position: sticky;
-      top: 150px;
+      top: 115px;
       width: 100%;
+
+      @include mq("tb") {
+        position: relative;
+      }
+
+      @include mq("sp") {
+        position: relative;
+      }
+    }
+
+    #js-viewer-trigger {
+      position: absolute;
+      top: 0;
+      height: 1px;
+      width: 1px;
+    }
+
+    .p-MadeToOrder__viewer-wrapper {
+      width: 100%;
+      background-image: linear-gradient(0deg, #000, #222);
+      margin-top: 24.5px;
+      margin-bottom: 24.5px;
+      height: 550px;
     }
 
     &-content {
       margin-top: 24.5px;
       margin-bottom: 24.5px;
-      width: 520px;
-      height: 700px;
+      width: 100%;
+      height: 550px;
+      position: relative;
       background-image: linear-gradient(0deg, #000, #222);
+      transition: all 0.3s ease-in-out;
+
+      &.is-pip {
+        position: fixed;
+        top: 90px;
+        right: 20px;
+        width: 170px;
+        height: 120px;
+        z-index: 100;
+        background: #1a1a1a;
+        border: 1px solid #444;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        overflow: hidden;
+        margin: 0;
+      }
     }
 
     &-zoomUps {
       display: flex;
       gap: 9px;
+      justify-content: center;
+
+      @include mq("sp") {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     &-zoomUp {
@@ -74,7 +148,7 @@
       font-family: $font-family-sub;
       font-weight: 500;
       line-height: 24px;
-      width: 121px;
+      width: 100%;
       padding: 15px 0;
       transition: all 0.2s ease;
 
@@ -123,6 +197,9 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
+    max-width: 550px;
+    width: 100%;
+    margin-inline: auto;
   }
 
   &__specification {
@@ -131,6 +208,13 @@
     display: flex;
     flex-direction: column;
     gap: 4px;
+
+    &--title {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+    }
 
     &-title {
       color: $gley-color;
@@ -289,7 +373,7 @@
     display: flex;
     flex-direction: column;
     gap: 40px;
-    width: 50%;
+    width: 100%;
   }
 
   &__option {
@@ -323,6 +407,14 @@
 
       &::placeholder {
         color: rgba(245, 245, 245, 0.5);
+
+        @include mq("sp") {
+          text-align: center;
+        }
+
+        @media (max-width: 374px) {
+          font-size: 14px;
+        }
       }
 
       &-counter {
@@ -336,8 +428,12 @@
 
     &-fonts {
       display: flex;
-      gap: 8px;
+      gap: 16px;
       justify-content: center;
+
+      @media (max-width: 374px) {
+        flex-direction: column;
+      }
     }
 
     &-font {
@@ -345,7 +441,6 @@
       background: #2a2a2a;
       padding: 22px 0;
       width: 100%;
-      max-width: 252px;
       line-height: 24px;
       text-align: center;
       align-items: center;
@@ -356,7 +451,7 @@
       &.is-active {
         border: 0.528px solid #5d4037;
         background: rgba(93, 64, 55, 0.2);
-        transform: scale(1.05);
+        transform: scale(1.02);
         display: flex;
         justify-content: center;
         gap: 9px;
@@ -388,15 +483,17 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(260px, 1fr));
       gap: 15px;
-      width: fit-content;
       justify-content: center;
+
+      @include mq("sp") {
+        grid-template-columns: repeat(1, minmax(260px, 1fr));
+      }
     }
 
     &-color {
       border: 0.528px solid rgba(176, 176, 176, 0.3);
       background: #2a2a2a;
       width: 100%;
-      max-width: 252px;
       padding: 20px;
       color: $main-color;
       display: flex;
@@ -408,7 +505,7 @@
       &.is-active {
         border: 0.528px solid #5d4037;
         background: rgba(93, 64, 55, 0.2);
-        transform: scale(1.05);
+        transform: scale(1.02);
         display: flex;
         position: relative;
 
@@ -468,6 +565,10 @@
       display: flex;
       gap: 16px;
       justify-content: center;
+
+      @media (max-width: 374px) {
+        flex-direction: column;
+      }
     }
 
     &-position {
@@ -475,7 +576,6 @@
       background: #2a2a2a;
       padding: 20px 0;
       width: 100%;
-      max-width: 252px;
       align-items: center;
       text-align: center;
       color: $main-color;
@@ -485,7 +585,7 @@
       &.is-active {
         border: 0.528px solid #5d4037;
         background: rgba(93, 64, 55, 0.2);
-        transform: scale(1.05);
+        transform: scale(1.02);
         display: flex;
         justify-content: center;
         gap: 9px;
@@ -587,6 +687,11 @@
         font-size: 14px;
         font-weight: 500;
         line-height: 20px;
+
+        @media (max-width: 374px) {
+          font-size: 12px;
+          line-height: 18px;
+        }
       }
     }
 
@@ -610,6 +715,16 @@
       padding: 20px;
       width: 100%;
       transition: all 0.3s ease;
+
+      @include mq("sp") {
+        font-size: 13px;
+        line-height: 20px;
+      }
+
+      @media (max-width: 374px) {
+        font-size: 11px;
+        line-height: 20px;
+      }
 
       &.is-active {
         border: 0.5px solid #5d4037;

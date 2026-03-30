@@ -17,14 +17,18 @@
 
                     <div class="p-MadeToOrder__preview-contents">
 
-                        <model-viewer class="p-MadeToOrder__preview-content" id="knife-viewer"
-                            src="<?php echo get_template_directory_uri(); ?>/public/assets/models/knife.glb"
-                            camera-controls
-                            auto-rotate
-                            shadow-intensity="1"
-                            environment-image="legacy"
-                            exposure="1.5">
-                        </model-viewer>
+                    <div id="js-viewer-trigger"></div>
+
+                        <div class="p-MadeToOrder__viewer-wrapper" style="min-height: 400px;">
+                            <model-viewer class="p-MadeToOrder__preview-content" id="knife-viewer"
+                                src="<?php echo get_template_directory_uri(); ?>/public/assets/models/knife.glb"
+                                camera-controls
+                                auto-rotate
+                                shadow-intensity="1"
+                                environment-image="legacy"
+                                exposure="1.5">
+                            </model-viewer>
+                        </div>
 
                         <div class="p-MadeToOrder__preview-zoomUps">
                             <button class="p-MadeToOrder__preview-zoomUp p-MadeToOrder__preview-zoomUp--All">全体</button>
@@ -163,6 +167,48 @@
 
                     </div>
 
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="p-MadeToOrder-OrderFlow">
+        <div class="p-MadeToOrder-OrderFlow__inner inner">
+
+            <h1 class="p-MadeToOrder-OrderFlow__title">ご注文の流れ</h1>
+
+            <div class="p-MadeToOrder-OrderFlow__contents">
+
+                <div class="p-MadeToOrder-OrderFlow__content">
+                    <div class="p-MadeToOrder-OrderFlow__content-number">1</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-title">カスタマイズ</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-text">刻印内容や仕上げ、柄の素材を選択</div>
+                </div>
+
+                <div class="p-MadeToOrder-OrderFlow__content">
+                    <div class="p-MadeToOrder-OrderFlow__content-number">2</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-title">カートに追加</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-text">カスタマイズ内容を確認してカートへ</div>
+                </div>
+
+                <div class="p-MadeToOrder-OrderFlow__content">
+                    <div class="p-MadeToOrder-OrderFlow__content-number">3</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-title">ご注文</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-text">カートから注文手続きへ進む</div>
+                </div>
+
+                <div class="p-MadeToOrder-OrderFlow__content">
+                    <div class="p-MadeToOrder-OrderFlow__content-number">4</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-title">製作開始</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-text">ご入金確認後、製作を開始（約3週間）</div>
+                </div>
+
+                <div class="p-MadeToOrder-OrderFlow__content">
+                    <div class="p-MadeToOrder-OrderFlow__content-number">5</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-title">お届け</div>
+                    <div class="p-MadeToOrder-OrderFlow__content-text">完成次第、丁寧に梱包してお届け</div>
                 </div>
 
             </div>

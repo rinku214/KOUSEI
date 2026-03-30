@@ -115,7 +115,6 @@ let internalTextureClass = null;
 function initModelViewer() {
   const scene = getThreeScene(modelViewer);
   if (!scene) {
-    console.error("シーン取得失敗");
     return;
   }
 
@@ -139,10 +138,8 @@ function initModelViewer() {
 
   rendererObj?.textureUtils?.generatedEnvironmentMap?.then((envMap) => {
     internalTextureClass = envMap?.constructor ?? null;
-    console.log("TextureClass取得:", internalTextureClass?.name);
   });
 
-  console.log("nodeMap構築完了:", [...nodeMap.keys()]);
   updateVisibility(currentBladeKey, currentHandleKey);
   setInitialActiveStates();
 }
@@ -194,19 +191,13 @@ function updateVisibility(bladeKey, handleKey) {
   forceRedraw();
 }
 
-modelViewer.addEventListener("load", () => {
-  setTimeout(() => {
-    const scene = getThreeScene(modelViewer);
-    if (!scene) return;
-
-    scene.traverse((obj) => {
-      if (obj.name) nodeMap.set(obj.name, obj);
-    });
-
-    updateVisibility(currentBladeKey, currentHandleKey);
-    setInitialActiveStates();
-  }, 300);
-});
+if (modelViewer.loaded) {
+  setTimeout(initModelViewer, 300);
+} else {
+  modelViewer.addEventListener("load", () => {
+    setTimeout(initModelViewer, 300);
+  });
+}
 
 // ==================
 // 刻印テクスチャ適用
@@ -327,22 +318,49 @@ const engravingCounter = document.querySelector(
 );
 const MAX_ENGRAVING = 5;
 
+// 日本語入力の「変換中」かどうかを管理するフラグ
+let isComposing = false;
+
 if (engravingInput) {
-  engravingInput.addEventListener("input", () => {
-    if (engravingInput.value.length > MAX_ENGRAVING) {
-      engravingInput.value = engravingInput.value.slice(0, MAX_ENGRAVING);
-    }
-    orderState.engraving = engravingInput.value;
-
-    if (engravingCounter) {
-      engravingCounter.textContent = `${engravingInput.value.length} / ${MAX_ENGRAVING} 文字`;
-    }
-
-    updateSpecPanel();
-    updateZoomEngravingState();
-    updateVisibility(currentBladeKey, currentHandleKey);
-    applyEngravingTexture();
+  // 変換開始
+  engravingInput.addEventListener("compositionstart", () => {
+    isComposing = true;
   });
+
+  // 変換終了（確定）
+  engravingInput.addEventListener("compositionend", () => {
+    isComposing = false;
+    // 確定した瞬間に、改めて制限処理を走らせる
+    handleInput();
+  });
+
+  // 入力時の処理
+  engravingInput.addEventListener("input", () => {
+    // 変換中の場合は、ここでは何もしない（制限をかけない）
+    if (isComposing) return;
+
+    handleInput();
+  });
+}
+
+// 共通の制限処理
+function handleInput() {
+  // 確定した文字が制限を超えていたらカット
+  if (engravingInput.value.length > MAX_ENGRAVING) {
+    engravingInput.value = engravingInput.value.slice(0, MAX_ENGRAVING);
+  }
+
+  // 以下は元の処理
+  orderState.engraving = engravingInput.value;
+
+  if (engravingCounter) {
+    engravingCounter.textContent = `${engravingInput.value.length} / ${MAX_ENGRAVING} 文字`;
+  }
+
+  updateSpecPanel();
+  updateZoomEngravingState();
+  updateVisibility(currentBladeKey, currentHandleKey);
+  applyEngravingTexture();
 }
 
 // ==================
@@ -455,3 +473,33 @@ if (cartBtn) {
     // 例: fetch("/wp-json/cart/add", { method: "POST", body: JSON.stringify(cartData) });
   });
 }
+
+// ==================
+// 3Dプレビュースクロール監視
+// ==================
+// 監視対象: 追加した目印
+const trigger = document.querySelector("#js-viewer-trigger");
+const knifeViewer = document.querySelector("#knife-viewer");
+
+const observerOptions = {
+  root: null,
+  // header分(80px)画面から上にはみ出したら反応するように設定
+  // これにより、目印が上端から80px消えた瞬間に小窓化する
+  rootMargin: "-80px 0px 0px 0px",
+  threshold: 0,
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (window.innerWidth <= 1024) {
+      // 目印が(ヘッダー位置より)上に消えたら entry.isIntersecting は false になる
+      if (!entry.isIntersecting) {
+        knifeViewer.classList.add("is-pip");
+      } else {
+        knifeViewer.classList.remove("is-pip");
+      }
+    }
+  });
+}, observerOptions);
+
+observer.observe(trigger);
