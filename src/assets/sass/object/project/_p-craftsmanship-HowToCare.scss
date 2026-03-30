@@ -1,0 +1,237 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-HowToCare {
+  background: $bleak-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    &-main {
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("tb") {
+        font-size: 45px;
+        line-height: 46px;
+        letter-spacing: 4.5px;
+      }
+
+      @include mq("sp") {
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: 3.6px;
+      }
+    }
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+
+      @include mq("tb") {
+        font-size: 17px;
+      }
+    }
+  }
+
+  &__cards {
+    margin-top: 64px;
+    margin-bottom: 64px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+
+    @include mq("tb") {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    &-image {
+      width: 80px;
+      height: 80px;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1.6px solid $accent-color;
+      margin-inline: auto;
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+    }
+
+    &-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+
+      @include mq("tb") {
+        font-size: 22px;
+        letter-spacing: 2.2px;
+        line-height: 30px;
+      }
+    }
+
+    &-textbox {
+      border: 0.528px solid rgba(176, 176, 176, 0.2);
+      background: $bleak-bg-color;
+      padding: 24px;
+      max-width: 431px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    &-item {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+
+      &::before {
+        content: "●";
+        color: $accent-color;
+        font-family: $font-family-sub;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 28.8px;
+      }
+    }
+  }
+
+  &__service {
+    border: 0.5px solid rgba(176, 176, 176, 0.2);
+    background: $bleak-bg-color;
+    padding: 40px;
+
+    &-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+      margin-bottom: 15px;
+
+      @media (max-width: 374px) {
+        font-size: 22px;
+        line-height: 30px;
+      }
+    }
+
+    &-text {
+      color: $gley-color;
+      text-align: center;
+      font-family: $font-family-sub;
+      font-weight: 400;
+      line-height: 28.8px;
+
+      @media (max-width: 374px) {
+        font-size: 14px;
+        line-height: 25px;
+      }
+    }
+
+    &-bottom {
+      display: flex;
+      gap: 65px;
+      position: relative;
+      justify-content: center;
+      margin-top: 24px;
+
+      @media (max-width: 374px) {
+        justify-content: start;
+        gap: 40px;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        width: 1px;
+        height: 48px;
+        left: 50%;
+        top: 0;
+        transform: translateX(-50%);
+        background: rgba(176, 176, 176, 0.3);
+      }
+    }
+
+    &-price {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5px;
+      font-family: $font-family-sub;
+      justify-content: center;
+      align-items: center;
+
+      &-title {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 20px;
+      }
+
+      &-money {
+        color: $accent-color;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 32px;
+
+        @media (max-width: 374px) {
+            font-size: 20px;
+            line-height: 30px;
+      }
+      }
+    }
+
+    &-time {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      justify-content: center;
+      align-items: center;
+      line-height: 20px;
+      font-size: 14px;
+      font-family: $font-family-sub;
+
+      &-title {
+        font-weight: 700;
+      }
+
+      &-day {
+        color: $gley-color;
+        font-weight: 400;
+      }
+    }
+  }
+}

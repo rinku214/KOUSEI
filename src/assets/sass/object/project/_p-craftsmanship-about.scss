@@ -1,0 +1,113 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-about {
+  background: $bleak-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__contents {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 74px;
+    justify-content: center;
+
+    @include mq("sp") {
+      grid-template-columns: repeat(auto-fit, minmax(328px, 1fr));
+    }
+
+    @media (max-width: 374px) {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+  }
+
+  &__image {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__content {
+    padding-top: 43.8px;
+    padding-bottom: 43.8px;
+
+    &-tag {
+      color: $accent-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      letter-spacing: 0.7px;
+    }
+
+    &-title {
+      margin-top: 16px;
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("sp") {
+        margin-top: 18px;
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: 3.6px;
+      }
+
+      @media (max-width: 374px) {
+        font-size: 33px;
+        letter-spacing: 3px;
+        line-height: 38px;
+      }
+    }
+
+    &-texts {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    &-text {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+
+      @media (max-width: 374px) {
+        font-size: 16px;
+        line-height: 26px;
+      }
+    }
+  }
+
+  &__career {
+    border-top: 0.5px solid rgba(176, 176, 176, 0.2);
+    padding-top: 32.5px;
+    margin-top: 42px;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: $font-family-sub;
+
+    @include mq("sp") {
+      margin-top: 40px;
+    }
+
+    &-title {
+      font-weight: 700;
+      margin-bottom: 5px;
+
+      &-sub {
+        color: $gley-color;
+        font-weight: 400;
+      }
+    }
+  }
+}

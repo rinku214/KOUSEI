@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex" />
 
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/2.1.1/model-viewer.min.js"></script>
+
     <title>鋼誠</title>
 
     <?php wp_head() ?>
@@ -18,10 +20,10 @@
         <nav class="l-header__nav" id="js-drawer-target">
             <ul class="l-header__list" id="js-header__list">
                 <li class="l-header__item <?php if (is_front_page()) echo 'is-active'; ?>"><a href="<?php echo home_url(); ?>">ホーム</a></li>
-                <li class="l-header__item <?php if (is_page('About')) echo 'is-active'; ?>"><a href="<?php echo home_url('Craftsmanship'); ?>">匠の技</a></li>
-                <li class="l-header__item <?php if (is_page('Service')) echo 'is-active'; ?>"><a href="<?php echo home_url('Made-to-order'); ?>">オーダーメイド</a></li>
-                <li class="l-header__item <?php if (is_page('News')) echo 'is-active'; ?>"><a href="<?php echo home_url('Products'); ?>">商品一覧</a></li>
-                <li class="l-header__item <?php if (is_page('Contact')) echo 'is-active'; ?>"><a href="<?php echo home_url('Store-Access'); ?>">店舗・アクセス</a></li>
+                <li class="l-header__item <?php if (is_page('Craftsmanship')) echo 'is-active'; ?>"><a href="<?php echo home_url('Craftsmanship'); ?>">匠の技</a></li>
+                <li class="l-header__item <?php if (is_page('Made-to-order')) echo 'is-active'; ?>"><a href="<?php echo home_url('Made-to-order'); ?>">オーダーメイド</a></li>
+                <li class="l-header__item <?php if (is_page('Products')) echo 'is-active'; ?>"><a href="<?php echo home_url('Products'); ?>">商品一覧</a></li>
+                <li class="l-header__item <?php if (is_page('Store-Access')) echo 'is-active'; ?>"><a href="<?php echo home_url('Store-Access'); ?>">店舗・アクセス</a></li>
             </ul>
             <button aria-label="カートを開く" class="l-header__cart l-header__cart-pc">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

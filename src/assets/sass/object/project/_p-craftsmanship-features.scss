@@ -1,0 +1,215 @@
+@use "../../foundation/" as *;
+
+.p-craftsmanship-features {
+  background: $bleak-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    &-main {
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("sp") {
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: 3.6px;
+      }
+    }
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+  }
+
+  &__cards {
+    margin-top: 65px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__card {
+    display: flex;
+
+    @include mq("sp") {
+      flex-direction: column;
+    }
+
+    &-left {
+      border: 0.5px solid rgba(176, 176, 176, 0.2);
+      padding: 40px 40px 72px;
+      background: $bleak-bg-color;
+      width: 50%;
+
+      @include mq("sp") {
+        width: 100%;
+      }
+    }
+
+    &-right {
+      width: 50%;
+      padding: 40px 40px 48px;
+      border: 0.5px solid rgba(176, 176, 176, 0.2);
+
+      @include mq("sp") {
+        width: 100%;
+      }
+    }
+
+    &-copper {
+      color: $accent-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      letter-spacing: 0.7px;
+    }
+
+    &-title {
+      margin-top: 17px;
+      margin-bottom: 17px;
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 36px;
+      letter-spacing: 3px;
+    }
+
+    &-text {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-weight: 400;
+      line-height: 26px;
+    }
+
+    &-lineContent {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    &-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    &-texts {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    &-text {
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    &-number {
+      color: $accent-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 20px;
+    }
+
+    &-line {
+      background: #2a2a2a;
+      width: 100%;
+      height: 8px;
+      position: relative;
+      overflow: hidden;
+
+      &::before {
+        content: "";
+        position: absolute;
+        display: flex;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: var(--progress, 0%);
+        background: linear-gradient(180deg, #5d4037 0%, #7d5047 100%);
+        transition: width 0.5s ease-in-out;
+      }
+    }
+
+    &-features {
+      color: $accent-color;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 28px;
+      letter-spacing: 1.8px;
+    }
+
+    &-lists {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    &-list {
+      align-items: center;
+      padding-left: 28px;
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-weight: 400;
+      line-height: 28.8px;
+      position: relative;
+
+      &::before {
+        content: "●";
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        color: $accent-color;
+        font-family: $font-family-sub;
+        font-weight: 400;
+        line-height: 28.8px;
+      }
+    }
+
+    &-recommendation {
+      border-top: 0.528px solid rgba(176, 176, 176, 0.2);
+      padding-top: 24.5px;
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      &-title {
+        color: $accent-color;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        letter-spacing: 1.8px;
+      }
+
+      &-text {
+        color: $gley-color;
+        font-family: $font-family-sub;
+        font-weight: 400;
+        line-height: 28.8px;
+      }
+    }
+  }
+}
