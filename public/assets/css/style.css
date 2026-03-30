@@ -1856,14 +1856,14 @@ body.is-open {
 }
 
 .p-MadeToOrder__contents {
-	display: flex;
+	display: grid;
 	gap: 64px;
+	grid-template-columns: repeat(auto-fit, minmax(515px, 1fr));
 	margin-top: 80px;
 }
 
 .p-MadeToOrder__preview {
-	position: relative;
-	width: 50%;
+	width: 100%;
 }
 
 .p-MadeToOrder__preview-title {
@@ -1875,21 +1875,54 @@ body.is-open {
 
 .p-MadeToOrder__preview-contents {
 	position: sticky;
-	top: 150px;
+	top: 115px;
+	width: 100%;
+}
+
+.p-MadeToOrder__preview #js-viewer-trigger {
+	height: 1px;
+	position: absolute;
+	top: 0;
+	width: 1px;
+}
+
+.p-MadeToOrder__preview .p-MadeToOrder__viewer-wrapper {
+	background-image: linear-gradient(0deg, #000, #222);
+	height: 550px;
+	margin-bottom: 24.5px;
+	margin-top: 24.5px;
 	width: 100%;
 }
 
 .p-MadeToOrder__preview-content {
 	background-image: linear-gradient(0deg, #000, #222);
-	height: 700px;
+	height: 550px;
 	margin-bottom: 24.5px;
 	margin-top: 24.5px;
-	width: 520px;
+	position: relative;
+	transition: all 0.3s ease-in-out;
+	width: 100%;
+}
+
+.p-MadeToOrder__preview-content.is-pip {
+	background: #1a1a1a;
+	border: 1px solid #444;
+	border-radius: 8px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+	height: 120px;
+	margin: 0;
+	overflow: hidden;
+	position: fixed;
+	right: 20px;
+	top: 90px;
+	width: 170px;
+	z-index: 100;
 }
 
 .p-MadeToOrder__preview-zoomUps {
 	display: flex;
 	gap: 9px;
+	justify-content: center;
 }
 
 .p-MadeToOrder__preview-zoomUp {
@@ -1901,7 +1934,7 @@ body.is-open {
 	line-height: 24px;
 	padding: 15px 0;
 	transition: all 0.2s ease;
-	width: 121px;
+	width: 100%;
 }
 
 .p-MadeToOrder__preview-zoomUp.is-active {
@@ -1934,7 +1967,10 @@ body.is-open {
 	gap: 16px;
 	grid-template-columns: repeat(2, 1fr);
 	margin-bottom: 24px;
+	margin-inline: auto;
 	margin-top: 24px;
+	max-width: 550px;
+	width: 100%;
 }
 
 .p-MadeToOrder__specification {
@@ -1943,6 +1979,13 @@ body.is-open {
 	font-family: "Noto Sans JP";
 	font-weight: 400;
 	gap: 4px;
+}
+
+.p-MadeToOrder__specification--title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
 }
 
 .p-MadeToOrder__specification-title {
@@ -2079,7 +2122,7 @@ body.is-open {
 	display: flex;
 	flex-direction: column;
 	gap: 40px;
-	width: 50%;
+	width: 100%;
 }
 
 .p-MadeToOrder__option-title {
@@ -2129,7 +2172,7 @@ body.is-open {
 
 .p-MadeToOrder__option-fonts {
 	display: flex;
-	gap: 8px;
+	gap: 16px;
 	justify-content: center;
 }
 
@@ -2140,7 +2183,6 @@ body.is-open {
 	color: #f5f5f5;
 	line-height: 24px;
 	margin-inline: auto;
-	max-width: 252px;
 	padding: 22px 0;
 	text-align: center;
 	transition: all 0.3s ease;
@@ -2153,7 +2195,7 @@ body.is-open {
 	display: flex;
 	gap: 9px;
 	justify-content: center;
-	transform: scale(1.05);
+	transform: scale(1.02);
 }
 
 .p-MadeToOrder__option-font.is-active::before {
@@ -2182,8 +2224,6 @@ body.is-open {
 	gap: 15px;
 	grid-template-columns: repeat(2, minmax(260px, 1fr));
 	justify-content: center;
-	width: -moz-fit-content;
-	width: fit-content;
 }
 
 .p-MadeToOrder__option-color {
@@ -2194,7 +2234,6 @@ body.is-open {
 	display: flex;
 	gap: 12px;
 	margin-inline: auto;
-	max-width: 252px;
 	padding: 20px;
 	transition: all 0.3s ease;
 	width: 100%;
@@ -2205,7 +2244,7 @@ body.is-open {
 	border: 0.528px solid #5d4037;
 	display: flex;
 	position: relative;
-	transform: scale(1.05);
+	transform: scale(1.02);
 }
 
 .p-MadeToOrder__option-color.is-active::after {
@@ -2262,7 +2301,6 @@ body.is-open {
 	border: 0.528px solid rgba(176, 176, 176, 0.3);
 	color: #f5f5f5;
 	margin-inline: auto;
-	max-width: 252px;
 	padding: 20px 0;
 	text-align: center;
 	transition: all 0.3s ease;
@@ -2275,7 +2313,7 @@ body.is-open {
 	display: flex;
 	gap: 9px;
 	justify-content: center;
-	transform: scale(1.05);
+	transform: scale(1.02);
 }
 
 .p-MadeToOrder__option-position.is-active::before {
@@ -2452,6 +2490,67 @@ body.is-open {
 	content: "";
 }
 
+.p-MadeToOrder-OrderFlow {
+	background: #1a1a1a;
+}
+
+.p-MadeToOrder-OrderFlow__inner {
+	display: flex;
+	flex-direction: column;
+	gap: 80px;
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-MadeToOrder-OrderFlow__title {
+	align-items: center;
+	font-size: 60px;
+	font-weight: 600;
+	letter-spacing: 6px;
+	line-height: 60px;
+	text-align: center;
+}
+
+.p-MadeToOrder-OrderFlow__contents {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+}
+
+.p-MadeToOrder-OrderFlow__content {
+	text-align: center;
+}
+
+.p-MadeToOrder-OrderFlow__content-number {
+	border: 1.585px solid #5d4037;
+	color: #5d4037;
+	font-family: "Noto Sans JP";
+	font-size: 30px;
+	font-weight: 400;
+	line-height: 36px;
+	margin-inline: auto;
+	padding: 20px 0;
+	text-align: center;
+	width: 80px;
+}
+
+.p-MadeToOrder-OrderFlow__content-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+	margin-top: 24.5px;
+}
+
+.p-MadeToOrder-OrderFlow__content-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+	margin-top: 10px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -2618,6 +2717,16 @@ body.is-open {
 	font-size: 22px;
 	letter-spacing: 2.2px;
 	line-height: 30px;
+}
+
+.p-MadeToOrder__contents {
+	display: flex;
+	flex-direction: column;
+	gap: 179px;
+}
+
+.p-MadeToOrder__preview-contents {
+	position: relative;
 }
 
 }
@@ -2900,6 +3009,55 @@ body {
 	line-height: 40px;
 }
 
+.p-MadeToOrder__title-main {
+	font-size: 40px;
+	letter-spacing: 5.2px;
+	line-height: 30px;
+}
+
+.p-MadeToOrder__title-sub {
+	font-size: 16px;
+	line-height: 23px;
+}
+
+.p-MadeToOrder__contents {
+	display: flex;
+	flex-direction: column;
+	gap: 179px;
+}
+
+.p-MadeToOrder__preview-contents {
+	position: relative;
+}
+
+.p-MadeToOrder__preview-zoomUps {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.p-MadeToOrder__option-text::-moz-placeholder {
+	text-align: center;
+}
+
+.p-MadeToOrder__option-text::placeholder {
+	text-align: center;
+}
+
+.p-MadeToOrder__option-colors {
+	grid-template-columns: repeat(1, minmax(260px, 1fr));
+}
+
+.p-MadeToOrder__option-material {
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.p-MadeToOrder-OrderFlow__title {
+	font-size: 41px;
+	letter-spacing: 4.8px;
+	line-height: 28px;
+}
+
 }
 
 @media (max-width: 374px) {
@@ -2988,6 +3146,37 @@ body {
 .p-craftsmanship-HowToCare__service-price-money {
 	font-size: 20px;
 	line-height: 30px;
+}
+
+.p-MadeToOrder__title-main {
+	font-size: 34px;
+	line-height: 27px;
+}
+
+.p-MadeToOrder__option-text::-moz-placeholder {
+	font-size: 14px;
+}
+
+.p-MadeToOrder__option-text::placeholder {
+	font-size: 14px;
+}
+
+.p-MadeToOrder__option-fonts {
+	flex-direction: column;
+}
+
+.p-MadeToOrder__option-positions {
+	flex-direction: column;
+}
+
+.p-MadeToOrder__option-finishing-text {
+	font-size: 12px;
+	line-height: 18px;
+}
+
+.p-MadeToOrder__option-material {
+	font-size: 11px;
+	line-height: 20px;
 }
 
 }
