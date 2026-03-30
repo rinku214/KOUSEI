@@ -1823,6 +1823,635 @@ body.is-open {
 	font-weight: 400;
 }
 
+.p-MadeToOrder {
+	background: #121212;
+}
+
+.p-MadeToOrder__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-MadeToOrder__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	text-align: center;
+}
+
+.p-MadeToOrder__title-main {
+	font-size: 72px;
+	font-weight: 600;
+	letter-spacing: 7.2px;
+	line-height: 72px;
+}
+
+.p-MadeToOrder__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.p-MadeToOrder__contents {
+	display: flex;
+	gap: 64px;
+	margin-top: 80px;
+}
+
+.p-MadeToOrder__preview {
+	position: relative;
+	width: 50%;
+}
+
+.p-MadeToOrder__preview-title {
+	font-size: 30px;
+	font-weight: 600;
+	letter-spacing: 3px;
+	line-height: 36px;
+}
+
+.p-MadeToOrder__preview-contents {
+	position: sticky;
+	top: 150px;
+	width: 100%;
+}
+
+.p-MadeToOrder__preview-content {
+	background-image: linear-gradient(0deg, #000, #222);
+	height: 700px;
+	margin-bottom: 24.5px;
+	margin-top: 24.5px;
+	width: 520px;
+}
+
+.p-MadeToOrder__preview-zoomUps {
+	display: flex;
+	gap: 9px;
+}
+
+.p-MadeToOrder__preview-zoomUp {
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 500;
+	line-height: 24px;
+	padding: 15px 0;
+	transition: all 0.2s ease;
+	width: 121px;
+}
+
+.p-MadeToOrder__preview-zoomUp.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	transform: scale(1.02);
+}
+
+.p-MadeToOrder__preview-zoomUp.is-disabled {
+	background: #2a2a2a;
+	opacity: 0.3;
+}
+
+.p-MadeToOrder__preview-specification {
+	background: #1a1a1a;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	margin-top: 32px;
+	padding: 32px;
+}
+
+.p-MadeToOrder__preview-specification--title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-MadeToOrder__specifications {
+	display: grid;
+	gap: 16px;
+	grid-template-columns: repeat(2, 1fr);
+	margin-bottom: 24px;
+	margin-top: 24px;
+}
+
+.p-MadeToOrder__specification {
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	gap: 4px;
+}
+
+.p-MadeToOrder__specification-title {
+	color: #b0b0b0;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.p-MadeToOrder__specification-text {
+	font-size: 18px;
+	line-height: 28px;
+}
+
+.p-MadeToOrder__specification-text--colorBox {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.p-MadeToOrder__specification-text--colorBox::before {
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	content: "";
+	display: none;
+	height: 16px;
+	transition: all 0.3s ease;
+	width: 16px;
+}
+
+.p-MadeToOrder__specification-text--colorBox--silver::before {
+	background: #b0b0b0;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--gold::before {
+	background: #d4af37;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--black::before {
+	background: #1a1a1a;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--white::before {
+	background: #f5f5f5;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Ebony::before {
+	background: #1a1a1a;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Rosewood::before {
+	background: #5d4037;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Pacherwood::before {
+	background: #4a3a2a;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Walnut::before {
+	background: #5c4033;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Maple::before {
+	background: #d4a574;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--colorBox--Cherry::before {
+	background: #a8503c;
+	content: "";
+	display: block;
+}
+
+.p-MadeToOrder__specification-text--selected {
+	font-size: 18px;
+	line-height: 28px;
+}
+
+.p-MadeToOrder__specification-price {
+	align-items: center;
+	border-top: 0.528px solid rgba(176, 176, 176, 0.2);
+	display: flex;
+	font-weight: 400;
+	justify-content: space-between;
+	padding-top: 25px;
+}
+
+.p-MadeToOrder__specification-price-title {
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	line-height: 28px;
+}
+
+.p-MadeToOrder__specification-price-value {
+	color: #5d4037;
+	font-size: 30px;
+	line-height: 36px;
+}
+
+.p-MadeToOrder__specification-cartBtn {
+	align-items: center;
+	background: #5d4037;
+	color: #f5f5f5;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-weight: 500;
+	gap: 12px;
+	justify-content: center;
+	line-height: 24px;
+	margin-inline: auto;
+	margin-top: 16px;
+	max-width: 455px;
+	padding: 15px 0;
+	text-align: center;
+	width: 100%;
+}
+
+.p-MadeToOrder__options {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	width: 50%;
+}
+
+.p-MadeToOrder__option-title {
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 32px;
+	margin-bottom: 16px;
+}
+
+.p-MadeToOrder__option-title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+	margin-bottom: 16px;
+}
+
+.p-MadeToOrder__option-text {
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: rgba(245, 245, 245, 0.5);
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	font-weight: 400;
+	margin-bottom: 8px;
+	margin-top: 15px;
+	padding: 20px 24px;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-text::-moz-placeholder {
+	color: rgba(245, 245, 245, 0.5);
+}
+
+.p-MadeToOrder__option-text::placeholder {
+	color: rgba(245, 245, 245, 0.5);
+}
+
+.p-MadeToOrder__option-text-counter {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-MadeToOrder__option-fonts {
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+}
+
+.p-MadeToOrder__option-font {
+	align-items: center;
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #f5f5f5;
+	line-height: 24px;
+	margin-inline: auto;
+	max-width: 252px;
+	padding: 22px 0;
+	text-align: center;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-font.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	display: flex;
+	gap: 9px;
+	justify-content: center;
+	transform: scale(1.05);
+}
+
+.p-MadeToOrder__option-font.is-active::before {
+	background-image: url("../img/check-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	display: block;
+	height: 19px;
+	width: 19px;
+}
+
+.p-MadeToOrder__option-font--mincho {
+	font-weight: 500;
+}
+
+.p-MadeToOrder__option-font--georgia {
+	color: #b0b0b0;
+	font-family: Georgia;
+	font-weight: 400;
+}
+
+.p-MadeToOrder__option-colors {
+	display: grid;
+	gap: 15px;
+	grid-template-columns: repeat(2, minmax(260px, 1fr));
+	justify-content: center;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.p-MadeToOrder__option-color {
+	align-items: center;
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #f5f5f5;
+	display: flex;
+	gap: 12px;
+	margin-inline: auto;
+	max-width: 252px;
+	padding: 20px;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-color.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	display: flex;
+	position: relative;
+	transform: scale(1.05);
+}
+
+.p-MadeToOrder__option-color.is-active::after {
+	background-image: url("../img/check-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	display: block;
+	height: 19px;
+	position: absolute;
+	right: 22px;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 19px;
+}
+
+.p-MadeToOrder__option-color::before {
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	content: "";
+	height: 33.5px;
+	width: 33.5px;
+}
+
+.p-MadeToOrder__option-color--silver::before {
+	background: #b0b0b0;
+	content: "";
+}
+
+.p-MadeToOrder__option-color--gold::before {
+	background: #d4af37;
+	content: "";
+}
+
+.p-MadeToOrder__option-color--black::before {
+	background: #1a1a1a;
+	content: "";
+}
+
+.p-MadeToOrder__option-color--white::before {
+	background: #f5f5f5;
+	content: "";
+}
+
+.p-MadeToOrder__option-positions {
+	display: flex;
+	gap: 16px;
+	justify-content: center;
+}
+
+.p-MadeToOrder__option-position {
+	align-items: center;
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #f5f5f5;
+	margin-inline: auto;
+	max-width: 252px;
+	padding: 20px 0;
+	text-align: center;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-position.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	display: flex;
+	gap: 9px;
+	justify-content: center;
+	transform: scale(1.05);
+}
+
+.p-MadeToOrder__option-position.is-active::before {
+	background-image: url("../img/check-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	display: block;
+	height: 19px;
+	width: 19px;
+}
+
+.p-MadeToOrder__option-finishings {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.p-MadeToOrder__option-finishing {
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #b0b0b0;
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	gap: 8px;
+	padding: 20px;
+	text-align: left;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-finishing.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.5px solid #5d4037;
+	position: relative;
+	width: calc(100% + 26px);
+}
+
+.p-MadeToOrder__option-finishing.is-active::after {
+	background-image: url("../img/check-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	display: block;
+	height: 19px;
+	position: absolute;
+	right: 23px;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 19px;
+}
+
+.p-MadeToOrder__option-finishing-title {
+	align-items: center;
+	display: flex;
+	font-size: 18px;
+	font-weight: 700;
+	gap: 12px;
+	line-height: 28px;
+}
+
+.p-MadeToOrder__option-finishing-title::before {
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	content: "";
+	display: block;
+	height: 25px;
+	width: 25px;
+}
+
+.p-MadeToOrder__option-finishing-title--Kurouchi::before {
+	background: #2a2a2a;
+	content: "";
+}
+
+.p-MadeToOrder__option-finishing-title--matte::before {
+	background: #3a3a3a;
+	content: "";
+}
+
+.p-MadeToOrder__option-finishing-title--mirror::before {
+	background: #8a8a8a;
+	content: "";
+}
+
+.p-MadeToOrder__option-finishing-text {
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+}
+
+.p-MadeToOrder__option-materials {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.p-MadeToOrder__option-material {
+	align-items: center;
+	background: #2a2a2a;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #b0b0b0;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-weight: 700;
+	gap: 12px;
+	line-height: 24px;
+	padding: 20px;
+	transition: all 0.3s ease;
+	width: 100%;
+}
+
+.p-MadeToOrder__option-material.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.5px solid #5d4037;
+	position: relative;
+	width: calc(100% + 26px);
+}
+
+.p-MadeToOrder__option-material.is-active::after {
+	background-image: url("../img/check-icon.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	content: "";
+	display: block;
+	height: 19px;
+	position: absolute;
+	right: 23px;
+	top: 50px;
+	transform: translateY(-50%);
+	width: 19px;
+}
+
+.p-MadeToOrder__option-material::before {
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	content: "";
+	display: block;
+	height: 48px;
+	width: 48px;
+}
+
+.p-MadeToOrder__option-material--darkBlack::before {
+	background: #1a1a1a;
+	content: "";
+}
+
+.p-MadeToOrder__option-material--deepBrown::before {
+	background: #5d4037;
+	content: "";
+}
+
+.p-MadeToOrder__option-material--mediumBrown::before {
+	background: #4a3a2a;
+	content: "";
+}
+
+.p-MadeToOrder__option-material--richBrown::before {
+	background: #5c4033;
+	content: "";
+}
+
+.p-MadeToOrder__option-material--naturalBeige::before {
+	background: #d4a574;
+	content: "";
+}
+
+.p-MadeToOrder__option-material--warmRed::before {
+	background: #a8503c;
+	content: "";
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {

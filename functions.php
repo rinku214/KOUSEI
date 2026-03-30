@@ -29,6 +29,15 @@ function my_theme_scripts()
         filemtime(get_theme_file_path('/src/js/script.js')),
         true
     );
+
+    // MadeToOrder のjs
+    wp_enqueue_script(
+        'MadeToOrder-js',
+        get_template_directory_uri() . '/src/js/MadeToOrder.js',
+        array(),
+        filemtime(get_theme_file_path('/src/js/MadeToOrder.js')),
+        true
+    );
 }
 add_action('wp_enqueue_scripts', 'my_theme_scripts');
 
