@@ -2555,6 +2555,84 @@ body.is-open {
 	background-image: url("../img/products-fv-image.png");
 }
 
+.p-products-SelectionGuide {
+	background: #121212;
+}
+
+.p-products-SelectionGuide__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-products-SelectionGuide__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	justify-content: center;
+	text-align: center;
+}
+
+.p-products-SelectionGuide__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-products-SelectionGuide__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 28.8px;
+}
+
+.p-products-SelectionGuide__cards {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	margin-top: 64px;
+}
+
+.p-products-SelectionGuide__card {
+	background: #1a1a1a;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	padding: 32.5px;
+	width: 100%;
+}
+
+.p-products-SelectionGuide__card-number {
+	align-items: center;
+	border: 1.585px solid #5d4037;
+	color: #5d4037;
+	font-family: "Noto Sans JP";
+	font-size: 20px;
+	font-weight: 400;
+	height: -moz-fit-content;
+	height: fit-content;
+	line-height: 28px;
+	padding-bottom: 8.4px;
+	padding-top: 8.4px;
+	text-align: center;
+	width: 48px;
+}
+
+.p-products-SelectionGuide__card-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+	margin-top: 24px;
+}
+
+.p-products-SelectionGuide__card-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 26px;
+	margin-top: 14px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -3067,6 +3145,20 @@ body {
 	line-height: 28px;
 }
 
+.p-products-SelectionGuide__title-main {
+	font-size: 30px;
+	line-height: 38px;
+}
+
+.p-products-SelectionGuide__title-sub {
+	font-size: 13px;
+	line-height: 27px;
+}
+
+.p-products-SelectionGuide__cards {
+	grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
+}
+
 }
 
 @media (max-width: 374px) {
@@ -3186,6 +3278,20 @@ body {
 .p-MadeToOrder__option-material {
 	font-size: 11px;
 	line-height: 20px;
+}
+
+.p-products-SelectionGuide__title-main {
+	font-size: 26px;
+	line-height: 35px;
+}
+
+.p-products-SelectionGuide__title-sub {
+	font-size: 11px;
+	line-height: 16px;
+}
+
+.p-products-SelectionGuide__cards {
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 
 }
