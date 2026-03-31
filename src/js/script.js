@@ -70,3 +70,66 @@ jQuery(function ($) {
   });
 });
 // -----------
+
+// 商品一覧ページの絞り込み
+document.addEventListener("DOMContentLoaded", () => {
+  const kindButtons = document.querySelectorAll(
+    ".p-products__filter-kinds-button",
+  );
+  const materialButtons = document.querySelectorAll(
+    ".p-products__filter-CopperMaterial-button",
+  );
+  const items = document.querySelectorAll(".js-filter-item");
+  const countDisplay = document.querySelector(".p-products__NumberOfProducts");
+
+  let activeKindTitle = "all"; // タイトルフィルターの状態
+  let activeMaterial = "all";
+
+  updateCount(items.length);
+
+  function applyFilter() {
+    let count = 0;
+
+    items.forEach((item) => {
+      // タイトルで部分一致チェック
+      const itemTitle =
+        item.querySelector(".p-products__card-title")?.textContent.trim() ?? "";
+      const matchKind =
+        activeKindTitle === "all" || itemTitle.includes(activeKindTitle);
+
+      const matchMaterial =
+        activeMaterial === "all" ||
+        item.classList.contains(activeMaterial.replace(".", ""));
+
+      const visible = matchKind && matchMaterial;
+      item.style.display = visible ? "block" : "none";
+      if (visible) count++;
+    });
+
+    updateCount(count);
+  }
+
+  function updateCount(count) {
+    countDisplay.textContent = `${count}件の商品が見つかりました`;
+  }
+
+  kindButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      kindButtons.forEach((btn) => btn.classList.remove("is-active"));
+      button.classList.add("is-active");
+      // data-filter-title がなければ "all"（すべてボタン）
+      activeKindTitle = button.dataset.filterTitle ?? "all";
+      applyFilter();
+    });
+  });
+
+  materialButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      materialButtons.forEach((btn) => btn.classList.remove("is-active"));
+      button.classList.add("is-active");
+      activeMaterial = button.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+});
+// -----------

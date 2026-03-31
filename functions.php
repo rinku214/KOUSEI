@@ -127,3 +127,16 @@ function create_Copper_post_type()
     ));
 }
 add_action('init', 'create_Copper_post_type');
+
+// 商品一覧 銅材（タクソノミー）
+function register_custom_taxonomy_material()
+{
+    $args = array(
+        'label'        => '鋼材',
+        'public'       => true,
+        'hierarchical' => true, // 階層あり（カテゴリー形式）
+        'show_in_rest' => true, // GutenbergやAPIで利用可能にする
+    );
+    register_taxonomy('material', 'post', $args);
+}
+add_action('init', 'register_custom_taxonomy_material');
