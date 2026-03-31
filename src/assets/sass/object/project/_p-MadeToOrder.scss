@@ -127,6 +127,11 @@
         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
         overflow: hidden;
         margin: 0;
+
+        @include mq("tb") {
+          width: 400px;
+          height: 250px;
+        }
       }
     }
 

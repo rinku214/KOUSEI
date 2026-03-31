@@ -1,0 +1,226 @@
+@use "../../foundation/" as *;
+
+.p-products {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__filter {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    &-title {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+
+      svg {
+      }
+    }
+
+    &-kinds {
+      &-title {
+        color: $gley-color;
+        font-family: $font-family-sub;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+      }
+
+      &-buttons {
+        margin-top: 16px;
+        gap: 12px;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      &-button {
+        border: 0.528px solid rgba(176, 176, 176, 0.3);
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+        transition: all 0.3s ease;
+        font-weight: 500;
+        line-height: 24px;
+        color: $gley-color;
+        white-space: nowrap;
+        width: fit-content;
+
+        @include mq("sp") {
+          padding: 12px 24px;
+        }
+
+        &.is-active {
+          color: $main-color;
+          border: 0.528px solid $accent-color;
+          background: rgba(93, 64, 55, 0.2);
+        }
+      }
+    }
+
+    &-CopperMaterial {
+      &-title {
+        color: $gley-color;
+        font-family: $font-family-sub;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+      }
+
+      &-buttons {
+        margin-top: 16px;
+        gap: 12px;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      &-button {
+        border: 0.528px solid rgba(176, 176, 176, 0.3);
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+        transition: all 0.3s ease;
+        font-weight: 500;
+        line-height: 24px;
+        color: $gley-color;
+        white-space: nowrap;
+        width: fit-content;
+
+        @include mq("sp") {
+          padding: 12px 24px;
+        }
+
+        &.is-active {
+          color: $main-color;
+          border: 0.528px solid $accent-color;
+          background: rgba(93, 64, 55, 0.2);
+        }
+      }
+    }
+  }
+
+  &__NumberOfProducts {
+    margin-top: 64px;
+    color: $gley-color;
+    font-family: $font-family-sub;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    align-items: center;
+  }
+
+  &__cards {
+    margin-top: 32px;
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(345px, 1fr));
+
+    @include mq("sp") {
+      grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
+    }
+
+    @media (max-width: 374px) {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+  }
+
+  &__card {
+    max-width: 342px;
+    width: 100%;
+    margin-inline: auto;
+
+    &-image {
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+      }
+    }
+
+    &-textbox {
+      padding: 24px;
+      background: $bleak-color;
+      border: 1px solid rgba(176, 176, 176, 0.3);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    &-title {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 32px;
+      letter-spacing: 2.4px;
+
+      &-sub {
+        font-size: 16px;
+        line-height: 20px;
+      }
+    }
+
+    &-text {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22.75px;
+    }
+
+    &-detail {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    &-SwordLength {
+    }
+
+    &-weight {
+    }
+
+    &-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+    }
+
+    &-price {
+      color: $accent-color;
+      font-family: $font-family-sub;
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32px;
+    }
+
+    &-cart {
+      background: $accent-color;
+      padding: 12px 24px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      color: $main-color;
+      font-family: $font-family-sub;
+      font-weight: 500;
+      line-height: 24px;
+
+      svg {
+      }
+    }
+  }
+}
