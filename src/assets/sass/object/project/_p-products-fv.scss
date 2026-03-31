@@ -1,0 +1,5 @@
+@use "../../foundation/" as *;
+
+.p-products-fv {
+  background-image: url("#{$img-path}/products-fv-image.png");
+}

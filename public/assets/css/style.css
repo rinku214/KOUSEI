@@ -2551,6 +2551,10 @@ body.is-open {
 	margin-top: 10px;
 }
 
+.p-products-fv {
+	background-image: url("../img/products-fv-image.png");
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -2727,6 +2731,11 @@ body.is-open {
 
 .p-MadeToOrder__preview-contents {
 	position: relative;
+}
+
+.p-MadeToOrder__preview-content.is-pip {
+	height: 250px;
+	width: 400px;
 }
 
 }
