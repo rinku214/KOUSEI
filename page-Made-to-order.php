@@ -17,7 +17,7 @@
 
                     <div class="p-MadeToOrder__preview-contents">
 
-                    <div id="js-viewer-trigger"></div>
+                        <div id="js-viewer-trigger"></div>
 
                         <div class="p-MadeToOrder__viewer-wrapper" style="min-height: 400px;">
                             <model-viewer class="p-MadeToOrder__preview-content" id="knife-viewer"
