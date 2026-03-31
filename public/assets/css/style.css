@@ -2833,6 +2833,154 @@ body.is-open {
 	background-image: url("../img/kose-image.png");
 }
 
+.p-StoreAccess-about {
+	background: #121212;
+}
+
+.p-StoreAccess-about__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-StoreAccess-about__contents {
+	display: flex;
+	gap: 64px;
+}
+
+.p-StoreAccess-about__image {
+	max-height: 634px;
+	max-width: 520px;
+	overflow: hidden;
+}
+
+.p-StoreAccess-about__image img {
+	-o-object-fit: cover;
+	height: 100%;
+	object-fit: cover;
+	width: 100%;
+}
+
+.p-StoreAccess-about__content {
+	width: 100%;
+}
+
+.p-StoreAccess-about__title {
+	align-items: center;
+	display: flex;
+	font-size: 30px;
+	font-weight: 600;
+	gap: 12px;
+	letter-spacing: 3px;
+	line-height: 36px;
+	margin-bottom: 24px;
+}
+
+.p-StoreAccess-about__title--BusinessHours {
+	margin-top: 40px;
+}
+
+.p-StoreAccess-about__title--Contact {
+	margin-top: 40px;
+}
+
+.p-StoreAccess-about__access {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.p-StoreAccess-about__access-title {
+	display: flex;
+	flex-direction: column;
+	font-family: "Noto Sans JP";
+	font-size: 18px;
+	gap: 5.5px;
+	line-height: 28px;
+}
+
+.p-StoreAccess-about__access-title-main {
+	font-weight: 700;
+}
+
+.p-StoreAccess-about__access-title-sub {
+	color: #b0b0b0;
+	font-weight: 400;
+}
+
+.p-StoreAccess-about__BusinessHours-lists {
+	background: #1a1a1a;
+	border: 0.528px solid rgba(176, 176, 176, 0.2);
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 24.5px;
+}
+
+.p-StoreAccess-about__BusinessHours-list {
+	align-items: center;
+	border-bottom: 0.528px solid rgba(176, 176, 176, 0.1);
+	display: flex;
+	font-family: "Noto Sans JP";
+	height: 45px;
+	justify-content: space-between;
+	line-height: 28.8px;
+}
+
+.p-StoreAccess-about__BusinessHours-day {
+	font-weight: 400;
+}
+
+.p-StoreAccess-about__BusinessHours-day--color {
+	color: #b0b0b0;
+}
+
+.p-StoreAccess-about__BusinessHours-time {
+	color: #5d4037;
+	font-weight: 700;
+}
+
+.p-StoreAccess-about__Precautions {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-StoreAccess-about__contact {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.p-StoreAccess-about__contact-title {
+	font-family: "Noto Sans JP";
+}
+
+.p-StoreAccess-about__contact-title-main {
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 28px;
+}
+
+.p-StoreAccess-about__contact-title-sub {
+	color: #5d4037;
+	font-size: 24px;
+	font-weight: 400;
+	line-height: 32px;
+	margin-top: 3.4px;
+}
+
+.p-StoreAccess-about__contact-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+	margin-top: 7.6px;
+	padding-bottom: 5.7px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -3014,6 +3162,18 @@ body.is-open {
 .p-MadeToOrder__preview-content.is-pip {
 	height: 250px;
 	width: 400px;
+}
+
+.p-StoreAccess-about__contents {
+	flex-direction: column;
+}
+
+.p-StoreAccess-about__image {
+	aspect-ratio: 1/1;
+	height: auto;
+	max-height: none;
+	max-width: none;
+	width: 100%;
 }
 
 }
