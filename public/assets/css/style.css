@@ -2590,7 +2590,7 @@ body.is-open {
 .p-products-SelectionGuide__cards {
 	display: grid;
 	gap: 40px;
-	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(345px, 1fr));
 	margin-top: 64px;
 }
 
@@ -2631,6 +2631,202 @@ body.is-open {
 	font-weight: 400;
 	line-height: 26px;
 	margin-top: 14px;
+}
+
+.p-products {
+	background: #1a1a1a;
+}
+
+.p-products__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-products__filter {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.p-products__filter-title {
+	align-items: center;
+	display: flex;
+	font-size: 24px;
+	font-weight: 600;
+	gap: 12px;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-products__filter-kinds-title {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-products__filter-kinds-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.p-products__filter-kinds-button {
+	align-items: center;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #b0b0b0;
+	font-weight: 500;
+	line-height: 24px;
+	padding: 20px;
+	text-align: center;
+	transition: all 0.3s ease;
+	white-space: nowrap;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.p-products__filter-kinds-button.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	color: #f5f5f5;
+}
+
+.p-products__filter-CopperMaterial-title {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.p-products__filter-CopperMaterial-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.p-products__filter-CopperMaterial-button {
+	align-items: center;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	color: #b0b0b0;
+	font-weight: 500;
+	line-height: 24px;
+	padding: 20px;
+	text-align: center;
+	transition: all 0.3s ease;
+	white-space: nowrap;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.p-products__filter-CopperMaterial-button.is-active {
+	background: rgba(93, 64, 55, 0.2);
+	border: 0.528px solid #5d4037;
+	color: #f5f5f5;
+}
+
+.p-products__NumberOfProducts {
+	align-items: center;
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 20px;
+	margin-top: 64px;
+}
+
+.p-products__cards {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(auto-fit, minmax(345px, 1fr));
+	margin-top: 32px;
+}
+
+.p-products__card {
+	margin-inline: auto;
+	max-width: 342px;
+	width: 100%;
+}
+
+.p-products__card-image {
+	overflow: hidden;
+}
+
+.p-products__card-image img {
+	height: 400px;
+	width: 100%;
+	-o-object-fit: cover;
+	object-fit: cover;
+}
+
+.p-products__card-textbox {
+	background: #121212;
+	border: 1px solid rgba(176, 176, 176, 0.3);
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 24px;
+}
+
+.p-products__card-title {
+	font-size: 24px;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 32px;
+}
+
+.p-products__card-title-sub {
+	font-size: 16px;
+	line-height: 20px;
+}
+
+.p-products__card-text {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22.75px;
+}
+
+.p-products__card-detail {
+	align-items: center;
+	color: #b0b0b0;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	gap: 24px;
+	line-height: 20px;
+}
+
+.p-products__card-bottom {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	padding: 8px 0;
+}
+
+.p-products__card-price {
+	color: #5d4037;
+	font-family: "Noto Sans JP";
+	font-size: 24px;
+	font-weight: 400;
+	line-height: 32px;
+}
+
+.p-products__card-cart {
+	align-items: center;
+	background: #5d4037;
+	color: #f5f5f5;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-weight: 500;
+	gap: 8px;
+	line-height: 24px;
+	padding: 12px 24px;
 }
 
 @media (max-width: 1024px) {
@@ -3159,6 +3355,18 @@ body {
 	grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
 }
 
+.p-products__filter-kinds-button {
+	padding: 12px 24px;
+}
+
+.p-products__filter-CopperMaterial-button {
+	padding: 12px 24px;
+}
+
+.p-products__cards {
+	grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
+}
+
 }
 
 @media (max-width: 374px) {
@@ -3291,6 +3499,10 @@ body {
 }
 
 .p-products-SelectionGuide__cards {
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.p-products__cards {
 	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 

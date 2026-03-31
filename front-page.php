@@ -71,9 +71,17 @@
                     global $post;
                     foreach ($all_posts as $post) : setup_postdata($post);
 
+                        // 鋼材タクソノミークラスを生成
+                        $mat_class = '';
+                        $mats = get_the_terms(get_the_ID(), 'material');
+                        if ($mats && !is_wp_error($mats)) {
+                            foreach ($mats as $m) {
+                                $mat_class .= ' mat-' . $m->slug;
+                            }
+                        }
+
                         // カスタムフィールドの取得
                         $img_url        = get_the_post_thumbnail_url(get_the_ID(), 'full') ?: get_template_directory_uri() . '/public/assets/img/no-image.png';
-                        $copperMaterial = get_field('card-copper-material');
                         $price          = get_field('card-price');
                         $explanation    = get_field('card-explanation');
                         $swordLength    = get_field('card-sword-length');
@@ -90,22 +98,38 @@
 
                             <div class="p-front-recommendation__textbox">
                                 <div class="p-front-recommendation__textbox-title"><?php the_title(); ?></div>
-                                <div class="p-front-recommendation__textbox-title-sub"><?php echo esc_html($copperMaterial); ?></div>
+                                <div class="p-front-recommendation__textbox-title-sub">
+                                    <?php if ($mats && !is_wp_error($mats)) : ?>
+                                        <div class="p-products__card-material">
+                                            <?php foreach ($mats as $m) : ?>
+                                                <span><?php echo esc_html($m->name); ?></span>
+                                            <?php endforeach; ?>
+                                        </div>
+                                    <?php endif; ?>
+                                </div>
 
                                 <div class="p-front-recommendation__text"><?php echo esc_html($explanation); ?></div>
 
                                 <div class="p-front-recommendation__bottoms">
                                     <div class="p-front-recommendation__swordLength">
                                         <div class="p-front-recommendation__swordLength-title p-front-recommendation__bottoms-title">刃渡り</div>
-                                        <div class="p-front-recommendation__swordLength-text p-front-recommendation__bottoms-text"><?php echo esc_html($swordLength); ?></div>
+                                        <div class="p-front-recommendation__swordLength-text p-front-recommendation__bottoms-text"><?php echo esc_html($swordLength); ?>mm</div>
                                     </div>
                                     <div class="p-front-recommendation__weight">
                                         <div class="p-front-recommendation__weight-title p-front-recommendation__bottoms-title">重量</div>
-                                        <div class="p-front-recommendation__weight-text p-front-recommendation__bottoms-text"><?php echo esc_html($weight); ?></div>
+                                        <div class="p-front-recommendation__weight-text p-front-recommendation__bottoms-text"><?php echo esc_html($weight); ?>g</div>
                                     </div>
                                     <div class="p-front-recommendation__copperMaterial">
                                         <div class="p-front-recommendation__copperMaterial-title p-front-recommendation__bottoms-title">鋼材</div>
-                                        <div class="p-front-recommendation__copperMaterial-text p-front-recommendation__bottoms-text"><?php echo esc_html($copperMaterial); ?></div>
+                                        <div class="p-front-recommendation__copperMaterial-text p-front-recommendation__bottoms-text">
+                                            <?php if ($mats && !is_wp_error($mats)) : ?>
+                                                <div class="p-products__card-material">
+                                                    <?php foreach ($mats as $m) : ?>
+                                                        <span><?php echo esc_html($m->name); ?></span>
+                                                    <?php endforeach; ?>
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
