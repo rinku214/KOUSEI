@@ -2829,6 +2829,10 @@ body.is-open {
 	padding: 12px 24px;
 }
 
+.p-StoreAccess-fv {
+	background-image: url("../img/kose-image.png");
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
