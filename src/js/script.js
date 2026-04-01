@@ -215,27 +215,43 @@ document.addEventListener("DOMContentLoaded", function () {
       div.innerHTML = statusHtml;
       container.appendChild(div);
     },
-
-    dateClick: function (info) {
-      const date = info.date;
-      const extraOffDays = getExtraOffDays(date.getFullYear(), date.getMonth());
-
-      if (date.getDay() === 3) {
-        alert("毎週水曜日は定休日です。");
-        return;
-      }
-      if (extraOffDays.includes(date.getDate())) {
-        alert("この日は対応不可となっております。");
-        return;
-      }
-
-      const selectedDate = info.dateStr;
-      if (confirm(selectedDate + " で予約を進めますか？")) {
-        window.location.href = "contact.html?date=" + selectedDate;
-      }
-    },
   });
 
   calendar.render();
 });
+// -----------
+
+// 店舗・アクセスページ コンタクトフォーム
+
+// ご来店希望日横のミニカレンダー
+
+flatpickr('input[name="visit-date"]', {
+  locale: "ja",
+  dateFormat: "Y-m-d",
+  minDate: "today",
+});
+// ------
+
+// 自動ハイフン入れ
+
+document.addEventListener("DOMContentLoaded", () => {
+  // CF7が生成するtel inputを取得（フォームが複数ある場合はセレクタを絞ってください）
+  const telInput = document.querySelector('input[name="your-tel"]');
+  if (!telInput) return;
+
+  telInput.addEventListener("input", (e) => {
+    // 数字以外を除去
+    let digits = e.target.value.replace(/\D/g, "");
+
+    // 桁数に応じてハイフンを挿入
+    if (digits.length <= 3) {
+      e.target.value = digits;
+    } else if (digits.length <= 7) {
+      e.target.value = `${digits.slice(0, 3)}-${digits.slice(3)}`;
+    } else {
+      e.target.value = `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7, 11)}`;
+    }
+  });
+});
+// ------
 // -----------

@@ -157,6 +157,19 @@
         </div>
     </section>
 
+    <section class="p-StoreAccess-contact">
+        <div class="p-StoreAccess-contact__inner inner">
+
+            <div class="p-StoreAccess-contact__title">
+                <h1 class="p-StoreAccess-contact__title-main">お問い合わせ</h1>
+                <h2 class="p-StoreAccess-contact__title-sub">来店予約やご質問など、お気軽にお問い合わせください。</h2>
+            </div>
+
+            <?php the_content() ?>
+
+        </div>
+    </section>
+
 </main>
 
 <?php get_footer(); ?>
