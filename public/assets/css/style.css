@@ -3216,6 +3216,127 @@ body.is-open {
 	display: none;
 }
 
+.p-StoreAccess-contact {
+	background: #1a1a1a;
+}
+
+.p-StoreAccess-contact__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-StoreAccess-contact__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	text-align: center;
+}
+
+.p-StoreAccess-contact__title-main {
+	font-size: 48px;
+	font-weight: 600;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-StoreAccess-contact__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 28.8px;
+}
+
+.p-StoreAccess-contact__form-items {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	margin-inline: auto;
+	margin-top: 64px;
+	max-width: 800px;
+}
+
+.p-StoreAccess-contact__form-item {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	width: 100%;
+}
+
+.p-StoreAccess-contact__form-title {
+	align-items: center;
+	display: flex;
+	gap: 5px;
+}
+
+.p-StoreAccess-contact__form-title-main {
+	font-family: "Noto Sans JP";
+	font-weight: 500;
+	line-height: 24px;
+}
+
+.p-StoreAccess-contact__form-title-tag {
+	border: 1px solid #ff6464;
+	color: #ff6464;
+	font-size: 13px;
+	font-weight: 500;
+	line-height: 20px;
+	padding: 4px 8px;
+}
+
+.p-StoreAccess-contact__form-input,
+.p-StoreAccess-contact__form-textarea {
+	background: #262626;
+	border: 0.528px solid rgba(176, 176, 176, 0.3);
+	padding: 16px 24px;
+	width: 100%;
+}
+
+.p-StoreAccess-contact__form-textarea {
+	min-height: 206px;
+}
+
+.p-StoreAccess-contact__button {
+	align-items: center;
+	background: #5d4037;
+	color: #f5f5f5;
+	font-family: "Noto Sans JP";
+	font-weight: 500;
+	line-height: 24px;
+	padding: 16px 0;
+	text-align: center;
+	width: 100%;
+}
+
+.p-StoreAccess-contact__form-input[name=visit-date] {
+	cursor: pointer;
+	position: relative;
+}
+
+.p-StoreAccess-contact__form-input[name=visit-date]::-webkit-calendar-picker-indicator {
+	display: none;
+}
+
+.p-StoreAccess-contact__form-item--date {
+	position: relative;
+}
+
+.p-StoreAccess-contact__form-item--date::after {
+	background-image: url("../img/calender-icon-withe.svg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: contain;
+	content: "";
+	display: block;
+	height: 18px;
+	pointer-events: none;
+	position: absolute;
+	right: 26px;
+	top: 50%;
+	transform: translateY(50%);
+	width: 18px;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -3817,6 +3938,12 @@ body {
 	line-height: 25px;
 	margin-top: 30px;
 	text-align: center;
+}
+
+.p-StoreAccess-contact__title-main {
+	font-size: 36px;
+	letter-spacing: 3.6px;
+	line-height: 40px;
 }
 
 }
