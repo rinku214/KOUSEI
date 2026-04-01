@@ -3,3 +3,15 @@
 .p-StoreAccess-fv {
   background-image: url("#{$img-path}/kose-image.png");
 }
+
+.p-StoreAccess-fv__title-main {
+  @include mq("sp") {
+    font-size: 35px;
+    line-height: 55px;
+  }
+
+  @media (max-width: 374px) {
+    font-size: 33px;
+    line-height: 54px;
+  }
+}
