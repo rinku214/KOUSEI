@@ -157,6 +157,36 @@
         </div>
     </section>
 
+    <section class="p-StoreAccess-Visit">
+        <div class="p-StoreAccess-Visit__inner inner">
+
+            <h1 class="p-StoreAccess-Visit__title">ご来店について</h1>
+
+            <div class="p-StoreAccess-Visit__cards">
+
+                <div class="p-StoreAccess-Visit__card">
+                    <div class="p-StoreAccess-Visit__card-number">1</div>
+                    <div class="p-StoreAccess-Visit__card-title">実物をご覧いただけます</div>
+                    <div class="p-StoreAccess-Visit__card-text">店頭では全ての包丁を実際に手に取ってご覧いただけます。重さや握り心地をお確かめください。</div>
+                </div>
+
+                <div class="p-StoreAccess-Visit__card">
+                    <div class="p-StoreAccess-Visit__card-number">2</div>
+                    <div class="p-StoreAccess-Visit__card-title">職人による相談</div>
+                    <div class="p-StoreAccess-Visit__card-text">職人在店日には、直接ご相談いただけます。用途に合わせた包丁選びをサポートいたします。</div>
+                </div>
+
+                <div class="p-StoreAccess-Visit__card">
+                    <div class="p-StoreAccess-Visit__card-number">3</div>
+                    <div class="p-StoreAccess-Visit__card-title">アフターサービス</div>
+                    <div class="p-StoreAccess-Visit__card-text">ご購入後の研ぎ直しやメンテナンスもお任せください。長くお使いいただけるようサポートいたします。</div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
     <section class="p-StoreAccess-contact">
         <div class="p-StoreAccess-contact__inner inner">
 
