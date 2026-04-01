@@ -7,7 +7,7 @@
             <div class="c-image-fv__title">
                 <div class="c-image-fv__title-tagEn">STORE & ACCESS</div>
 
-                <h1 class="c-image-fv__title-main">店舗・アクセス</h1>
+                <h1 class="c-image-fv__title-main p-StoreAccess-fv__title-main">店舗・アクセス</h1>
 
                 <div class="c-image-fv__sub-title">
                     <h2 class="c-image-fv__sub-text">職人が直接ご相談を承ります。</h2>
@@ -17,7 +17,7 @@
         </div>
     </section>
 
-    <div class="p-StoreAccess-about">
+    <section class="p-StoreAccess-about">
         <div class="p-StoreAccess-about__inner inner">
 
             <div class="p-StoreAccess-about__contents">
@@ -113,7 +113,49 @@
             </div>
 
         </div>
-    </div>
+    </section>
+
+    <section class="p-StoreAccess-schedule">
+        <div class="p-StoreAccess-schedule__inner inner">
+
+            <div class="p-StoreAccess-schedule__title">
+                <h1 class="p-StoreAccess-schedule__title-main">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.665 2.66638V7.99904" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M21.3311 2.66638V7.99904" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M25.3297 5.33264H6.66535C5.19278 5.33264 3.99902 6.5264 3.99902 7.99897V26.6633C3.99902 28.1359 5.19278 29.3296 6.66535 29.3296H25.3297C26.8022 29.3296 27.996 28.1359 27.996 26.6633V7.99897C27.996 6.5264 26.8022 5.33264 25.3297 5.33264Z" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M3.99902 13.3317H27.996" stroke="#5D4037" stroke-width="2.66633" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    職人在店スケジュール
+                </h1>
+                <h2 class="p-StoreAccess-schedule__title-sub">職人による直接のご相談をご希望の方は、下記のカレンダーをご確認ください。<br>事前予約をおすすめいたします。</h2>
+            </div>
+
+            <div class="p-StoreAccess-schedule__calenders">
+
+                <div class="p-StoreAccess-schedule__calender">
+                    <div id="calendar"></div>
+                </div>
+
+                <div class="p-StoreAccess-schedule__calender-explanations">
+                    <div class="p-StoreAccess-schedule__calender-explanationDAY">
+                        <div class="p-StoreAccess-schedule__calender-explanation-Day">対応可</div>
+                        <div class="p-StoreAccess-schedule__calender-explanation-Day p-StoreAccess-schedule__calender-explanation-Day--Unavailable">対応不可</div>
+                        <div class="p-StoreAccess-schedule__calender-explanation-Day p-StoreAccess-schedule__calender-explanation-Day--RegularlyClosed">定休日</div>
+                    </div>
+                    <div class="p-StoreAccess-schedule__calender-explanationCrowdLevel">
+                        <div class="p-StoreAccess-schedule__calender-explanation-CrowdLevel">空いています</div>
+                        <div class="p-StoreAccess-schedule__calender-explanation-CrowdLevel p-StoreAccess-schedule__calender-explanation-CrowdLevel--Yellow">やや混雑</div>
+                        <div class="p-StoreAccess-schedule__calender-explanation-CrowdLevel p-StoreAccess-schedule__calender-explanation-CrowdLevel--Red">混雑</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="p-StoreAccess-schedule__calender--spText">カレンダーの詳細に関してはPCまたはタブレットなどでご参照ください。</div>
+
+        </div>
+    </section>
 
 </main>
 

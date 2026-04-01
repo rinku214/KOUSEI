@@ -8,6 +8,8 @@
 
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/2.1.1/model-viewer.min.js"></script>
 
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.js"></script>
+
     <title>鋼誠</title>
 
     <?php wp_head() ?>

@@ -133,3 +133,109 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 // -----------
+
+// 店舗・アクセスページ カレンダー
+document.addEventListener("DOMContentLoaded", function () {
+  const calendarEl = document.getElementById("calendar");
+  const extraOffDaysCache = {};
+
+  const getExtraOffDays = (year, month) => {
+    const key = `${year}-${month}`;
+    if (extraOffDaysCache[key]) return extraOffDaysCache[key];
+
+    const daysInMonth = new Date(year, month + 1, 0).getDate();
+    const candidates = [];
+    for (let i = 1; i <= daysInMonth; i++) {
+      const date = new Date(year, month, i);
+      if (date.getDay() !== 3) candidates.push(i);
+    }
+
+    for (let i = candidates.length - 1; i > 0; i--) {
+      const r = Math.floor(Math.random() * (i + 1));
+      [candidates[i], candidates[r]] = [candidates[r], candidates[i]];
+    }
+
+    extraOffDaysCache[key] = candidates.slice(0, 4);
+    return extraOffDaysCache[key];
+  };
+
+  const calendar = new FullCalendar.Calendar(calendarEl, {
+    initialView: "dayGridMonth",
+    locale: "ja",
+    headerToolbar: { left: "", center: "title", right: "prev,next" },
+
+    // --- 縦5行に近づけるための設定 ---
+    fixedWeekCount: false, // 6行固定を解除（月の日数に合わせる）
+    showNonCurrentDates: true, // 前後の月の日付を表示する
+    contentHeight: "auto", // コンテンツの高さに合わせて自動調整
+    handleWindowResize: true,
+
+    dayCellDidMount: function (info) {
+      // ※ info.isOther (前後月) でも表示させるため、returnを削除しました
+
+      const date = info.date;
+      const dayNumber = date.getDate();
+      const dayOfWeek = date.getDay();
+      // そのセルの「年月」に基づいた休みを取得するように修正
+      const extraOffDays = getExtraOffDays(date.getFullYear(), date.getMonth());
+
+      const container = info.el.querySelector(".fc-daygrid-day-frame");
+      let statusHtml = "";
+
+      if (dayOfWeek === 3) {
+        info.el.classList.add("is-regular-holiday");
+        statusHtml = '<span class="status-label label-holiday">定休日</span>';
+      } else if (extraOffDays.includes(dayNumber)) {
+        info.el.classList.add("is-absent");
+        statusHtml = '<span class="status-label label-absent">対応不可</span>';
+      } else {
+        const rand = Math.random();
+        let crowdText =
+          rand > 0.6 ? "空いています" : rand > 0.3 ? "やや混雑" : "混雑";
+        let crowdClass =
+          rand > 0.6
+            ? "status-green"
+            : rand > 0.3
+              ? "status-yellow"
+              : "status-red";
+
+        statusHtml = `
+          <div class="status-available">対応可</div>
+          <span class="status-text ${crowdClass}">${crowdText}</span>
+        `;
+      }
+
+      // 前後の月のセルの見た目を少し薄くする場合
+      if (info.isOther) {
+        info.el.style.opacity = "0.6";
+      }
+
+      const div = document.createElement("div");
+      div.className = "calendar-status-wrapper";
+      div.innerHTML = statusHtml;
+      container.appendChild(div);
+    },
+
+    dateClick: function (info) {
+      const date = info.date;
+      const extraOffDays = getExtraOffDays(date.getFullYear(), date.getMonth());
+
+      if (date.getDay() === 3) {
+        alert("毎週水曜日は定休日です。");
+        return;
+      }
+      if (extraOffDays.includes(date.getDate())) {
+        alert("この日は対応不可となっております。");
+        return;
+      }
+
+      const selectedDate = info.dateStr;
+      if (confirm(selectedDate + " で予約を進めますか？")) {
+        window.location.href = "contact.html?date=" + selectedDate;
+      }
+    },
+  });
+
+  calendar.render();
+});
+// -----------

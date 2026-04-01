@@ -1,0 +1,323 @@
+@use "../../foundation/" as *;
+
+.p-StoreAccess-schedule {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    align-items: center;
+
+    &-main {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 4.8px;
+
+      @include mq("sp") {
+        font-size: 24px;
+      }
+
+      @media (max-width: 374px) {
+        font-size: 18px;
+        line-height: 15px;
+      }
+
+      svg {
+        @media (max-width: 374px) {
+          width: 25px;
+          height: 25px;
+        }
+      }
+    }
+
+    &-sub {
+      color: $gley-color;
+      font-family: $font-family-sub;
+      font-weight: 400;
+      line-height: 28.8px;
+
+      @media (max-width: 374px) {
+        font-size: 14px;
+        line-height: 27px;
+      }
+    }
+  }
+
+  &__calenders {
+    @include mq("sp") {
+      display: none;
+    }
+  }
+
+  &__calender {
+    margin-top: 16px;
+
+    &-explanations {
+      display: flex;
+      gap: 65px;
+      align-items: center;
+      margin-top: 40px;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+
+      @include mq("tb") {
+        flex-direction: column;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        width: 1px;
+        height: 24px;
+        flex-shrink: 0;
+        background: rgba(176, 176, 176, 0.3);
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        @include mq("tb") {
+          width: 80%;
+          height: 1px;
+        }
+      }
+    }
+
+    &-explanationDAY {
+      display: flex;
+      gap: 32px;
+    }
+
+    &-explanation-Day {
+      color: #b0b0b0;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+
+      &::before {
+        content: "";
+        width: 24px;
+        height: 24px;
+        border: 1.585px solid #5d4037;
+        background: rgba(93, 64, 55, 0.2);
+      }
+
+      &--Unavailable {
+        &::before {
+          content: "";
+          border: 1.585px solid rgba(176, 176, 176, 0.3);
+          background: rgba(176, 176, 176, 0.2);
+        }
+      }
+
+      &--RegularlyClosed {
+        &::before {
+          content: "";
+          border: 1.585px solid #2a2a2a;
+          background: #2a2a2a;
+        }
+      }
+    }
+
+    &-explanationCrowdLevel {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    &-explanation-CrowdLevel {
+      color: #b0b0b0;
+      font-family: $font-family-sub;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      align-items: center;
+      display: flex;
+      gap: 8px;
+
+      &::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #7cb342;
+      }
+
+      &--Yellow {
+        &::before {
+          content: "";
+          background: #ffa726;
+        }
+      }
+
+      &--Red {
+        &::before {
+          content: "";
+          background: #e91e63;
+        }
+      }
+    }
+
+    &--spText {
+      display: none;
+
+      @include mq("sp") {
+        display: block;
+        text-align: center;
+        line-height: 25px;
+        margin-top: 30px;
+      }
+
+      @media (max-width: 374px) {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+  }
+}
+/* 1. カレンダー全体の基本設定（枠線を消す） */
+.fc {
+  border: none !important;
+
+  .fc-toolbar-title {
+    color: $accent-color;
+    font-weight: 400;
+    line-height: 32px;
+  }
+
+  // テーブル構造の線をすべて無効化
+  .fc-scrollgrid,
+  .fc-theme-standard td,
+  .fc-theme-standard th {
+    border: none !important;
+  }
+
+  // 曜日ヘッダーの調整
+  .fc-col-header-cell {
+    padding: 12px 0 !important;
+    color: #b0b0b0;
+  }
+}
+
+/* 2. セル（日）の隙間を作る設定 */
+.fc .fc-daygrid-day {
+  padding: 4px !important; // これで上下左右に隙間ができる
+  background-color: transparent !important; // 外枠は透明に
+}
+
+/* 3. 各セルの「内側のカード」のデザイン共通設定 */
+.fc .fc-daygrid-day-frame {
+  min-height: 139.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  text-align: center;
+
+  // デフォルト（対応可）の状態
+  border: 1.6px solid $accent-color !important;
+  background-color: rgba(93, 64, 55, 0.1);
+  color: $accent-color;
+  aspect-ratio: 1 / 1 !important;
+
+  @include mq("tb") {
+    min-height: 50px;
+  }
+}
+
+/* 4. 特定の状態（定休日・対応不可）の上書き */
+
+// 定休日 (is-regular-holiday)
+.is-regular-holiday .fc-daygrid-day-frame {
+  background-color: #2a2a2a !important;
+  border: 1.6px solid #2a2a2a !important;
+  color: #6a6a6a !important;
+}
+
+// 対応不可 (is-absent)
+.is-absent .fc-daygrid-day-frame {
+  background-color: rgba(176, 176, 176, 0.2) !important;
+  border: 1.6px solid rgba(176, 176, 176, 0.3) !important;
+  color: #b0b0b0 !important;
+}
+
+/* 5. 混雑状況テキスト */
+.status-text {
+  font-size: 0.75rem;
+  margin-top: 4px;
+  font-weight: bold;
+
+  @include mq("tb") {
+    font-size: 0.6rem;
+  }
+}
+
+.status-green {
+  color: #7cb342;
+} // 空いています
+.status-yellow {
+  color: #ffa726;
+} // やや混雑
+.status-red {
+  color: #e91e63;
+} // 混雑
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border: none !important;
+}
+
+.fc .fc-button-primary {
+  background-color: #5d4037;
+  border-color: #5d4037;
+  border-radius: 5px;
+}
+
+.fc .fc-button-group {
+  gap: 5px;
+}
+
+.fc-daygrid-day-events {
+  display: none;
+}
+
+.fc-daygrid-day-number {
+  @include mq("tb") {
+    font-size: 12px;
+  }
+}
+
+.status-available {
+  @include mq("tb") {
+    font-size: 13px;
+  }
+}
+
+.status-label.label-absent {
+  @include mq("tb") {
+    font-size: 13px;
+  }
+}
+
+.status-label .label-holiday {
+  @include mq("tb") {
+    font-size: 13px;
+  }
+}

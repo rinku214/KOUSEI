@@ -2981,6 +2981,241 @@ body.is-open {
 	padding-bottom: 5.7px;
 }
 
+.p-StoreAccess-schedule {
+	background: #1a1a1a;
+}
+
+.p-StoreAccess-schedule__inner {
+	padding-bottom: 160px;
+	padding-top: 160px;
+}
+
+.p-StoreAccess-schedule__title {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	text-align: center;
+}
+
+.p-StoreAccess-schedule__title-main {
+	align-items: center;
+	display: flex;
+	font-size: 48px;
+	font-weight: 600;
+	gap: 12px;
+	letter-spacing: 4.8px;
+	line-height: 48px;
+}
+
+.p-StoreAccess-schedule__title-sub {
+	color: #b0b0b0;
+	font-family: "Noto Sans JP";
+	font-weight: 400;
+	line-height: 28.8px;
+}
+
+.p-StoreAccess-schedule__calender {
+	margin-top: 16px;
+}
+
+.p-StoreAccess-schedule__calender-explanations {
+	align-items: center;
+	display: flex;
+	gap: 65px;
+	justify-content: center;
+	margin-top: 40px;
+	position: relative;
+	text-align: center;
+}
+
+.p-StoreAccess-schedule__calender-explanations::before {
+	background: rgba(176, 176, 176, 0.3);
+	content: "";
+	flex-shrink: 0;
+	height: 24px;
+	left: 50%;
+	position: absolute;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	width: 1px;
+}
+
+.p-StoreAccess-schedule__calender-explanationDAY {
+	display: flex;
+	gap: 32px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-Day {
+	align-items: center;
+	color: #b0b0b0;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	gap: 8px;
+	line-height: 20px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-Day::before {
+	background: rgba(93, 64, 55, 0.2);
+	border: 1.585px solid #5d4037;
+	content: "";
+	height: 24px;
+	width: 24px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-Day--Unavailable::before {
+	background: rgba(176, 176, 176, 0.2);
+	border: 1.585px solid rgba(176, 176, 176, 0.3);
+	content: "";
+}
+
+.p-StoreAccess-schedule__calender-explanation-Day--RegularlyClosed::before {
+	background: #2a2a2a;
+	border: 1.585px solid #2a2a2a;
+	content: "";
+}
+
+.p-StoreAccess-schedule__calender-explanationCrowdLevel {
+	align-items: center;
+	display: flex;
+	gap: 32px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-CrowdLevel {
+	align-items: center;
+	color: #b0b0b0;
+	display: flex;
+	font-family: "Noto Sans JP";
+	font-size: 14px;
+	font-weight: 400;
+	gap: 8px;
+	line-height: 20px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-CrowdLevel::before {
+	background: #7cb342;
+	border-radius: 50%;
+	content: "";
+	flex-shrink: 0;
+	height: 8px;
+	width: 8px;
+}
+
+.p-StoreAccess-schedule__calender-explanation-CrowdLevel--Yellow::before {
+	background: #ffa726;
+	content: "";
+}
+
+.p-StoreAccess-schedule__calender-explanation-CrowdLevel--Red::before {
+	background: #e91e63;
+	content: "";
+}
+
+.p-StoreAccess-schedule__calender--spText {
+	display: none;
+}
+
+/* 1. カレンダー全体の基本設定（枠線を消す） */
+
+.fc {
+	border: none !important;
+}
+
+.fc .fc-toolbar-title {
+	color: #5d4037;
+	font-weight: 400;
+	line-height: 32px;
+}
+
+.fc .fc-scrollgrid,
+.fc .fc-theme-standard td,
+.fc .fc-theme-standard th {
+	border: none !important;
+}
+
+.fc .fc-col-header-cell {
+	color: #b0b0b0;
+	padding: 12px 0 !important;
+}
+
+/* 2. セル（日）の隙間を作る設定 */
+
+.fc .fc-daygrid-day {
+	background-color: transparent !important;
+	padding: 4px !important;
+}
+
+/* 3. 各セルの「内側のカード」のデザイン共通設定 */
+
+.fc .fc-daygrid-day-frame {
+	align-items: center;
+	aspect-ratio: 1/1 !important;
+	background-color: rgba(93, 64, 55, 0.1);
+	border: 1.6px solid #5d4037 !important;
+	color: #5d4037;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 139.5px;
+	text-align: center;
+	transition: all 0.2s ease;
+}
+
+/* 4. 特定の状態（定休日・対応不可）の上書き */
+
+.is-regular-holiday .fc-daygrid-day-frame {
+	background-color: #2a2a2a !important;
+	border: 1.6px solid #2a2a2a !important;
+	color: #6a6a6a !important;
+}
+
+.is-absent .fc-daygrid-day-frame {
+	background-color: rgba(176, 176, 176, 0.2) !important;
+	border: 1.6px solid rgba(176, 176, 176, 0.3) !important;
+	color: #b0b0b0 !important;
+}
+
+/* 5. 混雑状況テキスト */
+
+.status-text {
+	font-size: 0.75rem;
+	font-weight: bold;
+	margin-top: 4px;
+}
+
+.status-green {
+	color: #7cb342;
+}
+
+.status-yellow {
+	color: #ffa726;
+}
+
+.status-red {
+	color: #e91e63;
+}
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+	border: none !important;
+}
+
+.fc .fc-button-primary {
+	background-color: #5d4037;
+	border-color: #5d4037;
+	border-radius: 5px;
+}
+
+.fc .fc-button-group {
+	gap: 5px;
+}
+
+.fc-daygrid-day-events {
+	display: none;
+}
+
 @media (max-width: 1024px) {
 
 .l-header__logo {
@@ -3174,6 +3409,39 @@ body.is-open {
 	max-height: none;
 	max-width: none;
 	width: 100%;
+}
+
+.p-StoreAccess-schedule__calender-explanations {
+	flex-direction: column;
+}
+
+.p-StoreAccess-schedule__calender-explanations::before {
+	height: 1px;
+	width: 80%;
+}
+
+.fc .fc-daygrid-day-frame {
+	min-height: 50px;
+}
+
+.status-text {
+	font-size: 0.6rem;
+}
+
+.fc-daygrid-day-number {
+	font-size: 12px;
+}
+
+.status-available {
+	font-size: 13px;
+}
+
+.status-label.label-absent {
+	font-size: 13px;
+}
+
+.status-label .label-holiday {
+	font-size: 13px;
 }
 
 }
@@ -3531,6 +3799,26 @@ body {
 	grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
 }
 
+.p-StoreAccess-fv__title-main {
+	font-size: 35px;
+	line-height: 55px;
+}
+
+.p-StoreAccess-schedule__title-main {
+	font-size: 24px;
+}
+
+.p-StoreAccess-schedule__calenders {
+	display: none;
+}
+
+.p-StoreAccess-schedule__calender--spText {
+	display: block;
+	line-height: 25px;
+	margin-top: 30px;
+	text-align: center;
+}
+
 }
 
 @media (max-width: 374px) {
@@ -3668,6 +3956,31 @@ body {
 
 .p-products__cards {
 	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.p-StoreAccess-fv__title-main {
+	font-size: 33px;
+	line-height: 54px;
+}
+
+.p-StoreAccess-schedule__title-main {
+	font-size: 18px;
+	line-height: 15px;
+}
+
+.p-StoreAccess-schedule__title-main svg {
+	height: 25px;
+	width: 25px;
+}
+
+.p-StoreAccess-schedule__title-sub {
+	font-size: 14px;
+	line-height: 27px;
+}
+
+.p-StoreAccess-schedule__calender--spText {
+	font-size: 14px;
+	line-height: 22px;
 }
 
 }
