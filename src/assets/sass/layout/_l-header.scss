@@ -5,13 +5,13 @@
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 100;
+  z-index: 200;
   max-height: 100px;
   height: 100%;
   padding: 24px;
   border-bottom: 0.5px solid rgba(176, 176, 176, 0.2);
   align-items: center;
-  background: $bleak-color;
+  background: $bleak-bg-color;
 
   @include mq("sp") {
     max-height: 80px;
@@ -55,7 +55,7 @@
     flex-direction: row;
     padding: 0;
     transition: all 0.3s ease;
-    z-index: 90;
+    z-index: 150;
     display: flex;
     align-items: center;
     gap: 40px;
@@ -149,35 +149,6 @@
     }
   }
 
-  &__cart {
-    svg {
-      stroke: $main-color;
-      transition: stroke 0.3s ease;
-
-      &:hover {
-        stroke: $accent-color;
-
-        @include mq("tb") {
-          stroke: $main-color;
-        }
-
-        @include mq("sp") {
-          stroke: $main-color;
-        }
-      }
-    }
-
-    &-pc {
-      @include mq("tb") {
-        display: none;
-      }
-
-      @include mq("sp") {
-        display: none;
-      }
-    }
-  }
-
   &__drawer-icon {
     display: none;
 
@@ -246,72 +217,30 @@
     opacity: 0;
     transition: all 0.5s ease;
 
-    &.is-open {
-      position: fixed;
-      width: 100%;
-      height: 100vh;
-      background: rgba(0, 0, 0, 0.7);
-      opacity: 1;
-      top: 0;
-      right: 0;
-      z-index: 80;
-    }
-  }
-
-  &__cart-drawer {
-    top: 100px;
-    right: 0;
-    transition: all 0.3s ease;
-    z-index: 90;
-    align-items: center;
-    gap: 40px;
-    opacity: 0;
-    position: absolute;
-    position: fixed;
-    max-width: 447px;
-    width: 80%;
-    height: calc(100vh - 60px);
-    background: $bleak-color;
-    flex-direction: column;
-    transform: translateX(100%);
-    visibility: hidden;
-
-    @include mq("tb") {
-      top: 80px;
+    &--drawer {
+      &.is-open {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.7);
+        opacity: 1;
+        top: 0;
+        right: 0;
+        z-index: 100;
+      }
     }
 
-    @include mq("sp") {
-      top: 80px;
+    &--cart {
+      &.is-open {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.7);
+        opacity: 1;
+        top: 0;
+        right: 0;
+        z-index: 250;
+      }
     }
-
-    &.is-open {
-      transform: translateX(0);
-      visibility: visible;
-      display: flex;
-      opacity: 1;
-    }
-  }
-
-  &__cart-head {
-    border-bottom: 0.528px solid rgba(176, 176, 176, 0.2);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px;
-    width: 100%;
-
-    h2 {
-    }
-  }
-
-  &__cart-line {
-    svg {
-    }
-  }
-
-  &__cart-lists {
-  }
-
-  &__cart-list {
   }
 }

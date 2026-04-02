@@ -13,7 +13,7 @@
     gap: 64px;
 
     @include mq("tb") {
-        flex-direction: column;
+      flex-direction: column;
     }
   }
 
@@ -23,11 +23,11 @@
     max-height: 634px;
 
     @include mq("tb") {
-        max-width: none;
-        width: 100%;
-        max-height: none;
-        height: auto;
-        aspect-ratio: 1 / 1;
+      max-width: none;
+      width: 100%;
+      max-height: none;
+      height: auto;
+      aspect-ratio: 1 / 1;
     }
 
     img {
@@ -150,6 +150,15 @@
         font-size: 24px;
         font-weight: 400;
         line-height: 32px;
+
+        &--tel,
+        &--address {
+          transition: all 0.3s ease;
+
+          &:hover {
+            text-decoration-line: underline;
+          }
+        }
       }
     }
 

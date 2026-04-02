@@ -13,11 +13,11 @@
             <div class="l-front-footer__content">
                 <h2 class="l-front-footer__siteMap">サイトマップ</h2>
                 <ul class="l-front-footer__siteList">
-                    <li><a href="#" class="l-front-footer__site">ホーム</a></li>
-                    <li><a href="#" class="l-front-footer__site">匠の技</a></li>
-                    <li><a href="#" class="l-front-footer__site">オーダーメイド</a></li>
-                    <li><a href="#" class="l-front-footer__site">商品一覧</a></li>
-                    <li><a href="#" class="l-front-footer__site">店舗・アクセス</a></li>
+                    <li><a href="<?php echo home_url(); ?>" class="l-front-footer__site">ホーム</a></li>
+                    <li><a href="<?php echo home_url('Craftsmanship'); ?>" class="l-front-footer__site">匠の技</a></li>
+                    <li><a href="<?php echo home_url('Made-to-order'); ?>" class="l-front-footer__site">オーダーメイド</a></li>
+                    <li><a href="<?php echo home_url('Products'); ?>" class="l-front-footer__site">商品一覧</a></li>
+                    <li><a href="<?php echo home_url('Store-Access'); ?>" class="l-front-footer__site">店舗・アクセス</a></li>
                 </ul>
             </div>
 

@@ -116,11 +116,8 @@
 
       &.is-pip {
         position: fixed;
-        top: 90px;
         right: 20px;
-        width: 170px;
-        height: 120px;
-        z-index: 100;
+        z-index: 90;
         background: #1a1a1a;
         border: 1px solid #444;
         border-radius: 8px;
@@ -131,6 +128,13 @@
         @include mq("tb") {
           width: 400px;
           height: 250px;
+          top: 125px;
+        }
+
+        @include mq("sp") {
+          top: 90px;
+          width: 40%;
+          height: 12%;
         }
       }
     }
@@ -157,6 +161,10 @@
       padding: 15px 0;
       transition: all 0.2s ease;
 
+      &:hover {
+        border-color: #cacaca;
+      }
+
       &.is-active {
         border: 0.528px solid #5d4037;
         background: rgba(93, 64, 55, 0.2);
@@ -166,6 +174,10 @@
       &.is-disabled {
         opacity: 0.3;
         background: #2a2a2a;
+
+        &:hover {
+          border-color: #ffffff86;
+        }
       }
 
       &--All {
@@ -371,6 +383,11 @@
       font-weight: 500;
       line-height: 24px;
       margin-top: 16px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
     }
   }
 
@@ -412,10 +429,7 @@
 
       &::placeholder {
         color: rgba(245, 245, 245, 0.5);
-
-        @include mq("sp") {
-          text-align: center;
-        }
+        text-align: left;
 
         @media (max-width: 374px) {
           font-size: 14px;
@@ -452,6 +466,10 @@
       color: $main-color;
       margin-inline: auto;
       transition: all 0.3s ease;
+
+      &:hover {
+        border-color: #cacaca;
+      }
 
       &.is-active {
         border: 0.528px solid #5d4037;
@@ -506,6 +524,10 @@
       align-items: center;
       margin-inline: auto;
       transition: all 0.3s ease;
+
+      &:hover {
+        border-color: #cacaca;
+      }
 
       &.is-active {
         border: 0.528px solid #5d4037;
@@ -587,6 +609,10 @@
       margin-inline: auto;
       transition: all 0.3s ease;
 
+      &:hover {
+        border-color: #cacaca;
+      }
+
       &.is-active {
         border: 0.528px solid #5d4037;
         background: rgba(93, 64, 55, 0.2);
@@ -627,6 +653,10 @@
       gap: 8px;
       width: 100%;
       transition: all 0.3s ease;
+
+      &:hover {
+        border-color: #cacaca;
+      }
 
       &.is-active {
         border: 0.5px solid #5d4037;
@@ -720,6 +750,10 @@
       padding: 20px;
       width: 100%;
       transition: all 0.3s ease;
+
+      &:hover {
+        border-color: #cacaca;
+      }
 
       @include mq("sp") {
         font-size: 13px;

@@ -95,13 +95,13 @@
 
                         <div class="p-StoreAccess-about__contact-title">
                             <div class="p-StoreAccess-about__contact-title-main">電話番号</div>
-                            <div class="p-StoreAccess-about__contact-title-sub">03-1234-5678</div>
+                            <div class="p-StoreAccess-about__contact-title-sub p-StoreAccess-about__contact-title-sub--tel">03-1234-5678</div>
                             <div class="p-StoreAccess-about__contact-text">受付時間: 営業時間内</div>
                         </div>
 
                         <div class="p-StoreAccess-about__contact-title">
                             <div class="p-StoreAccess-about__contact-title-main">メールアドレス</div>
-                            <div class="p-StoreAccess-about__contact-title-sub">info@kosei-knives.jp</div>
+                            <div class="p-StoreAccess-about__contact-title-sub p-StoreAccess-about__contact-title-sub--address">info@kosei-knives.jp</div>
                             <div class="p-StoreAccess-about__contact-text">※ 返信まで2〜3営業日いただく場合があります</div>
                         </div>
 

@@ -182,7 +182,26 @@
                                     <div class="p-products__card-price">
                                         ¥<?php echo number_format((float)$price); ?>
                                     </div>
-                                    <button class="p-products__card-cart">
+
+                                    <?php
+                                    $post_id      = get_the_ID();
+                                    $name         = get_the_title();
+                                    $price        = get_field('card-price'); // ACFフィールド名に合わせて変更
+                                    $thumbnail    = get_the_post_thumbnail_url($post_id, 'medium') ?: '';
+
+                                    $material_terms = get_the_terms($post_id, 'material'); // ここが functions.php のタクソノミー名と一致
+                                    $material_name  = (!empty($material_terms) && !is_wp_error($material_terms))
+                                        ? $material_terms[0]->name
+                                        : '';
+                                    ?>
+
+                                    <button class="p-products__card-cart js-add-to-cart"
+                                        data-cart-id="<?php echo esc_attr($post_id); ?>"
+                                        data-cart-name="<?php echo esc_attr($name); ?>"
+                                        data-cart-price="<?php echo esc_attr($price); ?>"
+                                        data-cart-thumbnail="<?php echo esc_attr($thumbnail); ?>"
+                                        data-cart-copper="<?php echo esc_attr($material_name); ?>">
+
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M7.99969 21.9993C8.55198 21.9993 8.99969 21.5516 8.99969 20.9993C8.99969 20.447 8.55198 19.9993 7.99969 19.9993C7.44741 19.9993 6.99969 20.447 6.99969 20.9993C6.99969 21.5516 7.44741 21.9993 7.99969 21.9993Z" stroke="#F5F5F5" stroke-width="1.99992" stroke-linecap="round" stroke-linejoin="round" />
                                             <path d="M18.9993 21.9993C19.5516 21.9993 19.9993 21.5516 19.9993 20.9993C19.9993 20.447 19.5516 19.9993 18.9993 19.9993C18.447 19.9993 17.9993 20.447 17.9993 20.9993C17.9993 21.5516 18.447 21.9993 18.9993 21.9993Z" stroke="#F5F5F5" stroke-width="1.99992" stroke-linecap="round" stroke-linejoin="round" />

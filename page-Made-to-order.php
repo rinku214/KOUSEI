@@ -76,10 +76,23 @@
 
                             <div class="p-MadeToOrder__specification-price">
                                 <div class="p-MadeToOrder__specification-price-title">価格</div>
-                                <div class="p-MadeToOrder__specification-price-value">¥0</div>
+                                <div class="p-MadeToOrder__specification-price-value">¥50,000</div>
                             </div>
 
-                            <button class="p-MadeToOrder__specification-cartBtn">
+                            <?php
+                            $post_id      = get_the_ID();
+                            $name         = 'オーダーメイド包丁';
+                            $price        = 50000;
+                            $thumbnail    = get_the_post_thumbnail_url($post_id, 'medium') ?: '';
+                            ?>
+
+                            <button
+                                class="p-MadeToOrder__specification-cartBtn"
+                                data-cart-id="<?php echo esc_attr($post_id); ?>"
+                                data-cart-name="<?php echo esc_attr($name); ?>"
+                                data-cart-price="<?php echo esc_attr($price); ?>"
+                                data-cart-thumbnail="<?php echo esc_attr($thumbnail); ?>">
+
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M7.99969 21.9993C8.55198 21.9993 8.99969 21.5516 8.99969 20.9993C8.99969 20.447 8.55198 19.9993 7.99969 19.9993C7.44741 19.9993 6.99969 20.447 6.99969 20.9993C6.99969 21.5516 7.44741 21.9993 7.99969 21.9993Z" stroke="#F5F5F5" stroke-width="1.99992" stroke-linecap="round" stroke-linejoin="round" />
                                     <path d="M18.9993 21.9993C19.5516 21.9993 19.9993 21.5516 19.9993 20.9993C19.9993 20.447 19.5516 19.9993 18.9993 19.9993C18.447 19.9993 17.9993 20.447 17.9993 20.9993C17.9993 21.5516 18.447 21.9993 18.9993 21.9993Z" stroke="#F5F5F5" stroke-width="1.99992" stroke-linecap="round" stroke-linejoin="round" />

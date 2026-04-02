@@ -94,13 +94,23 @@
     gap: 8px;
     width: fit-content;
     margin-inline: auto;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #473029;
+
+      svg {
+        transform: translateX(5px);
+      }
+    }
 
     @include mq("sp") {
-        font-size: 13px;
-        line-height: 26px;
+      font-size: 13px;
+      line-height: 26px;
     }
 
     svg {
+      transition: all 0.3s ease;
     }
   }
 }

@@ -38,6 +38,8 @@
 
   &__card {
     text-align: center;
+    max-width: 345px;
+    margin-inline: auto;
 
     &-number {
       width: 64px;

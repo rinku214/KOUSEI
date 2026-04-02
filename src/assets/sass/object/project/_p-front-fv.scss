@@ -109,6 +109,7 @@
     &-sub {
       &--color {
         color: $accent-color;
+        text-shadow: 1px 0.5px 0px #ffffff61;
       }
     }
   }
@@ -165,11 +166,17 @@
   }
 
   &__made-to-order-button {
-    background: #5d4037;
+    background: $accent-color;
     flex-shrink: 0;
     padding: 20px 48px;
     width: 100%;
     max-width: 304px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #7b5549;
+      transform: scale(1.07);
+    }
   }
 
   &__products-button {
@@ -178,6 +185,12 @@
     padding: 20px 48px;
     width: 100%;
     max-width: 304px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #ffffff20;
+      border-color: #cecece;
+    }
   }
 
   &__scroll {

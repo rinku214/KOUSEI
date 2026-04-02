@@ -54,6 +54,10 @@
         white-space: nowrap;
         width: fit-content;
 
+        &:hover {
+          border-color: #ffffff7b;
+        }
+
         @include mq("sp") {
           padding: 12px 24px;
         }
@@ -93,6 +97,10 @@
         color: $gley-color;
         white-space: nowrap;
         width: fit-content;
+
+        &:hover {
+          border-color: #ffffff7b;
+        }
 
         @include mq("sp") {
           padding: 12px 24px;
@@ -137,6 +145,31 @@
     width: 100%;
     margin-inline: auto;
 
+    &:hover {
+      .p-products__card-image {
+        position: relative;
+
+        &::before {
+          content: "";
+          position: absolute;
+          background-image: linear-gradient(transparent 57%, #000000d7);
+          bottom: 0;
+          right: 0;
+          width: 100%;
+          height: 100%;
+          z-index: 10;
+        }
+
+        img {
+          transform: scale(1.1);
+        }
+      }
+
+      .p-products__card-title {
+        color: $accent-color;
+      }
+    }
+
     &-image {
       overflow: hidden;
 
@@ -144,6 +177,7 @@
         width: 100%;
         height: 400px;
         object-fit: cover;
+        transition: all 0.3s ease;
       }
     }
 
@@ -161,6 +195,7 @@
       font-weight: 600;
       line-height: 32px;
       letter-spacing: 2.4px;
+      transition: all 0.3s ease;
 
       &-sub {
         font-size: 16px;
@@ -218,6 +253,11 @@
       font-family: $font-family-sub;
       font-weight: 500;
       line-height: 24px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #4f362e;
+      }
 
       svg {
       }

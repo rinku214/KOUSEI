@@ -237,6 +237,10 @@
   color: $accent-color;
   aspect-ratio: 1 / 1 !important;
 
+  &:hover {
+    transform: scale(1.05);
+  }
+
   @include mq("tb") {
     min-height: 50px;
   }
@@ -288,6 +292,11 @@
   background-color: #5d4037;
   border-color: #5d4037;
   border-radius: 5px;
+
+  &:hover {
+    background-color: #463029;
+    border-color: #463029;
+  }
 }
 
 .fc .fc-button-group {

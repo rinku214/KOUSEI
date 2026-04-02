@@ -15,6 +15,8 @@ const orderState = {
   handleMaterial: "",
 };
 
+window.orderState = orderState;
+
 // ==================
 // 仕様パネルの表示マッピング
 // ==================
@@ -191,12 +193,16 @@ function updateVisibility(bladeKey, handleKey) {
   forceRedraw();
 }
 
-if (modelViewer.loaded) {
-  setTimeout(initModelViewer, 300);
-} else {
-  modelViewer.addEventListener("load", () => {
+if (modelViewer) {
+  if (modelViewer.loaded) {
     setTimeout(initModelViewer, 300);
-  });
+  } else {
+    modelViewer.addEventListener("load", () => {
+      setTimeout(initModelViewer, 300);
+    });
+  }
+} else {
+  console.error("Knife viewer not found. Skipping 3D initialization.");
 }
 
 // ==================
@@ -460,19 +466,19 @@ function setInitialActiveStates() {
   updateSpecPanel();
 }
 
-// ==================
-// カートに追加
-// ==================
-const cartBtn = document.querySelector(".p-MadeToOrder__specification-cartBtn");
-if (cartBtn) {
-  cartBtn.addEventListener("click", () => {
-    // カート機能実装時にここを使う
-    const cartData = { ...orderState };
-    console.log("カートデータ:", JSON.stringify(cartData, null, 2));
-    // 例: localStorage.setItem("cart", JSON.stringify([cartData]));
-    // 例: fetch("/wp-json/cart/add", { method: "POST", body: JSON.stringify(cartData) });
-  });
-}
+// // ==================
+// // カートに追加
+// // ==================
+// const cartBtn = document.querySelector(".p-MadeToOrder__specification-cartBtn");
+// if (cartBtn) {
+//   cartBtn.addEventListener("click", () => {
+//     // カート機能実装時にここを使う
+//     const cartData = { ...orderState };
+//     console.log("カートデータ:", JSON.stringify(cartData, null, 2));
+//     // 例: localStorage.setItem("cart", JSON.stringify([cartData]));
+//     // 例: fetch("/wp-json/cart/add", { method: "POST", body: JSON.stringify(cartData) });
+//   });
+// }
 
 // ==================
 // 3Dプレビュースクロール監視
@@ -485,7 +491,7 @@ const observerOptions = {
   root: null,
   // header分(80px)画面から上にはみ出したら反応するように設定
   // これにより、目印が上端から80px消えた瞬間に小窓化する
-  rootMargin: "-80px 0px 0px 0px",
+  rootMargin: "180px 0px 0px 0px",
   threshold: 0,
 };
 

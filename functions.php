@@ -11,7 +11,11 @@ add_action("after_setup_theme", "my_setup");
 function my_theme_scripts()
 {
     // Google Fonts の読み込み
-    wp_enqueue_style('google-fonts-tinos', 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Shippori+Mincho&display=swap, https://fonts.gstatic.com, https://fonts.googleapis.com', array(), null);
+    function add_google_fonts_preconnect()
+    {
+        echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+        echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
+    }
 
     // style.css の読み込み
     wp_enqueue_style(
@@ -31,11 +35,22 @@ function my_theme_scripts()
     );
 
     // MadeToOrder のjs
+    if (is_page('made-to-order')) {
+        wp_enqueue_script(
+            'MadeToOrder-js',
+            get_template_directory_uri() . '/src/js/MadeToOrder.js',
+            array(),
+            filemtime(get_theme_file_path('/src/js/MadeToOrder.js')),
+            true
+        );
+    }
+
+    // cart のjs
     wp_enqueue_script(
-        'MadeToOrder-js',
-        get_template_directory_uri() . '/src/js/MadeToOrder.js',
+        'cart-js',
+        get_template_directory_uri() . '/src/js/cart.js',
         array(),
-        filemtime(get_theme_file_path('/src/js/MadeToOrder.js')),
+        filemtime(get_theme_file_path('/src/js/cart.js')),
         true
     );
 }

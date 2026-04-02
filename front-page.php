@@ -12,8 +12,8 @@
                 <h2 class="p-front-fv__sub-text">研ぎ澄まされた切れ味と、受け継がれる技。</h2>
             </div>
             <div class="p-front-fv__buttons">
-                <a href="#" class="p-front-fv__made-to-order-button">オーダーメイドを始める</a>
-                <a href="#" class="p-front-fv__products-button">商品一覧を見る</a>
+                <a href="<?php echo home_url('Made-to-order'); ?>" class="p-front-fv__made-to-order-button">オーダーメイドを始める</a>
+                <a href="<?php echo home_url('Products'); ?>" class="p-front-fv__products-button">商品一覧を見る</a>
             </div>
             <div class="p-front-fv__scroll">SCROLL</div>
         </div>
@@ -26,7 +26,7 @@
                 <h2 class="p-front-about__title">鋼誠の哲学</h2>
                 <h3 class="p-front-about__text">鋼誠は、一本一本の包丁に魂を込めて鍛え上げる職人工房です。 素材選びから鍛造、研ぎまで、すべての工程を熟練の職人が手作業で行います。</h3>
                 <h3 class="p-front-about__text">使い手の手に馴染み、何十年もの時を共にする道具。 それが私たちの目指す包丁です。</h3>
-                <a href="#" class="p-front-about__button">
+                <a href="<?php echo home_url('Craftsmanship'); ?>" class="p-front-about__button">
                     匠の技を見る
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
@@ -142,8 +142,13 @@
                 <?php endif; ?>
             </div>
 
-            <a href="#" class="p-front-recommendation__allProducts-button">
+            <a href="<?php echo home_url('Products'); ?>" class="p-front-recommendation__allProducts-button">
                 すべての商品を見る
+
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M9.99817 4.16602L15.8305 9.99831L9.99817 15.8306" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
             </a>
         </div>
     </section>
@@ -199,7 +204,7 @@
                         <p>※ 追加料金なしで承ります</p>
                     </div>
 
-                    <a href="#" class="p-front-service__made-to-order-button">
+                    <a href="<?php echo home_url('Made-to-order'); ?>" class="p-front-service__made-to-order-button">
                         オーダーメイドページで詳しく見る
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
@@ -272,7 +277,7 @@
                 <?php endif; ?>
             </div>
 
-            <a href="<?php echo esc_url(get_post_type_archive_link('news')); ?>" class="p-front-news__allBtn">
+            <a href="#" class="p-front-news__allBtn">
                 過去のお知らせを見る
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
@@ -324,7 +329,7 @@
 
                     </div>
 
-                    <a href="#" class="p-front-store-info__accessBtn">
+                    <a href="<?php echo home_url('Store-Access'); ?>" class="p-front-store-info__accessBtn">
                         詳しいアクセス情報を見る
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M4.16589 9.99829H15.8305" stroke="#F5F5F5" stroke-width="1.66637" stroke-linecap="round" stroke-linejoin="round" />
