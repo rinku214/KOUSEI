@@ -6,17 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex" />
 
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/2.1.1/model-viewer.min.js"></script>
-
-    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.js"></script>
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ja.js"></script>
-
     <script>
         window.themeUri = "<?php echo esc_js(get_template_directory_uri()); ?>";
     </script>
+
+    <meta name="description" content="包丁を専門に販売をしている鋼誠の公式サイトです。さまざまな包丁を扱い販売しています、手入れ方法や使い方などの説明を専門家が教えています。">
 
     <title>鋼誠</title>
 
@@ -96,7 +90,6 @@
     </div>
 
     <ul class="c-header__cart-lists">
-        <!-- <li class="c-header__cart-list"></li> -->
     </ul>
 
     <div class="c-header__cart-actions" style="display:none;">

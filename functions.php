@@ -1,4 +1,5 @@
 <?php
+// 基本設定
 function my_setup()
 {
     add_theme_support('post-thumbnails');
@@ -8,16 +9,11 @@ function my_setup()
 }
 add_action("after_setup_theme", "my_setup");
 
-function my_theme_scripts()
+// スクリプトとスタイルの統合読み込み
+function my_theme_scripts_all()
 {
-    // Google Fonts の読み込み
-    function add_google_fonts_preconnect()
-    {
-        echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
-        echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
-    }
 
-    // style.css の読み込み
+    // --- 1. CSSの読み込み ---
     wp_enqueue_style(
         'main-style',
         get_template_directory_uri() . '/public/assets/css/style.css',
@@ -25,7 +21,8 @@ function my_theme_scripts()
         filemtime(get_theme_file_path('/public/assets/css/style.css'))
     );
 
-    // script.js の読み込み
+    // --- 2. 共通JSの読み込み ---
+    // script.js
     wp_enqueue_script(
         'main-js',
         get_template_directory_uri() . '/src/js/script.js',
@@ -34,7 +31,18 @@ function my_theme_scripts()
         true
     );
 
-    // MadeToOrder のjs
+    // cart.js
+    wp_enqueue_script(
+        'cart-js',
+        get_template_directory_uri() . '/src/js/cart.js',
+        array(),
+        filemtime(get_theme_file_path('/src/js/cart.js')),
+        true
+    );
+
+    // --- 3. ページ限定のJS/CSS読み込み ---
+
+    // MadeToOrder
     if (is_page('made-to-order')) {
         wp_enqueue_script(
             'MadeToOrder-js',
@@ -43,18 +51,49 @@ function my_theme_scripts()
             filemtime(get_theme_file_path('/src/js/MadeToOrder.js')),
             true
         );
+        // Model Viewer (3D) もここで読み込む
+        wp_enqueue_script('model-viewer', 'https://ajax.googleapis.com/ajax/libs/model-viewer/2.1.1/model-viewer.min.js', array(), null, true);
     }
 
-    // cart のjs
-    wp_enqueue_script(
-        'cart-js',
-        get_template_directory_uri() . '/src/js/cart.js',
-        array(),
-        filemtime(get_theme_file_path('/src/js/cart.js')),
-        true
-    );
+    // 店舗アクセス (Flatpickr / FullCalendar)
+    if (is_page('store-access')) {
+        // Flatpickr
+        wp_enqueue_style('flatpickr-css', 'https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css');
+        wp_enqueue_script('flatpickr-js', 'https://cdn.jsdelivr.net/npm/flatpickr', array(), null, true);
+        wp_enqueue_script('flatpickr-ja', 'https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ja.js', array('flatpickr-js'), null, true);
+
+        // FullCalendar
+        wp_enqueue_script('fullcalendar', 'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.js', array(), null, true);
+    }
 }
-add_action('wp_enqueue_scripts', 'my_theme_scripts');
+add_action('wp_enqueue_scripts', 'my_theme_scripts_all');
+
+// --- 4. デフェル（defer）とtype="module"の付与設定 ---
+function add_defer_and_module_attributes($tag, $handle)
+{
+    // 1. defer (遅延読み込み) を付与するスクリプト
+    $defer_scripts = array('main-js', 'cart-js', 'MadeToOrder-js', 'flatpickr-js', 'flatpickr-ja', 'fullcalendar');
+
+    if (in_array($handle, $defer_scripts)) {
+        return str_replace(' src', ' defer src', $tag);
+    }
+
+    // 2. model-viewer は type="module" が必要
+    if ($handle === 'model-viewer') {
+        return str_replace(' src', ' type="module" src', $tag);
+    }
+
+    return $tag;
+}
+add_filter('script_loader_tag', 'add_defer_and_module_attributes', 10, 2);
+
+// --- 5. Google Fonts の Preconnect (header.phpに直接書かなくて済む) ---
+function add_google_fonts_preconnect_head()
+{
+    echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+    echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
+}
+add_action('wp_head', 'add_google_fonts_preconnect_head', 0);
 
 /**
  * カスタム投稿タイプ「お知らせ」を追加

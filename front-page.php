@@ -35,7 +35,7 @@
                 </a>
             </div>
 
-            <div class="p-front-about__img"><img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.webp" alt="バールを作る画像"></div>
+            <div class="p-front-about__img"><img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.webp" alt="バールを作る画像"  width="500px" height="500px"></div>
 
         </div>
     </section>
@@ -90,7 +90,7 @@
 
                         <div class="p-front-recommendation__card">
                             <div class="p-front-recommendation__image">
-                                <img src="<?php echo esc_url($img_url); ?>" alt="<?php the_title_attribute(); ?>の画像">
+                                <img src="<?php echo esc_url($img_url); ?>" alt="<?php the_title_attribute(); ?>の画像"  width="500px" height="500px">
                                 <?php if ($price): ?>
                                     <div class="p-front-recommendation__price">¥<?php echo esc_html(number_format((float)$price)); ?></div>
                                 <?php endif; ?>
@@ -217,7 +217,7 @@
                 <div class="p-front-service__images">
                     <div class="p-front-service__knife-image">
                         <div class="p-front-service__image">
-                            <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/knife-image.webp" alt="サンプル包丁">
+                            <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/knife-image.webp" alt="サンプル包丁"  width="500px" height="500px">
                             <span class="p-front-service__image-text js-engraving-preview"></span>
                         </div>
                     </div>
@@ -292,7 +292,7 @@
             <div class="p-front-store-info__contents">
 
                 <div class="p-front-store-info__image">
-                    <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/kose-image.webp" alt="鋼誠店舗画像">
+                    <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/kose-image.webp" alt="鋼誠店舗画像" width="500px" height="500px">
                 </div>
 
                 <div class="p-front-store-info__content">

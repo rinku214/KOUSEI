@@ -23,7 +23,7 @@
             <div class="p-StoreAccess-about__contents">
 
                 <div class="p-StoreAccess-about__image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/public/assets/img/kose-image.webp" alt="店舗画像">
+                    <img src="<?php echo get_template_directory_uri(); ?>/public/assets/img/kose-image.webp" alt="店舗画像"  width="500px" height="500px">
                 </div>
 
                 <div class="p-StoreAccess-about__content">
