@@ -20,7 +20,7 @@
         <div class="p-craftsmanship-about__inner inner">
             <div class="p-craftsmanship-about__contents">
                 <div class="p-craftsmanship-about__image">
-                    <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.png" alt="バールを作る画像">
+                    <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.webp" alt="バールを作る画像">
                 </div>
 
                 <div class="p-craftsmanship-about__content">

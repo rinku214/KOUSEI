@@ -1,7 +1,7 @@
 @use "../../foundation/" as *;
 
 .p-StoreAccess-fv {
-  background-image: url("#{$img-path}/kose-image.png");
+  background-image: url("#{$img-path}/kose-image.webp");
 }
 
 .p-StoreAccess-fv__title-main {
@@ -15,3 +15,4 @@
     line-height: 54px;
   }
 }
+ 

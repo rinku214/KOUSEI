@@ -14,10 +14,10 @@
                 <h2 class="l-front-footer__siteMap">サイトマップ</h2>
                 <ul class="l-front-footer__siteList">
                     <li><a href="<?php echo home_url(); ?>" class="l-front-footer__site">ホーム</a></li>
-                    <li><a href="<?php echo home_url('Craftsmanship'); ?>" class="l-front-footer__site">匠の技</a></li>
-                    <li><a href="<?php echo home_url('Made-to-order'); ?>" class="l-front-footer__site">オーダーメイド</a></li>
-                    <li><a href="<?php echo home_url('Products'); ?>" class="l-front-footer__site">商品一覧</a></li>
-                    <li><a href="<?php echo home_url('Store-Access'); ?>" class="l-front-footer__site">店舗・アクセス</a></li>
+                    <li><a href="<?php echo home_url('craftsmanship'); ?>" class="l-front-footer__site">匠の技</a></li>
+                    <li><a href="<?php echo home_url('made-to-order'); ?>" class="l-front-footer__site">オーダーメイド</a></li>
+                    <li><a href="<?php echo home_url('products'); ?>" class="l-front-footer__site">商品一覧</a></li>
+                    <li><a href="<?php echo home_url('store-access'); ?>" class="l-front-footer__site">店舗・アクセス</a></li>
                 </ul>
             </div>
 
@@ -30,7 +30,7 @@
                         <p>営業時間: 10:00 - 18:00</p>
                         <p>定休日: 水曜日</p>
                     </div>
-                    <div class="l-front-footer__contact-tel">TEL: 03-1234-5678</div>
+                    <div class="l-front-footer__contact-tel">TEL：03-1234-5678</div>
                 </div>
             </div>
 

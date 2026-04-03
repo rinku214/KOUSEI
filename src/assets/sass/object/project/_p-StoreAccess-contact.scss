@@ -71,6 +71,11 @@
         padding: 4px 8px;
         font-weight: 500;
         line-height: 20px;
+
+        &--green {
+          color: #5cff5c;
+          border-color: #5cff5c;
+        }
       }
     }
 
@@ -118,7 +123,7 @@
 }
 
 // ラッパーにアイコンを追加する場合
-.p-StoreAccess-contact__form-item--date {
+.p-StoreAccess-contact__form-item.p-StoreAccess-contact__form-item--date {
   position: relative;
 
   &::after {
@@ -131,9 +136,8 @@
     background-position: center center;
     background-size: contain;
     position: absolute;
-    top: 50%;
+    top: 58.5px;
     right: 26px;
-    transform: translateY(50%);
     pointer-events: none;
   }
 }

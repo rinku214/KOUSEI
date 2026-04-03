@@ -1,5 +1,9 @@
 <?php get_header(); ?>
 
-<?php the_content() ?> 
+<div class="p-single">
+    <div class="p-single__inner inner">
+        <?php the_content() ?>
+    </div>
+</div>
 
 <?php get_footer(); ?>

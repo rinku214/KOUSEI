@@ -178,6 +178,8 @@ document.addEventListener("DOMContentLoaded", () => {
       locale: "ja",
       dateFormat: "Y-m-d",
       minDate: "today",
+      disableMobile: true, // スマホでもブラウザ標準ではなくflatpickrを出す設定
+      allowInput: false, // 手入力ではなくカレンダーからの選択を強制する（任意）
     });
   }
 

@@ -1,7 +1,7 @@
 @use "../../foundation/" as *;
-
+ 
 .p-front-fv {
-  background-image: url("#{$img-path}/front-fv-image.png");
+  background-image: url("#{$img-path}/front-fv-image.webp");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;

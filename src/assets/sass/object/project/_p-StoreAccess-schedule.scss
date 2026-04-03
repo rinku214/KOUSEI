@@ -62,41 +62,32 @@
 
   &__calender {
     margin-top: 16px;
+    padding-bottom: 30px;
 
     &-explanations {
       display: flex;
       gap: 65px;
       align-items: center;
-      margin-top: 40px;
       justify-content: center;
       text-align: center;
-      position: relative;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
 
       @include mq("tb") {
-        flex-direction: column;
-      }
-
-      &::before {
-        content: "";
-        position: absolute;
-        width: 1px;
-        height: 24px;
-        flex-shrink: 0;
-        background: rgba(176, 176, 176, 0.3);
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-
-        @include mq("tb") {
-          width: 80%;
-          height: 1px;
-        }
+        gap: 45px;
       }
     }
 
     &-explanationDAY {
       display: flex;
       gap: 32px;
+
+      @include mq("tb") {
+        gap: 15px;
+      }
     }
 
     &-explanation-Day {
@@ -191,6 +182,11 @@
     }
   }
 }
+
+.p-StoreAccess-schedule__calenders {
+  position: relative;
+}
+
 /* 1. カレンダー全体の基本設定（枠線を消す） */
 .fc {
   border: none !important;
@@ -215,6 +211,18 @@
   }
 }
 
+.fc .fc-view-harness {
+  height: 985px !important;
+
+  @include mq("tb") {
+    height: 669px !important;
+  }
+}
+
+.fc-scrollgrid-sync-table {
+  height: fit-content !important;
+}
+
 /* 2. セル（日）の隙間を作る設定 */
 .fc .fc-daygrid-day {
   padding: 4px !important; // これで上下左右に隙間ができる
@@ -223,7 +231,7 @@
 
 /* 3. 各セルの「内側のカード」のデザイン共通設定 */
 .fc .fc-daygrid-day-frame {
-  min-height: 139.5px;
+  min-height: 120px;
   display: flex;
   flex-direction: column;
   align-items: center;

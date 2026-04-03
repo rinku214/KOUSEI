@@ -16,7 +16,8 @@ body {
     padding-top: 80px;
   }
 
-  &.is-open {
+  &.is-cart-open,
+  &.is-drawer-open {
     overflow: hidden;
   }
 }

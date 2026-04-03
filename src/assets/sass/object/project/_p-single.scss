@@ -1,0 +1,46 @@
+@use "../../foundation/" as *;
+
+.p-single {
+  background: $bleak-bg-color;
+
+  &__inner {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.p-single__inner p {
+  font-size: 17px;
+}
+
+h1.wp-block-heading {
+  font-size: 40px;
+  line-height: 55px;
+  letter-spacing: 0.3px;
+  color: $accent-color;
+}
+
+h2.wp-block-heading {
+  font-size: 25px;
+  line-height: 28px;
+  color: $accent-color;
+}
+
+h3.wp-block-heading {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+    padding-left: 15px;
+    border-left: 6px solid $accent-color;
+    width: fit-content;
+}
+
+.wp-block-group__inner-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

@@ -92,7 +92,8 @@ body {
 	padding-top: 100px;
 }
 
-body.is-open {
+body.is-cart-open,
+body.is-drawer-open {
 	overflow: hidden;
 }
 
@@ -679,7 +680,7 @@ body.is-open {
 }
 
 .p-front-fv {
-	background-image: url("../img/front-fv-image.png");
+	background-image: url("../img/front-fv-image.webp");
 	background-position: center center;
 	background-repeat: no-repeat;
 	background-size: cover;
@@ -1480,7 +1481,7 @@ body.is-open {
 }
 
 .p-craftsmanship-fv {
-	background-image: url("../img/front-fv-image.png");
+	background-image: url("../img/front-fv-image.webp");
 }
 
 .p-craftsmanship-about {
@@ -2936,7 +2937,7 @@ body.is-open {
 }
 
 .p-products-fv {
-	background-image: url("../img/products-fv-image.png");
+	background-image: url("../img/products-fv-image.webp");
 }
 
 .p-products-SelectionGuide {
@@ -3257,7 +3258,7 @@ body.is-open {
 }
 
 .p-StoreAccess-fv {
-	background-image: url("../img/kose-image.png");
+	background-image: url("../img/kose-image.webp");
 }
 
 .p-StoreAccess-about {
@@ -3454,28 +3455,20 @@ body.is-open {
 
 .p-StoreAccess-schedule__calender {
 	margin-top: 16px;
+	padding-bottom: 30px;
 }
 
 .p-StoreAccess-schedule__calender-explanations {
 	align-items: center;
+	bottom: 0;
 	display: flex;
 	gap: 65px;
 	justify-content: center;
-	margin-top: 40px;
-	position: relative;
-	text-align: center;
-}
-
-.p-StoreAccess-schedule__calender-explanations::before {
-	background: rgba(176, 176, 176, 0.3);
-	content: "";
-	flex-shrink: 0;
-	height: 24px;
 	left: 50%;
 	position: absolute;
-	top: 50%;
-	transform: translate(-50%, -50%);
-	width: 1px;
+	text-align: center;
+	transform: translateX(-50%);
+	width: 100%;
 }
 
 .p-StoreAccess-schedule__calender-explanationDAY {
@@ -3554,6 +3547,10 @@ body.is-open {
 	display: none;
 }
 
+.p-StoreAccess-schedule__calenders {
+	position: relative;
+}
+
 /* 1. カレンダー全体の基本設定（枠線を消す） */
 
 .fc {
@@ -3577,6 +3574,15 @@ body.is-open {
 	padding: 12px 0 !important;
 }
 
+.fc .fc-view-harness {
+	height: 985px !important;
+}
+
+.fc-scrollgrid-sync-table {
+	height: -moz-fit-content !important;
+	height: fit-content !important;
+}
+
 /* 2. セル（日）の隙間を作る設定 */
 
 .fc .fc-daygrid-day {
@@ -3595,7 +3601,7 @@ body.is-open {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	min-height: 139.5px;
+	min-height: 120px;
 	text-align: center;
 	transition: all 0.2s ease;
 }
@@ -3796,6 +3802,11 @@ body.is-open {
 	padding: 4px 8px;
 }
 
+.p-StoreAccess-contact__form-title-tag--green {
+	border-color: #5cff5c;
+	color: #5cff5c;
+}
+
 .p-StoreAccess-contact__form-input,
 .p-StoreAccess-contact__form-textarea {
 	background: #262626;
@@ -3833,11 +3844,11 @@ body.is-open {
 	display: none;
 }
 
-.p-StoreAccess-contact__form-item--date {
+.p-StoreAccess-contact__form-item.p-StoreAccess-contact__form-item--date {
 	position: relative;
 }
 
-.p-StoreAccess-contact__form-item--date::after {
+.p-StoreAccess-contact__form-item.p-StoreAccess-contact__form-item--date::after {
 	background-image: url("../img/calender-icon-withe.svg");
 	background-position: center center;
 	background-repeat: no-repeat;
@@ -3848,9 +3859,54 @@ body.is-open {
 	pointer-events: none;
 	position: absolute;
 	right: 26px;
-	top: 50%;
-	transform: translateY(50%);
+	top: 58.5px;
 	width: 18px;
+}
+
+.p-single {
+	background: #1a1a1a;
+}
+
+.p-single__inner {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	padding-bottom: 100px;
+	padding-top: 100px;
+}
+
+.p-single__inner p {
+	font-size: 17px;
+}
+
+h1.wp-block-heading {
+	color: #5d4037;
+	font-size: 40px;
+	letter-spacing: 0.3px;
+	line-height: 55px;
+}
+
+h2.wp-block-heading {
+	color: #5d4037;
+	font-size: 25px;
+	line-height: 28px;
+}
+
+h3.wp-block-heading {
+	border-left: 6px solid #5d4037;
+	font-size: 20px;
+	font-weight: 600;
+	letter-spacing: 0.3px;
+	line-height: 26px;
+	padding-left: 15px;
+	width: -moz-fit-content;
+	width: fit-content;
+}
+
+.wp-block-group__inner-container {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
 }
 
 @media (max-width: 1280px) {
@@ -3878,6 +3934,7 @@ body.is-open {
 	max-width: 447px;
 	padding: 40px 20px;
 	position: fixed;
+	top: 100px;
 	transform: translateX(100%);
 	visibility: hidden;
 	width: 80%;
@@ -4056,12 +4113,15 @@ body.is-open {
 }
 
 .p-StoreAccess-schedule__calender-explanations {
-	flex-direction: column;
+	gap: 45px;
 }
 
-.p-StoreAccess-schedule__calender-explanations::before {
-	height: 1px;
-	width: 80%;
+.p-StoreAccess-schedule__calender-explanationDAY {
+	gap: 15px;
+}
+
+.fc .fc-view-harness {
+	height: 669px !important;
 }
 
 .fc .fc-daygrid-day-frame {
@@ -4119,6 +4179,7 @@ body {
 	max-width: 447px;
 	padding: 40px 20px;
 	position: fixed;
+	top: 80px;
 	transform: translateX(100%);
 	visibility: hidden;
 	width: 80%;
