@@ -19,3 +19,4 @@ function watch() {
 }
 
 exports.default = watch;
+exports.compileSass = compileSass;
