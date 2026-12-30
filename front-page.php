@@ -19,6 +19,66 @@
         </div>
     </section>
 
+    <div class="c-demo__banner">
+        <div class="c-demo__banner--check">×</div>
+        <div class="c-demo__banner--text">このサイトは実在しないサイトです<br>実際に注文などは行えません</div>
+    </div>
+    <style>
+        main {
+            position: relative;
+        }
+
+        .c-demo__banner {
+            position: fixed;
+            bottom: 3%;
+            right: 0%;
+            z-index: 9999;
+            display: block;
+            background: #1a1a1a;
+            border: 1px solid #b0b0b04d;
+            color: #fff;
+            font-size: 14px;
+            text-align: center;
+            padding: 5px 10px;
+            max-width: 100%;
+            width: fit-content;
+            border-radius: 5px 0px 5px 5px;
+        }
+
+        .c-demo__banner--check {
+            position: absolute;
+            top: -20px;
+            right: -1px;
+            background: #1a1a1a;
+            border: 1px solid #b0b0b04d;
+            font-size: 20px;
+            width: 20px;
+            height: 20px;
+            text-align: center;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .c-demo__banner--text {
+            -webkit-user-select: none;
+            user-select: none;
+
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const banner = document.querySelector('.c-demo__banner');
+            const closeButton = document.querySelector('.c-demo__banner--check');
+
+            closeButton.addEventListener('click', function() {
+                banner.style.display = 'none';
+            });
+        });
+    </script>
+
     <section class="p-front-about">
         <div class="p-front-about__inner inner">
 
@@ -35,7 +95,7 @@
                 </a>
             </div>
 
-            <div class="p-front-about__img"><img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.webp" alt="バールを作る画像"  width="500px" height="500px"></div>
+            <div class="p-front-about__img"><img src="<?php echo get_template_directory_uri() ?>/public/assets/img/front-about-image.webp" alt="バールを作る画像" width="500px" height="500px"></div>
 
         </div>
     </section>
@@ -90,7 +150,7 @@
 
                         <div class="p-front-recommendation__card">
                             <div class="p-front-recommendation__image">
-                                <img src="<?php echo esc_url($img_url); ?>" alt="<?php the_title_attribute(); ?>の画像"  width="500px" height="500px">
+                                <img src="<?php echo esc_url($img_url); ?>" alt="<?php the_title_attribute(); ?>の画像" width="500px" height="500px">
                                 <?php if ($price): ?>
                                     <div class="p-front-recommendation__price">¥<?php echo esc_html(number_format((float)$price)); ?></div>
                                 <?php endif; ?>
@@ -217,7 +277,7 @@
                 <div class="p-front-service__images">
                     <div class="p-front-service__knife-image">
                         <div class="p-front-service__image">
-                            <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/knife-image.webp" alt="サンプル包丁"  width="500px" height="500px">
+                            <img src="<?php echo get_template_directory_uri() ?>/public/assets/img/knife-image.webp" alt="サンプル包丁" width="500px" height="500px">
                             <span class="p-front-service__image-text js-engraving-preview"></span>
                         </div>
                     </div>
@@ -259,7 +319,7 @@
                         }
                         ?>
 
-                        <a target="_blank"  href="<?php the_permalink(); ?>" class="p-front-news__content">
+                        <a target="_blank" href="<?php the_permalink(); ?>" class="p-front-news__content">
                             <div class="p-front-news__content-head">
                                 <div class="p-front-news__content-tag is-<?php echo esc_attr($term_slug); ?>">
                                     <?php echo esc_html($term_name); ?>
